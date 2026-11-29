@@ -2199,9 +2199,89 @@
       "status": "sent",
       "category": "general",
       "thread_id": ""
+    },
+    {
+      "company": "Quad Lock",
+      "email": "support@quadlockcase.com",
+      "date": "2026-11-28",
+      "status": "replied_no",
+      "category": "tech_accessories",
+      "thread_id": "1a2222763b44e513"
+    },
+    {
+      "company": "Cure Hydration",
+      "email": "hi@curehydration.com",
+      "date": "2026-11-28",
+      "status": "replied_no",
+      "category": "sports_nutrition",
+      "thread_id": "1a22222e3dae37c4"
+    },
+    {
+      "company": "Momentous",
+      "email": "affiliates@livemomentous.com",
+      "date": "2026-11-26",
+      "status": "replied_no",
+      "category": "sports_nutrition",
+      "thread_id": "1a217dc3338541f4"
+    },
+    {
+      "company": "Nextbase",
+      "email": "sales@nextbase.co.uk",
+      "date": "2026-11-26",
+      "status": "replied_interested",
+      "category": "tech",
+      "thread_id": "1a217da641ae8246"
+    },
+    {
+      "company": "YUNZII",
+      "email": "marketing@yunzii.com",
+      "date": "2026-11-26",
+      "status": "replied_interested",
+      "category": "gaming_peripheral",
+      "thread_id": "1a217dfd1ba87286"
+    },
+    {
+      "company": "Scicon Sports",
+      "email": "media@sciconsports.com",
+      "date": "2026-11-26",
+      "status": "replied_no",
+      "category": "sunglasses",
+      "thread_id": "1a217dcf64a2d440"
+    },
+    {
+      "company": "Buckmore Park Kart Circuit",
+      "email": "sales@buckmore.co.uk",
+      "date": "2026-11-26",
+      "status": "replied_no",
+      "category": "karting",
+      "thread_id": "1a217dbcb7913113"
+    },
+    {
+      "company": "Captions",
+      "email": "hello@captions.ai",
+      "date": "2026-11-26",
+      "status": "replied_no",
+      "category": "tech",
+      "thread_id": "1a217db2db207dc4"
+    },
+    {
+      "company": "Impresoras3D Argentina",
+      "email": "info@3dimpresoras.com.ar",
+      "date": "2026-11-18",
+      "status": "replied_meeting",
+      "category": "3d_printing",
+      "thread_id": "1a1eea8209c98530"
+    },
+    {
+      "company": "Fanttik",
+      "email": "support@fanttik.com",
+      "date": "2026-11-28",
+      "status": "sent",
+      "category": "tech",
+      "thread_id": "1a2222761a1f4f6c"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-07-01T20:31:30.256Z"
+  "last_updated": "2026-11-29T12:07:00Z"
 }
