@@ -2199,9 +2199,73 @@
       "status": "sent",
       "category": "general",
       "thread_id": ""
+    },
+    {
+      "company": "Pagid Racing",
+      "email": "pagidracing@tmdfriction.com",
+      "date": "2026-11-18",
+      "status": "replied_no",
+      "category": "motorsport_parts",
+      "thread_id": "1a1ee9c45ef90b58"
+    },
+    {
+      "company": "Autosport Labs",
+      "email": "sales@autosportlabs.com",
+      "date": "2026-11-18",
+      "status": "replied_interested",
+      "category": "motorsport_tech",
+      "thread_id": "1a1ee9cb9a0cdcb9"
+    },
+    {
+      "company": "CannonKeys",
+      "email": "support@cannonkeys.com",
+      "date": "2026-11-28",
+      "status": "replied_no",
+      "category": "gaming_peripherals",
+      "thread_id": "1a22223c5b09bd63"
+    },
+    {
+      "company": "Kiwi Ears",
+      "email": "support@kiwiears.com",
+      "date": "2026-11-28",
+      "status": "replied_no",
+      "category": "tech_audio",
+      "thread_id": "1a22224a9ec3af97"
+    },
+    {
+      "company": "Quadrant",
+      "email": "hello@quadrant.gg",
+      "date": "2026-11-28",
+      "status": "replied_interested",
+      "category": "gaming_peripherals",
+      "thread_id": "1a22223c2fadc1b0"
+    },
+    {
+      "company": "Quad Lock",
+      "email": "support@quadlockcase.com",
+      "date": "2026-11-28",
+      "status": "replied_no",
+      "category": "tech_accessories",
+      "thread_id": "1a2222763b44e513"
+    },
+    {
+      "company": "Captions",
+      "email": "hello@captions.ai",
+      "date": "2026-11-26",
+      "status": "replied_no",
+      "category": "tech",
+      "thread_id": "1a217db2db207dc4"
+    },
+    {
+      "company": "Nextbase",
+      "email": "sales@nextbase.co.uk",
+      "date": "2026-11-26",
+      "status": "replied_interested",
+      "category": "tech_cameras",
+      "thread_id": "1a217da641ae8246"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-07-01T20:31:30.256Z"
+  "last_updated": "2026-11-30T12:06:04.815240Z"
 }
