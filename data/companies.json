@@ -11290,6 +11290,906 @@
       "category": "3d_printing",
       "language": "en",
       "thread_id": "1a22220e6fd68575"
+    },
+    {
+      "company": "Warthog Racing",
+      "email": "sales@warthogracing.co.nz",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a2319988aec967e",
+      "language": "en"
+    },
+    {
+      "company": "Jess Golding Motorsport",
+      "email": "jess@jessgoldingmotorsport.com.au",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a23199b9b9ed6b6",
+      "language": "en"
+    },
+    {
+      "company": "Flatout Karts",
+      "email": "admin@flatoutkarts.com.au",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a23199c6af51029",
+      "language": "en"
+    },
+    {
+      "company": "IWT Kart Parts",
+      "email": "iwt@iwt.com.au",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a23199d49b07677",
+      "language": "en"
+    },
+    {
+      "company": "RAM Mounts",
+      "email": "support@rammount.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a23199e06b3abb0",
+      "language": "en"
+    },
+    {
+      "company": "Falcon Northwest",
+      "email": "sales@falcon-nw.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "1a23199ec6ae1a4d",
+      "language": "en"
+    },
+    {
+      "company": "MAINGEAR",
+      "email": "sales@maingear.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "1a2319a24908b76a",
+      "language": "en"
+    },
+    {
+      "company": "Xidax",
+      "email": "support@xidax.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "1a2319a31d244a53",
+      "language": "en"
+    },
+    {
+      "company": "Tilta",
+      "email": "sales@tilta.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a2319a3dcb71c04",
+      "language": "en"
+    },
+    {
+      "company": "Velocity Micro",
+      "email": "vmsales@velocitymicro.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "1a2319a4b3fc1c6d",
+      "language": "en"
+    },
+    {
+      "company": "Gaming City",
+      "email": "web@gamingcity.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "1a2319a56d5a7cd4",
+      "language": "es"
+    },
+    {
+      "company": "Proper Wild",
+      "email": "support@properwild.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "energy_drink",
+      "thread_id": "1a2319a8dc57888f",
+      "language": "en"
+    },
+    {
+      "company": "Kill Cliff",
+      "email": "customerservice@killcliff.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "energy_drink",
+      "thread_id": "1a2319a9b26730f3",
+      "language": "en"
+    },
+    {
+      "company": "Atomic Filament",
+      "email": "sales@atomicfilament.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a2319aa659fba11",
+      "language": "en"
+    },
+    {
+      "company": "VonZipper",
+      "email": "support@vonzipper.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sunglasses",
+      "thread_id": "1a2319ab5cb20417",
+      "language": "en"
+    },
+    {
+      "company": "Pagani Design",
+      "email": "support@paganidesignwatch.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a2319ac0cc13f6c",
+      "language": "en"
+    },
+    {
+      "company": "Bull Market Brokers",
+      "email": "soporte@bullmarket.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "fintech",
+      "thread_id": "1a2319af7bb40cb1",
+      "language": "es"
+    },
+    {
+      "company": "ECUMASTER",
+      "email": "sales@ecumaster.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting_electronics",
+      "thread_id": "1a2319b047313bc9",
+      "language": "en"
+    },
+    {
+      "company": "Tal-Ko Racing",
+      "email": "info@tal-ko.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a2319b1111f2385",
+      "language": "en"
+    },
+    {
+      "company": "GoKarts USA",
+      "email": "orders@gokartsusa.biz",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a2319b1f113dd0f",
+      "language": "en"
+    },
+    {
+      "company": "CC Racing",
+      "email": "cathcarts@ccracing.com.au",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a2319b2bbf99592",
+      "language": "en"
+    },
+    {
+      "company": "Vonixx",
+      "email": "info@vonixx.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a2319b61834e373",
+      "language": "en"
+    },
+    {
+      "company": "Saramonic",
+      "email": "marketing@saramonic.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a2319b6d6509faf",
+      "language": "en"
+    },
+    {
+      "company": "Fnatic",
+      "email": "partners@fnatic.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "esports_gaming",
+      "thread_id": "1a2319b7bc66767f",
+      "language": "en"
+    },
+    {
+      "company": "Bamford Watch Department",
+      "email": "info@bamfordwatchdepartment.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a2319b864e36137",
+      "language": "en"
+    },
+    {
+      "company": "Sunoco Race Fuels",
+      "email": "customerfirst@sunoco.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "fuel_lubricants",
+      "thread_id": "1a2319b94025c4fc",
+      "language": "en"
+    },
+    {
+      "company": "DPC Motorsports",
+      "email": "dpcmotorsports282@gmail.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a2319bd4aca9978",
+      "language": "en"
+    },
+    {
+      "company": "Carlson Motorsports",
+      "email": "bcarlson@carlsonmotorsports.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a2319be057d0194",
+      "language": "en"
+    },
+    {
+      "company": "Adrenaline Fix Karting (Conlin SpeedSports)",
+      "email": "jim@conlinss.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a2319bee02b100f",
+      "language": "en"
+    },
+    {
+      "company": "EuroKart",
+      "email": "info@eurokart.co.uk",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a2319bfadcdc944",
+      "language": "en"
+    },
+    {
+      "company": "Kart Tech",
+      "email": "kart-tech@hotmail.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a2319c09fc34811",
+      "language": "en"
+    },
+    {
+      "company": "Techspeed Racing",
+      "email": "techspeed@techspeed.com.br",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a2319c4192bfe8a",
+      "language": "es"
+    },
+    {
+      "company": "Kart Parts UK",
+      "email": "sales@kartpartsuk.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a2319c4c99dd246",
+      "language": "en"
+    },
+    {
+      "company": "rFactor 2 (Studio 397)",
+      "email": "support@rfactor.net",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sim_racing",
+      "thread_id": "1a2319c59ce63b59",
+      "language": "en"
+    },
+    {
+      "company": "Car Throttle",
+      "email": "info@carthrottle.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "racing_media",
+      "thread_id": "1a2319c66bd6b0ef",
+      "language": "en"
+    },
+    {
+      "company": "SimRacingCockpit",
+      "email": "hello@simracingcockpit.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sim_racing",
+      "thread_id": "1a2319c73ec178a8",
+      "language": "en"
+    },
+    {
+      "company": "Impact Race Products",
+      "email": "sales@ximpactusa.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "motorsport_safety",
+      "thread_id": "1a2319ca9e2bb3a6",
+      "language": "en"
+    },
+    {
+      "company": "UltraShield Race Products",
+      "email": "info@ultrashield.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "motorsport_safety",
+      "thread_id": "1a2319cb6e86ba67",
+      "language": "en"
+    },
+    {
+      "company": "PitStop USA",
+      "email": "support@pitstopusa.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "motorsport_apparel",
+      "thread_id": "1a2319cc3c5c7b88",
+      "language": "en"
+    },
+    {
+      "company": "Longacre Racing Products",
+      "email": "asakins@longacreracing.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a2319cd1fe5d957",
+      "language": "en"
+    },
+    {
+      "company": "Simpro",
+      "email": "info@simpro.nl",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sim_racing",
+      "thread_id": "1a2319cdcbc16728",
+      "language": "en"
+    },
+    {
+      "company": "EKSA",
+      "email": "info@eksa.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "gaming_peripherals",
+      "thread_id": "1a2319d1202c222b",
+      "language": "en"
+    },
+    {
+      "company": "Foxeer",
+      "email": "info@foxeer.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a2319d2032cf9f9",
+      "language": "en"
+    },
+    {
+      "company": "Jonsbo",
+      "email": "marketing@jonsbo.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "1a2319d2c06fc6e1",
+      "language": "en"
+    },
+    {
+      "company": "LEWITT",
+      "email": "info@lewitt-audio.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a2319d3ab199c12",
+      "language": "en"
+    },
+    {
+      "company": "RunCam",
+      "email": "hello@runcam.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a2319d47ec04735",
+      "language": "en"
+    },
+    {
+      "company": "Thermalright",
+      "email": "sales@thermalright.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "1a2319d7fb6a1119",
+      "language": "en"
+    },
+    {
+      "company": "Caddx",
+      "email": "marketing@caddxfpv.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a2319d8a68f4ccf",
+      "language": "en"
+    },
+    {
+      "company": "Bellroy",
+      "email": "partnerships@bellroy.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "lifestyle",
+      "thread_id": "1a2319d99a08c85d",
+      "language": "en"
+    },
+    {
+      "company": "Benro",
+      "email": "sales@benro.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a2319da478bb0ca",
+      "language": "en"
+    },
+    {
+      "company": "GameMax",
+      "email": "info@gamemaxpc.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "1a2319db1d9c955c",
+      "language": "en"
+    },
+    {
+      "company": "Zoom Corporation",
+      "email": "info@zoom-na.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a2319de6596f073",
+      "language": "en"
+    },
+    {
+      "company": "EVL Nutrition",
+      "email": "customercare@evlnutrition.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a2319df5eb17e3d",
+      "language": "en"
+    },
+    {
+      "company": "BPI Sports",
+      "email": "info@bpisports.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a2319e01e9322d9",
+      "language": "en"
+    },
+    {
+      "company": "Universal Nutrition",
+      "email": "info@universalnutrition.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a2319e0e425caea",
+      "language": "en"
+    },
+    {
+      "company": "JYM Supplement Science",
+      "email": "customerservice@jymsupps.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a2319e1a62e6925",
+      "language": "en"
+    },
+    {
+      "company": "Naked Nutrition",
+      "email": "questions@nakednutrition.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a2319e54a2b7986",
+      "language": "en"
+    },
+    {
+      "company": "Zevia",
+      "email": "press@zevia.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "beverages",
+      "thread_id": "1a2319e6237139f0",
+      "language": "en"
+    },
+    {
+      "company": "Canarias Yerba Mate",
+      "email": "sac@canarias.com.uy",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "beverages",
+      "thread_id": "1a2319e6f5713eee",
+      "language": "es"
+    },
+    {
+      "company": "MUDWTR",
+      "email": "press@mudwtr.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "beverages",
+      "thread_id": "1a2319e7d1304646",
+      "language": "en"
+    },
+    {
+      "company": "Orgain",
+      "email": "support@orgain.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a2319e893c16ab8",
+      "language": "en"
+    },
+    {
+      "company": "MVMT",
+      "email": "support@mvmt.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a2319ebc99493a3",
+      "language": "en"
+    },
+    {
+      "company": "Marathon Watch",
+      "email": "customerservice@marathonwatch.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a2319ecaf46cfd9",
+      "language": "en"
+    },
+    {
+      "company": "Halios Watches",
+      "email": "info@halioswatches.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a2319ed60d13f9d",
+      "language": "en"
+    },
+    {
+      "company": "Rusty Argentina",
+      "email": "consultas@rusty.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "lifestyle_apparel",
+      "thread_id": "1a2319ee4b91ba2b",
+      "language": "es"
+    },
+    {
+      "company": "Sea-Gull Watches",
+      "email": "contact@seagull1963.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a2319ef208b0fb8",
+      "language": "en"
+    },
+    {
+      "company": "Sugess",
+      "email": "info@sugessofficial.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a2319f28e4a1e3e",
+      "language": "en"
+    },
+    {
+      "company": "Alpina Sports",
+      "email": "info@alpina-sports.de",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sunglasses",
+      "thread_id": "1a2319f361cb1115",
+      "language": "en"
+    },
+    {
+      "company": "Lazer Sport",
+      "email": "marketing@lazersport.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sunglasses_helmets",
+      "thread_id": "1a2319f43c97dc61",
+      "language": "en"
+    },
+    {
+      "company": "Inozetek",
+      "email": "info@inozetekusa.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a2319f50d030375",
+      "language": "en"
+    },
+    {
+      "company": "Pinnacle Wax",
+      "email": "info@pinnaclewax.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a2319f5d163a425",
+      "language": "en"
+    },
+    {
+      "company": "STEK Paint Protection Film",
+      "email": "info@stek-usa.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a2319f95ae9aa3d",
+      "language": "en"
+    },
+    {
+      "company": "KPMF",
+      "email": "sales@kpmf.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a2319fa14471f94",
+      "language": "en"
+    },
+    {
+      "company": "Wrapstock",
+      "email": "info@wrapstock.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a2319fae1135de8",
+      "language": "en"
+    },
+    {
+      "company": "Fortune Auto",
+      "email": "motorsports@fortune-auto.net",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a2319fbb21a8250",
+      "language": "en"
+    },
+    {
+      "company": "GReddy",
+      "email": "sales@greddy.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a2319fc8176a8af",
+      "language": "en"
+    },
+    {
+      "company": "aFe Power",
+      "email": "info@afepower.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a231a001a6765c8",
+      "language": "en"
+    },
+    {
+      "company": "Defi",
+      "email": "marketing@defi.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a231a00cc1647cc",
+      "language": "en"
+    },
+    {
+      "company": "XPEL",
+      "email": "media@xpel.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a231a01962ad0ff",
+      "language": "en"
+    },
+    {
+      "company": "Alcon Components",
+      "email": "info@alcon.co.uk",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a231a0272545101",
+      "language": "en"
+    },
+    {
+      "company": "RUPES",
+      "email": "info_rupes@rupes.it",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a231a033f937677",
+      "language": "en"
+    },
+    {
+      "company": "Collinite",
+      "email": "sales@collinite.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a231a069935de9d",
+      "language": "en"
+    },
+    {
+      "company": "Hexis Graphics",
+      "email": "info.us@hexisgroup.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a231a074dcdf84f",
+      "language": "en"
+    },
+    {
+      "company": "Kappa Argentina",
+      "email": "info@kappa.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sports_apparel",
+      "thread_id": "1a231a08334647f2",
+      "language": "es"
+    },
+    {
+      "company": "Baggio",
+      "email": "info@baggio.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "beverages",
+      "thread_id": "1a231a08ec651b44",
+      "language": "es"
+    },
+    {
+      "company": "Cabrales",
+      "email": "cafe@cabrales.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "food_beverage",
+      "thread_id": "1a231a09d6636cee",
+      "language": "es"
+    },
+    {
+      "company": "Complot",
+      "email": "ayuda@complot.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "lifestyle_apparel",
+      "thread_id": "1a231a0d20bd823e",
+      "language": "es"
+    },
+    {
+      "company": "Solo Deportes",
+      "email": "info@solodeportes.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sports_retail",
+      "thread_id": "1a231a0e05f88289",
+      "language": "es"
+    },
+    {
+      "company": "Eyelit",
+      "email": "atencionalcliente@eyelit.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sunglasses",
+      "thread_id": "1a231a0ed059abe0",
+      "language": "es"
+    },
+    {
+      "company": "Megasports",
+      "email": "contactoweb@megasp.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sports_retail",
+      "thread_id": "1a231a0fbf43a248",
+      "language": "es"
+    },
+    {
+      "company": "Felfort",
+      "email": "info@felfort.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "food_beverage",
+      "thread_id": "1a231a10946c9325",
+      "language": "es"
+    },
+    {
+      "company": "Akiabara",
+      "email": "atencionalcliente@akiabara.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "lifestyle_apparel",
+      "thread_id": "1a231a13fb1dd59d",
+      "language": "es"
+    },
+    {
+      "company": "Sportline",
+      "email": "ecommerce@sportline.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "sports_retail",
+      "thread_id": "1a231a14d7059a17",
+      "language": "es"
+    },
+    {
+      "company": "Logg Hard Store",
+      "email": "ventas@logg.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "1a231a15b40844b7",
+      "language": "es"
+    },
+    {
+      "company": "TecnoMaster",
+      "email": "info@tecnomaster.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "tech",
+      "thread_id": "1a231a16856e8ff2",
+      "language": "es"
+    },
+    {
+      "company": "Gamers Point",
+      "email": "ventas@gamerspoint.com.ar",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "1a231a174f773936",
+      "language": "es"
+    },
+    {
+      "company": "OSH Cut",
+      "email": "support@oshcut.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "3d_printing_manufacturing",
+      "thread_id": "1a231a1aac5e56ef",
+      "language": "en"
+    },
+    {
+      "company": "Xometry",
+      "email": "support@xometry.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "3d_printing_manufacturing",
+      "thread_id": "1a231a1b7be83b72",
+      "language": "en"
+    },
+    {
+      "company": "Micro Swiss",
+      "email": "sales@micro-swiss.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a231a1c5656e2c4",
+      "language": "en"
+    },
+    {
+      "company": "Bondtech",
+      "email": "sales@bondtech.com",
+      "date": "2026-12-01",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a231a1d01b85702",
+      "language": "en"
     }
   ],
   "pending_response": [],
