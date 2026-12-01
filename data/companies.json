@@ -7504,11 +7504,12 @@
       "company": "Prometeo Indumentaria",
       "email": "prometeoindumentaria@gmail.com",
       "date": "2026-11-16",
-      "status": "replied_meeting",
+      "status": "declined_by_us",
       "category": "unknown",
       "thread_id": "1a1e462d7bf38f2a",
       "meeting": "2026-12-01T20:30-03:00",
-      "language": "es"
+      "language": "es",
+      "note": "Founder interested (2026-11-27) but Thiago decided not to pursue. Do not follow up."
     },
     {
       "company": "Prosimu",
@@ -12193,6 +12194,12 @@
     }
   ],
   "pending_response": [],
-  "blacklist": [],
+  "blacklist": [
+    {
+      "company": "Prometeo Indumentaria",
+      "email": "prometeoindumentaria@gmail.com",
+      "reason": "Thiago decided not to pursue (2026-12-01)"
+    }
+  ],
   "last_updated": "2026-12-01"
 }
