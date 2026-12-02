@@ -2199,9 +2199,121 @@
       "status": "sent",
       "category": "general",
       "thread_id": ""
+    },
+    {
+      "company": "Solo Deportes",
+      "email": "info@solodeportes.com",
+      "date": "2026-12-01",
+      "status": "replied_interested",
+      "category": "sports_retail",
+      "thread_id": "1a231a0e05f88289"
+    },
+    {
+      "company": "ECUMASTER",
+      "email": "sales@ecumaster.com",
+      "date": "2026-12-01",
+      "status": "replied_no",
+      "category": "motorsport_electronics",
+      "thread_id": "1a2319b047313bc9"
+    },
+    {
+      "company": "Zoom (Zoom North America)",
+      "email": "info@zoom-na.com",
+      "date": "2026-12-01",
+      "status": "replied_no",
+      "category": "audio_tech",
+      "thread_id": "1a2319de6596f073"
+    },
+    {
+      "company": "Nutricost",
+      "email": "support@nutricost.com",
+      "date": "2026-11-28",
+      "status": "replied_interested",
+      "category": "sports_nutrition",
+      "thread_id": "1a22226e1adcbb57"
+    },
+    {
+      "company": "MVMT",
+      "email": "support@mvmt.com",
+      "date": "2026-12-01",
+      "status": "replied_no",
+      "category": "watch",
+      "thread_id": "1a2319ebc99493a3"
+    },
+    {
+      "company": "STEK",
+      "email": "info@stek-usa.com",
+      "date": "2026-12-01",
+      "status": "replied_no",
+      "category": "automotive_film",
+      "thread_id": "1a2319f95ae9aa3d"
+    },
+    {
+      "company": "Jonsbo",
+      "email": "marketing@jonsbo.com",
+      "date": "2026-12-01",
+      "status": "replied_no",
+      "category": "pc_hardware",
+      "thread_id": "1a2319d2c06fc6e1"
+    },
+    {
+      "company": "SaltStick (Alete Active Nutrition)",
+      "email": "support@aletenutrition.zendesk.com",
+      "date": "2026-11-28",
+      "status": "replied_no",
+      "category": "sports_nutrition",
+      "thread_id": "1a222251792601d3"
+    },
+    {
+      "company": "Olsa Tools",
+      "email": "support@olsatools.com",
+      "date": "2026-11-28",
+      "status": "replied_no",
+      "category": "tools",
+      "thread_id": "1a222275d9ce8b85"
+    },
+    {
+      "company": "Atomic Filament",
+      "email": "support@atomicfilament.com",
+      "date": "2026-12-01",
+      "status": "replied_no",
+      "category": "3d_printing",
+      "thread_id": "1a2319aa659fba11"
+    },
+    {
+      "company": "Quad Lock",
+      "email": "support@quadlockcase.com",
+      "date": "2026-11-28",
+      "status": "replied_no",
+      "category": "tech_accessories",
+      "thread_id": "1a2222763b44e513"
+    },
+    {
+      "company": "Kiwi Ears",
+      "email": "support@kiwiears.com",
+      "date": "2026-11-28",
+      "status": "replied_no",
+      "category": "audio_tech",
+      "thread_id": "1a22224a9ec3af97"
+    },
+    {
+      "company": "Nextbase",
+      "email": "sales@nextbase.co.uk",
+      "date": "2026-11-26",
+      "status": "replied_interested",
+      "category": "tech_cameras",
+      "thread_id": "1a217da641ae8246"
+    },
+    {
+      "company": "Captions",
+      "email": "hello@captions.ai",
+      "date": "2026-11-26",
+      "status": "replied_no",
+      "category": "creator_software",
+      "thread_id": "1a217db2db207dc4"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-07-01T20:31:30.256Z"
+  "last_updated": "2026-12-02T12:06:21Z"
 }
