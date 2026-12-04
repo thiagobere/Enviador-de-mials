@@ -12045,6 +12045,312 @@
       "category": "3d_printing",
       "thread_id": "1a231a1d01b85702",
       "language": "en"
+    },
+    {
+      "company": "ITBA",
+      "email": "relacionesparaeldesarrollo@itba.edu.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "university",
+      "thread_id": "1a240f9e8d5126ed",
+      "language": "es"
+    },
+    {
+      "company": "UADE",
+      "email": "fain@uade.edu.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "university",
+      "thread_id": "1a240f9f5cf658d6",
+      "language": "es"
+    },
+    {
+      "company": "Universidad de Palermo",
+      "email": "informes@palermo.edu",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "university",
+      "thread_id": "1a240fa035056638",
+      "language": "es"
+    },
+    {
+      "company": "Universidad de Belgrano",
+      "email": "comunica@ub.edu.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "university",
+      "thread_id": "1a240fa11511384b",
+      "language": "es"
+    },
+    {
+      "company": "Universidad Favaloro",
+      "email": "informes@favaloro.edu.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "university",
+      "thread_id": "1a240fa1e9f948ac",
+      "language": "es"
+    },
+    {
+      "company": "Universidad Blas Pascal",
+      "email": "informes@ubp.edu.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "university",
+      "thread_id": "1a240fa2b6210e88",
+      "language": "es"
+    },
+    {
+      "company": "Universidad del Salvador",
+      "email": "info@usal.edu.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "university",
+      "thread_id": "1a240fa659f308ed",
+      "language": "es"
+    },
+    {
+      "company": "Universidad Torcuato Di Tella",
+      "email": "comunicaciones@utdt.edu",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "university",
+      "thread_id": "1a240fa720448b26",
+      "language": "es"
+    },
+    {
+      "company": "Solo TC",
+      "email": "contacto@solotc.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "motorsport_media",
+      "thread_id": "1a240fa7f48b0f33",
+      "language": "es"
+    },
+    {
+      "company": "Campeones",
+      "email": "produccion@campeones.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "motorsport_media",
+      "thread_id": "1a240fa8c48bd4e7",
+      "language": "es"
+    },
+    {
+      "company": "TC2000",
+      "email": "prensa@tc2000.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "motorsport_series",
+      "thread_id": "1a240fa9a0584a28",
+      "language": "es"
+    },
+    {
+      "company": "Motor.es",
+      "email": "info@motor.es",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "automotive_media",
+      "thread_id": "1a240faa78d1e08a",
+      "language": "es"
+    },
+    {
+      "company": "Diariomotor",
+      "email": "contacto@diariomotor.com",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "automotive_media",
+      "thread_id": "1a240fab555543de",
+      "language": "es"
+    },
+    {
+      "company": "MotorLand Aragón",
+      "email": "marketing@motorlandaragon.com",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "circuit_karting",
+      "thread_id": "1a240fac0a31f018",
+      "language": "es"
+    },
+    {
+      "company": "Circuito de Navarra",
+      "email": "info@circuitodenavarra.com",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "circuit_karting",
+      "thread_id": "1a240fb0720ecce2",
+      "language": "es"
+    },
+    {
+      "company": "Museo y Circuito Fernando Alonso",
+      "email": "eventos@fernandoalonso.com",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "circuit_karting",
+      "thread_id": "1a240fb150f6b1e0",
+      "language": "es"
+    },
+    {
+      "company": "Circuito del Jarama",
+      "email": "info@jarama.org",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "circuit",
+      "thread_id": "1a240fb21a6cc833",
+      "language": "es"
+    },
+    {
+      "company": "Circuito de Jerez",
+      "email": "info@circuitodejerez.com",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "circuit",
+      "thread_id": "1a240fb2f8062b99",
+      "language": "es"
+    },
+    {
+      "company": "Circuit Ricardo Tormo",
+      "email": "contacto@circuitricardotormo.com",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "circuit",
+      "thread_id": "1a240fb3c71cf002",
+      "language": "es"
+    },
+    {
+      "company": "Circuit de Barcelona-Catalunya",
+      "email": "msegura@circuitcat.com",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "circuit",
+      "thread_id": "1a240fb4a26961d1",
+      "language": "es"
+    },
+    {
+      "company": "Beta Motor Argentina",
+      "email": "contacto@betamotor.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "motorcycles",
+      "thread_id": "1a240fb582d98efc",
+      "language": "es"
+    },
+    {
+      "company": "Benelli Argentina",
+      "email": "responde@benelliargentina.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "motorcycles",
+      "thread_id": "1a240fb64b5bb6d3",
+      "language": "es"
+    },
+    {
+      "company": "Sadar",
+      "email": "ventas@sadar.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "auto_parts",
+      "thread_id": "1a240fbabcba7ee2",
+      "language": "es"
+    },
+    {
+      "company": "Revigal",
+      "email": "info@revigal.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a240fbb8d96bc89",
+      "language": "es"
+    },
+    {
+      "company": "Ferrazzi",
+      "email": "info@ferrazzi.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "car_audio_accessories",
+      "thread_id": "1a240fbc6d792151",
+      "language": "es"
+    },
+    {
+      "company": "Truper",
+      "email": "marca@truper.com",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a240fbd38087449",
+      "language": "es"
+    },
+    {
+      "company": "Ruhlmann",
+      "email": "ventas@ruhlmann.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a240fbe1cda52d7",
+      "language": "es"
+    },
+    {
+      "company": "Life Pro Nutrition",
+      "email": "info@lifepronutrition.com",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a240fbee4602538",
+      "language": "es"
+    },
+    {
+      "company": "Yerba Mate Piporé",
+      "email": "info@pipore.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "beverage",
+      "thread_id": "1a240fbfb147310b",
+      "language": "es"
+    },
+    {
+      "company": "Yerba Andresito",
+      "email": "info@yerbaandresito.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "beverage",
+      "thread_id": "1a240fc095e255ee",
+      "language": "es"
+    },
+    {
+      "company": "PPI - Portfolio Personal Inversiones",
+      "email": "consultas@portfoliopersonal.com",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "fintech",
+      "thread_id": "1a240fc4f1d86437",
+      "language": "es"
+    },
+    {
+      "company": "Armytech",
+      "email": "ventas@armytech.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "tech_gaming",
+      "thread_id": "1a240fc5c3c32ade",
+      "language": "es"
+    },
+    {
+      "company": "Integrados Argentinos",
+      "email": "info@integradosargentinos.com",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "tech_gaming",
+      "thread_id": "1a240fc69f0f8755",
+      "language": "es"
+    },
+    {
+      "company": "Soul (Megga)",
+      "email": "info@megga.com.ar",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "tech_accessories",
+      "thread_id": "1a240fc77eb0df29",
+      "language": "es"
     }
   ],
   "pending_response": [],
