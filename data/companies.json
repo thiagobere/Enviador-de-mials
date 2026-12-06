@@ -13741,6 +13741,30 @@
       "status": "sent",
       "category": "automotive_lifestyle",
       "thread_id": "1a24b5a129c4204f"
+    },
+    {
+      "company": "Horizn Studios",
+      "email": "influencers@horizn-studios.com",
+      "date": "2026-12-06",
+      "status": "sent",
+      "category": "luggage",
+      "thread_id": "1a24b5a3f330bf57"
+    },
+    {
+      "company": "Dodo Juice",
+      "email": "shop@dodojuice.com",
+      "date": "2026-12-06",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a24b5a57c5bd3ef"
+    },
+    {
+      "company": "Carl Friedrik",
+      "email": "press@carlfriedrik.com",
+      "date": "2026-12-06",
+      "status": "sent",
+      "category": "luggage",
+      "thread_id": "1a24b5a712ec0313"
     }
   ],
   "pending_response": [],
