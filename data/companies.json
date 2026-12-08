@@ -13765,6 +13765,790 @@
       "status": "sent",
       "category": "luggage",
       "thread_id": "1a24b5a712ec0313"
+    },
+    {
+      "company": "Pulse Tuning",
+      "email": "info@pulsetuning.com.au",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_engines",
+      "thread_id": "1a255ad86519563b"
+    },
+    {
+      "company": "Point Karting",
+      "email": "info@pointkarting.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255ad92ea000bb"
+    },
+    {
+      "company": "J3 Competition",
+      "email": "media@j3competition.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_distributor",
+      "thread_id": "1a255ad9f128842a"
+    },
+    {
+      "company": "GSpeed",
+      "email": "sales@gspeed.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a255adac94975f0"
+    },
+    {
+      "company": "Ace Race Parts",
+      "email": "sales@aceraceparts.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "motorsport_fabrication",
+      "thread_id": "1a255adb83d919d9"
+    },
+    {
+      "company": "AC Motorsport",
+      "email": "info@acmotorsport.be",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a255adc7c984a90"
+    },
+    {
+      "company": "OG Racing",
+      "email": "info@ogracing.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "racing_gear_shop",
+      "thread_id": "1a255add2c614412"
+    },
+    {
+      "company": "Call To Grid",
+      "email": "info@calltogrid.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "karting_gear",
+      "thread_id": "1a255ade15a9d7f9"
+    },
+    {
+      "company": "GSM Performance",
+      "email": "Sales@GSMPerformance.co.uk",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "racing_safety_gear",
+      "thread_id": "1a255adedd8b7150"
+    },
+    {
+      "company": "RACE RESULT",
+      "email": "info@raceresult.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "telemetry",
+      "thread_id": "1a255adf87d13dde"
+    },
+    {
+      "company": "HDC Manufacturing",
+      "email": "sales@hdcmfg.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a255ae4741fe59f"
+    },
+    {
+      "company": "Azusa Engineering",
+      "email": "sales@azusaeng.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a255ae525f20851"
+    },
+    {
+      "company": "Collison Racing",
+      "email": "info@collisonracing.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255ae61411f623"
+    },
+    {
+      "company": "Dinardo Karting",
+      "email": "info@dinardokarting.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255ae6c9916eca"
+    },
+    {
+      "company": "DMJ Karting",
+      "email": "info@dmjracing.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255ae7a022249d"
+    },
+    {
+      "company": "Innisfil Indy Karting",
+      "email": "racing@innisfilindy.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255ae86413e9d0"
+    },
+    {
+      "company": "Kart Works Canada",
+      "email": "sales@kartworks.ca",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255ae950e8f009"
+    },
+    {
+      "company": "Overdrive Motorsports",
+      "email": "info@overdrivekarts.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255aea08d7b0ff"
+    },
+    {
+      "company": "Premier Karting",
+      "email": "Info@premierkarting.ca",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255aeaefee6a58"
+    },
+    {
+      "company": "Racing Edge Motorsports",
+      "email": "info@racingedgemotorsports.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255aebb3c90df2"
+    },
+    {
+      "company": "SKZ Motorsports",
+      "email": "info@skzmotorsports.ca",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255af0f7b60651"
+    },
+    {
+      "company": "SRA Karting",
+      "email": "info@srakarting.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255af1be4cba9b"
+    },
+    {
+      "company": "Sudbury Kartsport",
+      "email": "info@sudburykartsport.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255af2867fac5a"
+    },
+    {
+      "company": "Lightning Race Gear",
+      "email": "Sales@LightningRaceGear.co.nz",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "karting_gear",
+      "thread_id": "1a255af37d9e975a"
+    },
+    {
+      "company": "Kartzone",
+      "email": "sales@kartzone.co.nz",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255af423b0690f"
+    },
+    {
+      "company": "Kiwi Kart New Zealand",
+      "email": "sales@kiwikart.co.nz",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "karting_chassis",
+      "thread_id": "1a255af4f9e8beac"
+    },
+    {
+      "company": "Racetech Racing Supplies",
+      "email": "sales@racetech.co.nz",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255af5d192361b"
+    },
+    {
+      "company": "Findlay Motorsport",
+      "email": "info@findlaymotorsport.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255af6a86835a3"
+    },
+    {
+      "company": "Project One Racing",
+      "email": "enquiry@projectone-racing.co.uk",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "karting_chassis",
+      "thread_id": "1a255af770f0be54"
+    },
+    {
+      "company": "Red Graphix",
+      "email": "Sales@redgraphix.co.uk",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_graphics",
+      "thread_id": "1a255af858101d7e"
+    },
+    {
+      "company": "TK Sportswear",
+      "email": "info@tksports.co.uk",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "karting_gear",
+      "thread_id": "1a255afd304e5b93"
+    },
+    {
+      "company": "LH Motorsport",
+      "email": "sales@lhmotorsport.co.uk",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "1a255afe05770e56"
+    },
+    {
+      "company": "Alpha Motorsport",
+      "email": "info@alphamotorsport.com.au",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "karting_chassis",
+      "thread_id": "1a255afed9e056b9"
+    },
+    {
+      "company": "LL Racing",
+      "email": "info@llracing.hu",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "racing_safety_gear",
+      "thread_id": "1a255affb4e8f52d"
+    },
+    {
+      "company": "Orbis Seguros",
+      "email": "atencionalcliente@orbiseguros.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "insurance",
+      "thread_id": "1a255b006d1aaf42"
+    },
+    {
+      "company": "Kosiuko",
+      "email": "ventaonline@kosiuko.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "apparel_streetwear",
+      "thread_id": "1a255b01581f82bf"
+    },
+    {
+      "company": "Tersuave",
+      "email": "info@tersuave.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "automotive_paint",
+      "thread_id": "1a255b020e18f5f9"
+    },
+    {
+      "company": "Naldo Lombardi",
+      "email": "info@naldo.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "tech_retail",
+      "thread_id": "1a255b02fce4f6dd"
+    },
+    {
+      "company": "Norauto Argentina",
+      "email": "clientes@norauto.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "auto_parts_service",
+      "thread_id": "1a255b03c3fc599c"
+    },
+    {
+      "company": "Integrity Seguros",
+      "email": "consultas@integrityseguros.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "insurance",
+      "thread_id": "1a255b04b4010837"
+    },
+    {
+      "company": "Taverniti",
+      "email": "tavernititiendaonline@taverniti.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "apparel_streetwear",
+      "thread_id": "1a255b098de50f28"
+    },
+    {
+      "company": "Bowen",
+      "email": "atencionalcliente@bowenlondon.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "apparel",
+      "thread_id": "1a255b0a73900fd2"
+    },
+    {
+      "company": "Gonher",
+      "email": "csagonher@grupogonher.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "lubricants_auto_parts",
+      "thread_id": "1a255b0b21bcddc3"
+    },
+    {
+      "company": "Albocar",
+      "email": "albocar@albocar.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a255b0c0e51d4b9"
+    },
+    {
+      "company": "Cepicar",
+      "email": "info@cepicar.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a255b0cc488586b"
+    },
+    {
+      "company": "Laffitte Detail",
+      "email": "info@laffitte.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a255b0da39d07ab"
+    },
+    {
+      "company": "Kill",
+      "email": "tienda@kill.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "apparel_streetwear",
+      "thread_id": "1a255b0e86d0a322"
+    },
+    {
+      "company": "Authogar",
+      "email": "atencion@authogar.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "tech_retail",
+      "thread_id": "1a255b0f54a99cf9"
+    },
+    {
+      "company": "Prudencia Seguros",
+      "email": "prudencia@prudenciaseguros.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "insurance",
+      "thread_id": "1a255b10211cf5a9"
+    },
+    {
+      "company": "Derco",
+      "email": "ccenter@derco.cl",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "automotive_dealer",
+      "thread_id": "1a255b10e94341fa"
+    },
+    {
+      "company": "Le Coq Sportif Argentina",
+      "email": "eshop@lecoqsportif.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sports_apparel",
+      "thread_id": "1a255b15b1c515b7"
+    },
+    {
+      "company": "Victoria Seguros",
+      "email": "comercial@victoria.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "insurance",
+      "thread_id": "1a255b169cda4590"
+    },
+    {
+      "company": "Parana Seguros",
+      "email": "cis@paranaseguros.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "insurance",
+      "thread_id": "1a255b176ad6c5ee"
+    },
+    {
+      "company": "Cyberpuerta",
+      "email": "info@cyberpuerta.mx",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "tech_retail",
+      "thread_id": "1a255b182bfcf2d8"
+    },
+    {
+      "company": "Quaker State Mexico",
+      "email": "contacto@quakerstate.com.mx",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "1a255b1904f4a4a8"
+    },
+    {
+      "company": "Hamburgo Seguros",
+      "email": "contacto@hamburgoseguros.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "insurance",
+      "thread_id": "1a255b19f51eb636"
+    },
+    {
+      "company": "San Andres Suplementos",
+      "email": "info@sasuplementos.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a255b1ad1263c2b"
+    },
+    {
+      "company": "Proforce",
+      "email": "info@proforce.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sports_apparel",
+      "thread_id": "1a255b1b81ee71f6"
+    },
+    {
+      "company": "El Ganso",
+      "email": "atencioncliente@elganso.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "apparel",
+      "thread_id": "1a255b1c6d94db1b"
+    },
+    {
+      "company": "Joma",
+      "email": "atencioncliente@joma-sport.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sports_apparel",
+      "thread_id": "1a255b1d3d133538"
+    },
+    {
+      "company": "X-28 Alarmas",
+      "email": "info@x-28.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "car_security",
+      "thread_id": "1a255b21ea0a701a"
+    },
+    {
+      "company": "Smart Fit Argentina",
+      "email": "prensa@smartfit.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "fitness",
+      "thread_id": "1a255b22cb28d432"
+    },
+    {
+      "company": "Positron",
+      "email": "pstbaires@pstarg.com.ar",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "car_security",
+      "thread_id": "1a255b23bc3164b1"
+    },
+    {
+      "company": "Alibre",
+      "email": "hello@alibre.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "cad_software",
+      "thread_id": "1a255b246ab9ff1b"
+    },
+    {
+      "company": "Alphacool",
+      "email": "info@alphacool.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "pc_components",
+      "thread_id": "1a255b25294c664d"
+    },
+    {
+      "company": "Inno3D",
+      "email": "marketing@inno3d.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "pc_components",
+      "thread_id": "1a255b26006af469"
+    },
+    {
+      "company": "Infinit Eyewear",
+      "email": "hello@infiniteyewear.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sunglasses",
+      "thread_id": "1a255b26c9f4023a"
+    },
+    {
+      "company": "Raketa",
+      "email": "info@raketa.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a255b27a6af53dc"
+    },
+    {
+      "company": "Tockr",
+      "email": "info@tockr.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a255b286d617aba"
+    },
+    {
+      "company": "SimLine",
+      "email": "info@simline.eu",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b292eea160a"
+    },
+    {
+      "company": "Sternglas",
+      "email": "support@sternglas.de",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a255b2de92596b4"
+    },
+    {
+      "company": "Drive Game Seat",
+      "email": "info@drivegameseat.it",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b2ec6ee0c16"
+    },
+    {
+      "company": "MySim",
+      "email": "info@mysim.ca",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b2f91c4541d"
+    },
+    {
+      "company": "L'Atelier du Simu",
+      "email": "contact@latelier-du-simu.fr",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b3060cf59a6"
+    },
+    {
+      "company": "Pit Lane Sim Racing",
+      "email": "general@pitlanesimracing.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b31330f4eab"
+    },
+    {
+      "company": "Zenkai Racing",
+      "email": "info@zenkairacing.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b3208113d2e"
+    },
+    {
+      "company": "BSimRacing",
+      "email": "contact@bsimracing.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_media",
+      "thread_id": "1a255b32c5c8862c"
+    },
+    {
+      "company": "3D-Fuel",
+      "email": "sales@3dfuel.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "3d_printing_filament",
+      "thread_id": "1a255b33b79fe7ff"
+    },
+    {
+      "company": "Slice Engineering",
+      "email": "info@sliceengineering.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a255b347200703a"
+    },
+    {
+      "company": "Ollech & Wajs",
+      "email": "contact@ow-watch.ch",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a255b354e00a0df"
+    },
+    {
+      "company": "Competition Company (Rennsport)",
+      "email": "info@competition.company",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_software",
+      "thread_id": "1a255b39e3740098"
+    },
+    {
+      "company": "Pas Normal Studios",
+      "email": "sales@pasnormalstudios.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "lifestyle_apparel",
+      "thread_id": "1a255b3acdb6d349"
+    },
+    {
+      "company": "Simcontrols",
+      "email": "info@simcontrols.eu",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b3ba2567d83"
+    },
+    {
+      "company": "Simtag",
+      "email": "info@simtag.eu",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b3c6f5f6e44"
+    },
+    {
+      "company": "G-Performance",
+      "email": "info@gperformance.eu",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b3d317852e4"
+    },
+    {
+      "company": "NSH Racing",
+      "email": "info@nsh-racing.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b3e10c06578"
+    },
+    {
+      "company": "Lithios Beverages",
+      "email": "press@drinklithios.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "hydration_drink",
+      "thread_id": "1a255b3ece57d9f1"
+    },
+    {
+      "company": "Retrospectacle",
+      "email": "info@retrospectacle.co.uk",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sunglasses",
+      "thread_id": "1a255b3f990ad8aa"
+    },
+    {
+      "company": "Simufy",
+      "email": "info@simufy.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b40683fbd8c"
+    },
+    {
+      "company": "Simracewebshop",
+      "email": "info@simracewebshop.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b41243b881a"
+    },
+    {
+      "company": "SimTorque",
+      "email": "support@simtorque.co.uk",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_motion",
+      "thread_id": "1a255b46116fdb08"
+    },
+    {
+      "company": "Fiberthree",
+      "email": "contact@fiberthree.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "3d_printing_filament",
+      "thread_id": "1a255b46dccaf4f4"
+    },
+    {
+      "company": "MatterHackers",
+      "email": "sales@matterhackers.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a255b47bbf2722f"
+    },
+    {
+      "company": "Sim Racer UK",
+      "email": "enquiry@simracer.uk",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b488ec27b3a"
+    },
+    {
+      "company": "Hydrant",
+      "email": "hello@drinkhydrant.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "hydration_drink",
+      "thread_id": "1a255b49462d038f"
+    },
+    {
+      "company": "The French Simracer",
+      "email": "contact@thefrenchsimracer.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a255b4a372d004e"
+    },
+    {
+      "company": "Simracing-PC",
+      "email": "mail@simracing-pc.de",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "sim_racing_pc",
+      "thread_id": "1a255b4af9b9485b"
+    },
+    {
+      "company": "Bravur Watches",
+      "email": "info@bravurwatches.com",
+      "date": "2026-12-08",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a255b4ba1f7b3fb"
     }
   ],
   "pending_response": [],
