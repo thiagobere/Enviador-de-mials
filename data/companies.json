@@ -2199,9 +2199,97 @@
       "status": "sent",
       "category": "general",
       "thread_id": ""
+    },
+    {
+      "company": "Leofoto",
+      "email": "marketing@leofoto.cn",
+      "date": "2026-12-06",
+      "status": "replied_no",
+      "category": "camera_gear",
+      "thread_id": "1a24b59b166336bb"
+    },
+    {
+      "company": "Kartstore International",
+      "email": "info@kartstoreinternational.com",
+      "date": "2026-12-06",
+      "status": "replied_no",
+      "category": "karting_parts",
+      "thread_id": "1a24b57fc373fb48"
+    },
+    {
+      "company": "Red Graphix",
+      "email": "sales@redgraphix.co.uk",
+      "date": "2026-12-08",
+      "status": "replied_no",
+      "category": "karting_graphics",
+      "thread_id": "1a255af858101d7e"
+    },
+    {
+      "company": "New-Line Racing",
+      "email": "info@new-lineracing.com",
+      "date": "2026-12-04",
+      "status": "replied_no",
+      "category": "karting_parts",
+      "thread_id": "1a241048fd0acb6c"
+    },
+    {
+      "company": "raceparts.cc",
+      "email": "info@raceparts.cc",
+      "date": "2026-12-06",
+      "status": "replied_no",
+      "category": "karting_parts",
+      "thread_id": "1a24b57bdba269a1"
+    },
+    {
+      "company": "Autosport Labs",
+      "email": "sales@autosportlabs.com",
+      "date": "2026-11-18",
+      "status": "replied_interested",
+      "category": "telemetry",
+      "thread_id": "1a1ee9cb9a0cdcb9"
+    },
+    {
+      "company": "Pro-Bolt",
+      "email": "sales@pro-bolt.com",
+      "date": "2026-12-04",
+      "status": "replied_interested",
+      "category": "motorsport_hardware",
+      "thread_id": "1a24104b51b62d78"
+    },
+    {
+      "company": "OpusClip",
+      "email": "partnership@opus.pro",
+      "date": "2026-11-23",
+      "status": "replied_interested",
+      "category": "tech_creator_tools",
+      "thread_id": "1a208557bfb3be67"
+    },
+    {
+      "company": "Elecrow",
+      "email": "info@elecrow.com",
+      "date": "2026-12-04",
+      "status": "replied_no",
+      "category": "tech",
+      "thread_id": "1a253e18c06834bd"
+    },
+    {
+      "company": "Le Coq Sportif Argentina",
+      "email": "support@lecoqsportif8398.zendesk.com",
+      "date": "2026-12-08",
+      "status": "replied_no",
+      "category": "apparel",
+      "thread_id": "1a255b3b391193c2"
+    },
+    {
+      "company": "Kart Works Canada",
+      "email": "sales@kartworks.ca",
+      "date": "2026-12-08",
+      "status": "bounce",
+      "category": "karting_parts",
+      "thread_id": "1a255ae950e8f009"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-07-01T20:31:30.256Z"
+  "last_updated": "2026-12-09T12:05:45.273189Z"
 }
