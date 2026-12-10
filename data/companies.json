@@ -17470,9 +17470,441 @@
       "status": "sent",
       "category": "sim_racing_hardware",
       "thread_id": "1a255b3208113d2e"
+    },
+    {
+      "company": "Menzerna",
+      "email": "office@menzerna.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a25fed38024b4e4",
+      "language": "en"
+    },
+    {
+      "company": "IGL Coatings",
+      "email": "sales@iglcoatings.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a25fed44fb6c48d",
+      "language": "en"
+    },
+    {
+      "company": "Fra-Ber",
+      "email": "info@fraber.it",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a25fed537594c61",
+      "language": "en"
+    },
+    {
+      "company": "TiAL Sport",
+      "email": "sales@tialsport.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fed5e5aef6fd",
+      "language": "en"
+    },
+    {
+      "company": "GiroDisc",
+      "email": "info@girodisc.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fed6c39932dd",
+      "language": "en"
+    },
+    {
+      "company": "Supersprint",
+      "email": "info@supersprint.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fed79bae207b",
+      "language": "en"
+    },
+    {
+      "company": "Ragazzon",
+      "email": "info@ragazzon.it",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fed84473ffd7",
+      "language": "en"
+    },
+    {
+      "company": "Setrab",
+      "email": "info-oilcoolers@setrab.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fed9237e7cf8",
+      "language": "en"
+    },
+    {
+      "company": "IBEA Carburettors",
+      "email": "ibea@ibea.it",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a25fedd944cdf7f",
+      "language": "en"
+    },
+    {
+      "company": "Race-Keeper",
+      "email": "info@race-keeper.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "racing_data",
+      "thread_id": "1a25fede5a3bb537",
+      "language": "en"
+    },
+    {
+      "company": "Syvecs",
+      "email": "sales@syvecs.co.uk",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "racing_data",
+      "thread_id": "1a25fedf21c3c816",
+      "language": "en"
+    },
+    {
+      "company": "Your Data Driven",
+      "email": "hello@yourdatadriven.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "racing_data",
+      "thread_id": "1a25fedff5779509",
+      "language": "en"
+    },
+    {
+      "company": "Tenzi",
+      "email": "handel@tenzi.pl",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a25fee0da857d94",
+      "language": "en"
+    },
+    {
+      "company": "Nanolex",
+      "email": "info@nanolex.de",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a25fee19d14e660",
+      "language": "en"
+    },
+    {
+      "company": "Autosol",
+      "email": "info@autosol.de",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a25fee2686f8a91",
+      "language": "en"
+    },
+    {
+      "company": "CRC Industries",
+      "email": "general@crcind.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "1a25fee326ca3a8a",
+      "language": "en"
+    },
+    {
+      "company": "Berryman Products",
+      "email": "info@berrymanproducts.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "1a25fee75c8f8a40",
+      "language": "en"
+    },
+    {
+      "company": "Megan Racing",
+      "email": "info@meganracing.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fee827198c6a",
+      "language": "en"
+    },
+    {
+      "company": "Compomotive",
+      "email": "sales@comp.co.uk",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fee8f7bbaf40",
+      "language": "en"
+    },
+    {
+      "company": "Tarox",
+      "email": "info@tarox.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fee9b38a5687",
+      "language": "en"
+    },
+    {
+      "company": "Performance Friction (PFC Brakes)",
+      "email": "racesales@pfcbrakes.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25feea85e69ff1",
+      "language": "en"
+    },
+    {
+      "company": "Wagner Tuning",
+      "email": "info@wagner-tuning.de",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25feeb72c86f0e",
+      "language": "en"
+    },
+    {
+      "company": "Wiring Specialties",
+      "email": "sales@wiringspecialties.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25feec31748251",
+      "language": "en"
+    },
+    {
+      "company": "Polytop",
+      "email": "info@polytop.de",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a25feecf7416adb",
+      "language": "en"
+    },
+    {
+      "company": "Ewocar",
+      "email": "info@ewocar.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a25fef16297384f",
+      "language": "en"
+    },
+    {
+      "company": "Shiny Garage",
+      "email": "sales@shinygarage.pl",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a25fef24978b325",
+      "language": "en"
+    },
+    {
+      "company": "Duragloss",
+      "email": "info@duragloss.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "1a25fef3104f3ad3",
+      "language": "en"
+    },
+    {
+      "company": "SPA Turbo",
+      "email": "international@spaturbo.com.br",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fef3ff13fd11",
+      "language": "en"
+    },
+    {
+      "company": "KartPulse",
+      "email": "james@kartpulse.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "racing_data",
+      "thread_id": "1a25fef4bef9bfe8",
+      "language": "en"
+    },
+    {
+      "company": "Aspen Fuel",
+      "email": "info@aspen.se",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "1a25fef58e29e359",
+      "language": "en"
+    },
+    {
+      "company": "Rymax Lubricants",
+      "email": "info@rymax-lubricants.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "1a25fef654819c03",
+      "language": "en"
+    },
+    {
+      "company": "Kennol",
+      "email": "info@kennol.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "1a25fef716a2239f",
+      "language": "en"
+    },
+    {
+      "company": "Wolver",
+      "email": "info@wolverlab.de",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "1a25fefb5ad29333",
+      "language": "en"
+    },
+    {
+      "company": "Hotchkis Sport Suspension",
+      "email": "sales@hotchkis.net",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fefc005280c4",
+      "language": "en"
+    },
+    {
+      "company": "GAZ Shocks",
+      "email": "enquiries@gazshocks.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fefcfc8f075a",
+      "language": "en"
+    },
+    {
+      "company": "Protech Shocks",
+      "email": "info@protechshocks.co.uk",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fefda100d420",
+      "language": "en"
+    },
+    {
+      "company": "Reiger Suspension",
+      "email": "info@reigersuspension.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25fefe982b8b5d",
+      "language": "en"
+    },
+    {
+      "company": "Quaife",
+      "email": "info@quaife.co.uk",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25feff50697ef0",
+      "language": "en"
+    },
+    {
+      "company": "Sadev",
+      "email": "info@sadev.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25ff003d5bfb47",
+      "language": "en"
+    },
+    {
+      "company": "Hewland",
+      "email": "info@hewland.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25ff00cc115677",
+      "language": "en"
+    },
+    {
+      "company": "Holinger",
+      "email": "info@holinger.com.au",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25ff051f52c934",
+      "language": "en"
+    },
+    {
+      "company": "Sabó",
+      "email": "contato@sabo.com.br",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_parts",
+      "thread_id": "1a25ff05cc5e60e0",
+      "language": "en"
+    },
+    {
+      "company": "Vitafor",
+      "email": "contato@vitafor.com.br",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a25ff06988f7f6d",
+      "language": "en"
+    },
+    {
+      "company": "New Millen",
+      "email": "contato@newmillen.com.br",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a25ff0763c1d553",
+      "language": "en"
+    },
+    {
+      "company": "Adaptogen Science",
+      "email": "contato@adaptogen.com.br",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a25ff082bcc2e4b",
+      "language": "en"
+    },
+    {
+      "company": "Fremax",
+      "email": "fremax@fremax.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_parts",
+      "thread_id": "1a25ff090d3c8cc8",
+      "language": "en"
+    },
+    {
+      "company": "Fras-le",
+      "email": "ventas@fras-le.com.ar",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "1a25ff09cb45237f",
+      "language": "es"
+    },
+    {
+      "company": "Karting Córdoba",
+      "email": "info@kartingcordoba.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff0ab573448d",
+      "language": "es"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-10T12:05:38.466979Z"
+  "last_updated": "2026-12-10T12:32:26.726630+00:00"
 }
