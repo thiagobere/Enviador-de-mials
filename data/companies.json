@@ -17902,9 +17902,315 @@
       "category": "karting",
       "thread_id": "1a25ff0ab573448d",
       "language": "es"
+    },
+    {
+      "company": "Karting Plaza",
+      "email": "administracion@kartingplaza.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff0fddf90cea",
+      "language": "es"
+    },
+    {
+      "company": "Indoor Karting Barcelona",
+      "email": "contact@indoorkartingbarcelona.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff10a5ccaba7",
+      "language": "es"
+    },
+    {
+      "company": "Gené Karting Barcelona",
+      "email": "info@barcelonagenekarting.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff11996bdce5",
+      "language": "es"
+    },
+    {
+      "company": "Karting Penedès",
+      "email": "info@kartingpenedes.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff1240efa4fe",
+      "language": "es"
+    },
+    {
+      "company": "Carlos Sainz Center",
+      "email": "info@kartcsainz.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff133a1989bb",
+      "language": "es"
+    },
+    {
+      "company": "Karting Ángel Burgueño",
+      "email": "info@angelburgueno.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff141acb33ec",
+      "language": "es"
+    },
+    {
+      "company": "Karting Club Los Santos",
+      "email": "info@kartingclublossantos.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff14f5f19e19",
+      "language": "es"
+    },
+    {
+      "company": "Circuito Kotarr",
+      "email": "info@circuitokotarr.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff15be5dee85",
+      "language": "es"
+    },
+    {
+      "company": "Karting Magaluf",
+      "email": "kcsa@kartingmagaluf.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff1a0eaa0cb0",
+      "language": "es"
+    },
+    {
+      "company": "Kartódromo Lucas Guerrero",
+      "email": "info@kartodromovalencia.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff1af324dc60",
+      "language": "es"
+    },
+    {
+      "company": "Marlon Kart",
+      "email": "marlon@marlonkart.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff1ba75a172d",
+      "language": "es"
+    },
+    {
+      "company": "Circuito Internacional de Zuera",
+      "email": "info@circuitointernacionaldezuera.es",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff1c953bae5c",
+      "language": "es"
+    },
+    {
+      "company": "Henakart",
+      "email": "info@henakart.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff1d6b981174",
+      "language": "es"
+    },
+    {
+      "company": "Karting Salou",
+      "email": "reservas@kartingsalou.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff1e4d2b0625",
+      "language": "es"
+    },
+    {
+      "company": "Drivex Motorsport",
+      "email": "info@drivex.net",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "motorsport_team",
+      "thread_id": "1a25ff1f10335d40",
+      "language": "es"
+    },
+    {
+      "company": "Monlau",
+      "email": "info@monlau.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "education_motorsport",
+      "thread_id": "1a25ff1fcbc6037e",
+      "language": "es"
+    },
+    {
+      "company": "Racing Center G. Iglesias (Karting Alicante)",
+      "email": "info@racingcentergilesias.es",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff242b820e58",
+      "language": "es"
+    },
+    {
+      "company": "Ariza Racing (Karting Toledo)",
+      "email": "info@arizaracing.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff251d00f222",
+      "language": "es"
+    },
+    {
+      "company": "Karting Almería",
+      "email": "info@kartingalmeria.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff25d949f417",
+      "language": "es"
+    },
+    {
+      "company": "Karting La Vila (Karting Benidorm)",
+      "email": "info@kartinglavila.es",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff26a8c330c1",
+      "language": "es"
+    },
+    {
+      "company": "Kartódromo Checo Pérez",
+      "email": "informacion@kartodromochecoperez.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff2794598023",
+      "language": "es"
+    },
+    {
+      "company": "Karting Pilar",
+      "email": "info@kartingpilar.com.ar",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "1a25ff28789ce5d4",
+      "language": "es"
+    },
+    {
+      "company": "Key Biscayne",
+      "email": "comunicacion@keybiscayne.com.ar",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "apparel",
+      "thread_id": "1a25ff292a8d8f98",
+      "language": "es"
+    },
+    {
+      "company": "Drean",
+      "email": "contacto@drean.com.ar",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "electrodomesticos",
+      "thread_id": "1a25ff2a16505a33",
+      "language": "es"
+    },
+    {
+      "company": "Paladini",
+      "email": "info@paladini.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "food",
+      "thread_id": "1a25ff2e41af7086",
+      "language": "es"
+    },
+    {
+      "company": "Fantoche",
+      "email": "marketing@fantoche.com.ar",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "food_snacks",
+      "thread_id": "1a25ff2f04dbaa39",
+      "language": "es"
+    },
+    {
+      "company": "Marolio",
+      "email": "info@marolio.com.ar",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "food",
+      "thread_id": "1a25ff2ff3e84758",
+      "language": "es"
+    },
+    {
+      "company": "Tascani",
+      "email": "info@tascani.com.ar",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "apparel",
+      "thread_id": "1a25ff30c7a46d1d",
+      "language": "es"
+    },
+    {
+      "company": "Xion",
+      "email": "info@xion.com.ar",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "tech",
+      "thread_id": "1a25ff318e790ddd",
+      "language": "es"
+    },
+    {
+      "company": "Carsa",
+      "email": "contacto@carsa.com.ar",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "electrodomesticos_retail",
+      "thread_id": "1a25ff32651934e9",
+      "language": "es"
+    },
+    {
+      "company": "Blaisten",
+      "email": "info@blaisten.com.ar",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "retail",
+      "thread_id": "1a25ff333dc77b9a",
+      "language": "es"
+    },
+    {
+      "company": "Cacaolat",
+      "email": "info@cacaolat.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "beverage",
+      "thread_id": "1a25ff340c3f3d15",
+      "language": "es"
+    },
+    {
+      "company": "Reale Seguros",
+      "email": "reale@reale.es",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "insurance",
+      "thread_id": "1a25ff387c4969ce",
+      "language": "es"
+    },
+    {
+      "company": "FAE (Francisco Albero)",
+      "email": "fae@fae.es",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "automotive_parts",
+      "thread_id": "1a25ff393e6dcf81",
+      "language": "es"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-10T12:32:26.726630+00:00"
+  "last_updated": "2026-12-10T12:35:32.963186+00:00"
 }
