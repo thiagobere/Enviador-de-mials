@@ -15883,7 +15883,7 @@
       "company": "3DLAC",
       "email": "info@3dlac.com",
       "date": "2026-12-06",
-      "status": "sent",
+      "status": "replied_no",
       "category": "3d_printing",
       "thread_id": "1a24b5976df364ab"
     },
@@ -16675,7 +16675,7 @@
       "company": "raceparts.cc",
       "email": "info@raceparts.cc",
       "date": "2026-12-06",
-      "status": "replied_interested",
+      "status": "replied_no",
       "category": "motorsport_safety_gear",
       "thread_id": "1a24b57bdba269a1"
     },
@@ -17051,7 +17051,7 @@
       "company": "Le Coq Sportif Argentina",
       "email": "eshop@lecoqsportif.com",
       "date": "2026-12-08",
-      "status": "sent",
+      "status": "replied_no",
       "category": "sports_apparel",
       "thread_id": "1a255b15b1c515b7"
     },
@@ -17243,7 +17243,7 @@
       "company": "RACE RESULT",
       "email": "info@raceresult.com",
       "date": "2026-12-08",
-      "status": "sent",
+      "status": "replied_no",
       "category": "telemetry",
       "thread_id": "1a255adf87d13dde"
     },
@@ -17251,7 +17251,7 @@
       "company": "Racetech Racing Supplies",
       "email": "sales@racetech.co.nz",
       "date": "2026-12-08",
-      "status": "sent",
+      "status": "replied_no",
       "category": "kart_shop",
       "thread_id": "1a255af5d192361b"
     },
@@ -17474,5 +17474,5 @@
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-09T12:05:45.273189Z"
+  "last_updated": "2026-12-10T12:05:38.466979Z"
 }
