@@ -18208,9 +18208,171 @@
       "category": "automotive_parts",
       "thread_id": "1a25ff393e6dcf81",
       "language": "es"
+    },
+    {
+      "company": "RaceSpot TV",
+      "email": "contact@racespot.tv",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "sim_racing",
+      "thread_id": "1a25ff9b239ee384",
+      "language": "en"
+    },
+    {
+      "company": "DelanClip",
+      "email": "info@delanclip.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "sim_racing",
+      "thread_id": "1a25ff9c09d0d8ef",
+      "language": "en"
+    },
+    {
+      "company": "SOELPEC",
+      "email": "info@soelpec.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "sim_racing",
+      "thread_id": "1a25ff9cc2c3d700",
+      "language": "en"
+    },
+    {
+      "company": "BeamNG",
+      "email": "info@beamng.gmbh",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "sim_racing",
+      "thread_id": "1a25ff9d8c0496cb",
+      "language": "en"
+    },
+    {
+      "company": "Motorsport Games",
+      "email": "social@motorsportgames.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "sim_racing",
+      "thread_id": "1a25ff9e7e4eee39",
+      "language": "en"
+    },
+    {
+      "company": "Skypad",
+      "email": "hello@skypad.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "gaming_peripherals",
+      "thread_id": "1a25ff9f28e1e895",
+      "language": "en"
+    },
+    {
+      "company": "Quersus",
+      "email": "quersus@quersus.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "gaming_chairs",
+      "thread_id": "1a25ffa00fd146e9",
+      "language": "en"
+    },
+    {
+      "company": "Angelbird",
+      "email": "info@angelbird.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a25ffa0ddba70e6",
+      "language": "en"
+    },
+    {
+      "company": "Earthworks Audio",
+      "email": "info@earthworksaudio.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a25ffa1914cddce",
+      "language": "en"
+    },
+    {
+      "company": "Liqcreate",
+      "email": "info@liqcreate.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a25ffa6460e024f",
+      "language": "en"
+    },
+    {
+      "company": "Filament2Print",
+      "email": "info@filament2print.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a25ffa70755860d",
+      "language": "es"
+    },
+    {
+      "company": "Tecware",
+      "email": "marketing@tecware.co",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "gaming_peripherals",
+      "thread_id": "1a25ffa7f95a16e9",
+      "language": "en"
+    },
+    {
+      "company": "Durgod",
+      "email": "media@durgod.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "gaming_peripherals",
+      "thread_id": "1a25ffa8b1a105f3",
+      "language": "en"
+    },
+    {
+      "company": "Gateron",
+      "email": "marketing03@gateron.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "gaming_peripherals",
+      "thread_id": "1a25ffa979ac98f9",
+      "language": "en"
+    },
+    {
+      "company": "Wryst Watches",
+      "email": "sales@wrystwatches.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a25ffaa5b381690",
+      "language": "en"
+    },
+    {
+      "company": "Dextro Energy",
+      "email": "info@dextro-energy.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a25ffab08fa086b",
+      "language": "en"
+    },
+    {
+      "company": "Squeezy Sports Nutrition",
+      "email": "info@squeezy.de",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a25ffabf18b6e2c",
+      "language": "en"
+    },
+    {
+      "company": "Xenofit",
+      "email": "info@xenofit.de",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a25ffacb945df37",
+      "language": "en"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-10T12:35:32.963186+00:00"
+  "last_updated": "2026-12-10T12:43:29.373158+00:00"
 }
