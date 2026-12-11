@@ -10203,8 +10203,9 @@
       "status": "replied_interested",
       "category": "data_logging",
       "thread_id": "1a1ee9cb9a0cdcb9",
-      "last_reply": "2026-11-24",
-      "source": "gmail_sync_2026-11-26"
+      "last_reply": "2026-12-09",
+      "source": "gmail_sync_2026-11-26",
+      "notes": "Brent offers discount (no free product). 2026-12-09 asked: AIM dash on kart? other racing besides karting? — needs Thiago input"
     },
     {
       "company": "BRISK Spark Plugs",
@@ -15643,8 +15644,8 @@
       "category": "karting_chassis_parts",
       "thread_id": "1a24104080eac4cb",
       "language": "en",
-      "notes": "Warwick offered to pitch to boss; replied 2026-12-05 proposing parts discount for content",
-      "last_reply": "2026-12-05"
+      "notes": "Warwick offered to pitch to boss; replied 2026-12-05 proposing parts discount for content; 2026-12-09 Warwick suggests OTK distributor in Argentina, asks: do you race an OTK kart? — needs Thiago input",
+      "last_reply": "2026-12-09"
     },
     {
       "company": "TC2000",
@@ -17529,10 +17530,12 @@
       "company": "Ragazzon",
       "email": "info@ragazzon.it",
       "date": "2026-12-10",
-      "status": "sent",
+      "status": "replied_no",
       "category": "automotive_aftermarket",
       "thread_id": "1a25fed84473ffd7",
-      "language": "en"
+      "language": "en",
+      "notes": "Budget fully allocated; replied 2026-12-11, door open for next season",
+      "last_reply": "2026-12-11"
     },
     {
       "company": "Setrab",
@@ -17664,10 +17667,12 @@
       "company": "Wagner Tuning",
       "email": "info@wagner-tuning.de",
       "date": "2026-12-10",
-      "status": "sent",
+      "status": "replied_no",
       "category": "automotive_aftermarket",
       "thread_id": "1a25feeb72c86f0e",
-      "language": "en"
+      "language": "en",
+      "notes": "No new partnerships; replied 2026-12-11",
+      "last_reply": "2026-12-11"
     },
     {
       "company": "Wiring Specialties",
@@ -18222,10 +18227,12 @@
       "company": "DelanClip",
       "email": "info@delanclip.com",
       "date": "2026-12-10",
-      "status": "sent",
+      "status": "replied_no",
       "category": "sim_racing",
       "thread_id": "1a25ff9c09d0d8ef",
-      "language": "en"
+      "language": "en",
+      "notes": "Flight/truck sim focus only; replied 2026-12-11",
+      "last_reply": "2026-12-11"
     },
     {
       "company": "SOELPEC",
@@ -18294,10 +18301,12 @@
       "company": "Liqcreate",
       "email": "info@liqcreate.com",
       "date": "2026-12-10",
-      "status": "sent",
+      "status": "replied_no",
       "category": "3d_printing",
       "thread_id": "1a25ffa6460e024f",
-      "language": "en"
+      "language": "en",
+      "notes": "Small company, limited resources; replied 2026-12-11",
+      "last_reply": "2026-12-11"
     },
     {
       "company": "Filament2Print",
@@ -18357,10 +18366,12 @@
       "company": "Squeezy Sports Nutrition",
       "email": "info@squeezy.de",
       "date": "2026-12-10",
-      "status": "sent",
+      "status": "replied_no",
       "category": "sports_nutrition",
       "thread_id": "1a25ffabf18b6e2c",
-      "language": "en"
+      "language": "en",
+      "notes": "No distribution in Argentina (reply via R.Milenk@acs-vertrieb.de); replied 2026-12-11",
+      "last_reply": "2026-12-11"
     },
     {
       "company": "Xenofit",
@@ -18374,5 +18385,5 @@
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-10T12:43:29.373158+00:00"
+  "last_updated": "2026-12-11T12:05:21.724079+00:00"
 }
