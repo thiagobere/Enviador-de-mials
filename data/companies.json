@@ -19146,9 +19146,144 @@
       "category": "gaming_peripherals",
       "thread_id": "1a26a36915a0752d",
       "language": "en"
+    },
+    {
+      "company": "Krom Gaming",
+      "email": "krom@krom.com.es",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "gaming_peripherals",
+      "thread_id": "1a26a36ea555e94a",
+      "language": "es"
+    },
+    {
+      "company": "Zeapon",
+      "email": "market@zeapon.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a26a36f85e337f0",
+      "language": "en"
+    },
+    {
+      "company": "GVM",
+      "email": "info@gvmled.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "creator_tech",
+      "thread_id": "1a26a37055bec24c",
+      "language": "en"
+    },
+    {
+      "company": "Thinborne",
+      "email": "info@thinborne.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "phone_accessories",
+      "thread_id": "1a26a3713eff5eb8",
+      "language": "en"
+    },
+    {
+      "company": "ODrive Robotics",
+      "email": "info@odriverobotics.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "maker_electronics",
+      "thread_id": "1a26a371ff778dab",
+      "language": "en"
+    },
+    {
+      "company": "Oplite",
+      "email": "info@oplite.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "1a26a372caa6c6e8",
+      "language": "en"
+    },
+    {
+      "company": "Printed Solid",
+      "email": "sales@printedsolid.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a26a373813026f9",
+      "language": "en"
+    },
+    {
+      "company": "Freenove",
+      "email": "sale@freenove.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "maker_electronics",
+      "thread_id": "1a26a37449443425",
+      "language": "en"
+    },
+    {
+      "company": "Snakebyte",
+      "email": "partners@snakebyte.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "gaming_peripherals",
+      "thread_id": "1a26a378df4a15b9",
+      "language": "en"
+    },
+    {
+      "company": "ANBERNIC",
+      "email": "contact@anbernic.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "gaming_hardware",
+      "thread_id": "1a26a37989f677e1",
+      "language": "en"
+    },
+    {
+      "company": "PINE64",
+      "email": "info@pine64.org",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "maker_electronics",
+      "thread_id": "1a26a37a629107fc",
+      "language": "en"
+    },
+    {
+      "company": "Scyrox",
+      "email": "marketing@scyrox.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "gaming_peripherals",
+      "thread_id": "1a26a37b306ba404",
+      "language": "en"
+    },
+    {
+      "company": "Minisforum",
+      "email": "pr@minisforum.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "pc_hardware",
+      "thread_id": "1a26a37c1aafe2aa",
+      "language": "en"
+    },
+    {
+      "company": "Beelink",
+      "email": "beelink@bee-link.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "pc_hardware",
+      "thread_id": "1a26a37ccb697406",
+      "language": "en"
+    },
+    {
+      "company": "EarFun",
+      "email": "marketing@myearfun.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "tech_gadgets",
+      "thread_id": "1a26a37d9df0c598",
+      "language": "en"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-12T12:24:59.439191Z"
+  "last_updated": "2026-12-12T12:26:24.539634Z"
 }
