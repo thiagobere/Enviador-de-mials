@@ -18339,7 +18339,7 @@
       "company": "Gateron",
       "email": "marketing03@gateron.com",
       "date": "2026-12-10",
-      "status": "sent",
+      "status": "replied_no",
       "category": "gaming_peripherals",
       "thread_id": "1a25ffa979ac98f9",
       "language": "en"
@@ -18385,5 +18385,5 @@
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-11T12:05:21.724079+00:00"
+  "last_updated": "2026-12-12T12:10:00Z"
 }
