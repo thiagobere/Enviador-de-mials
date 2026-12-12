@@ -18381,9 +18381,342 @@
       "category": "sports_nutrition",
       "thread_id": "1a25ffacb945df37",
       "language": "en"
+    },
+    {
+      "company": "90 Racing",
+      "email": "sales@90racing.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a2e60b501745",
+      "language": "en"
+    },
+    {
+      "company": "NextKarting",
+      "email": "sales@nextkarting.co.uk",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a2e6d984b97d",
+      "language": "en"
+    },
+    {
+      "company": "Hyperco",
+      "email": "info@hypercoils.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "race_car_parts",
+      "thread_id": "1a26a2e7b4517fce",
+      "language": "en"
+    },
+    {
+      "company": "Swift Springs",
+      "email": "marketing@swiftsprings.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "race_car_parts",
+      "thread_id": "1a26a2e867808f55",
+      "language": "en"
+    },
+    {
+      "company": "Tilton Racing",
+      "email": "sales@tiltonracing.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "race_car_parts",
+      "thread_id": "1a26a2e94f9d1b13",
+      "language": "en"
+    },
+    {
+      "company": "Nitron Racing Shocks",
+      "email": "sales@nitron.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "race_car_parts",
+      "thread_id": "1a26a2ea1cbe920c",
+      "language": "en"
+    },
+    {
+      "company": "Speedcafe",
+      "email": "media@speedcafe.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "motorsport_media",
+      "thread_id": "1a26a2ee0526137f",
+      "language": "en"
+    },
+    {
+      "company": "The Race",
+      "email": "contactus@the-race.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "motorsport_media",
+      "thread_id": "1a26a2eecc96f773",
+      "language": "en"
+    },
+    {
+      "company": "Spring Mountain Motor Resort",
+      "email": "info@racespringmountain.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "racing_school",
+      "thread_id": "1a26a2efa737f281",
+      "language": "en"
+    },
+    {
+      "company": "ATL Fuel Cells",
+      "email": "sales@atlinc.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "race_car_parts",
+      "thread_id": "1a26a2f083d40dcd",
+      "language": "en"
+    },
+    {
+      "company": "Fuel Safe",
+      "email": "sales@fuelsafe.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "race_car_parts",
+      "thread_id": "1a26a2f1591f5aa3",
+      "language": "en"
+    },
+    {
+      "company": "LN Racing Kart",
+      "email": "info@lnracingkart.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_chassis",
+      "thread_id": "1a26a2f2362dea9b",
+      "language": "en"
+    },
+    {
+      "company": "Motorsport Week",
+      "email": "contact@motorsportweek.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "motorsport_media",
+      "thread_id": "1a26a2f2e56b07b9",
+      "language": "en"
+    },
+    {
+      "company": "Blukart",
+      "email": "info@blukart.it",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a2f3bcde06f7",
+      "language": "en"
+    },
+    {
+      "company": "Cremona Karting Shop",
+      "email": "info@cremonakartingshop.it",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a2f836b0504b",
+      "language": "en"
+    },
+    {
+      "company": "Drake Kart",
+      "email": "info@drakekart.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a2f8ff366e86",
+      "language": "en"
+    },
+    {
+      "company": "Gaco Racing",
+      "email": "info@gacoracing.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a2f9a3738e55",
+      "language": "en"
+    },
+    {
+      "company": "GKS Karting Genk",
+      "email": "info@gks.be",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a2fa825798f9",
+      "language": "en"
+    },
+    {
+      "company": "Kartland",
+      "email": "info@kartland.dk",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a2fb4112f47d",
+      "language": "en"
+    },
+    {
+      "company": "MP Kart Shop",
+      "email": "info@mpkartshop.it",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a2fc2b6bfb84",
+      "language": "en"
+    },
+    {
+      "company": "Stian Motorsport",
+      "email": "post@stianmotorsport.no",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a2fce1ec1a70",
+      "language": "en"
+    },
+    {
+      "company": "WL Service",
+      "email": "post@wlservice.no",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a2fdc5fbb9ff",
+      "language": "en"
+    },
+    {
+      "company": "Lafayette Motorsports Park",
+      "email": "info@lafayettemp.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_track",
+      "thread_id": "1a26a3022c5d8418",
+      "language": "en"
+    },
+    {
+      "company": "Kart Centrum Lelystad",
+      "email": "info@kartcentrumlelystad.nl",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_track",
+      "thread_id": "1a26a3031bf36daa",
+      "language": "en"
+    },
+    {
+      "company": "Intercomp",
+      "email": "info@intercompcompany.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "race_car_parts",
+      "thread_id": "1a26a303c8713fa1",
+      "language": "en"
+    },
+    {
+      "company": "NEK Racing",
+      "email": "info@nekracing.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "racing_seats",
+      "thread_id": "1a26a304a19855d5",
+      "language": "en"
+    },
+    {
+      "company": "Phil Giebler Racing",
+      "email": "info@philgieblerracing.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a3056985232e",
+      "language": "en"
+    },
+    {
+      "company": "Simoni Racing",
+      "email": "simoni@simoniracing.it",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a3065b940715",
+      "language": "en"
+    },
+    {
+      "company": "Driver61",
+      "email": "hello@driver61.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "racing_school",
+      "thread_id": "1a26a30717e2a37b",
+      "language": "en"
+    },
+    {
+      "company": "RaceCraft1",
+      "email": "info@racecraft1.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "racing_school",
+      "thread_id": "1a26a307c5a9d56b",
+      "language": "en"
+    },
+    {
+      "company": "Gundersen Motorsport",
+      "email": "bestilling@gundersenmotorsport.no",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "motorsport_apparel",
+      "thread_id": "1a26a30c5a6de35e",
+      "language": "en"
+    },
+    {
+      "company": "Prospeed Finland",
+      "email": "prospeed@prospeedfinland.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a30d36c737c5",
+      "language": "en"
+    },
+    {
+      "company": "Racing Motor A/S",
+      "email": "info@racing-motor.dk",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a30df40a627b",
+      "language": "en"
+    },
+    {
+      "company": "MPT-Racing",
+      "email": "myynti@mpt-racing.fi",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "1a26a30ecf2bfd6c",
+      "language": "en"
+    },
+    {
+      "company": "Circuito Monteblanco",
+      "email": "info@circuitomonteblanco.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "racing_track",
+      "thread_id": "1a26a30fba1043ba",
+      "language": "es"
+    },
+    {
+      "company": "Tatuus Racing",
+      "email": "info@tatuus.it",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "race_car_parts",
+      "thread_id": "1a26a31063e17ef7",
+      "language": "en"
+    },
+    {
+      "company": "Crash.net",
+      "email": "info@crash.net",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "motorsport_media",
+      "thread_id": "1a26a3112008bd6e",
+      "language": "en"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-12T12:10:00Z"
+  "last_updated": "2026-12-12T12:19:01.811010Z"
 }
