@@ -17530,21 +17530,23 @@
       "company": "Ragazzon",
       "email": "info@ragazzon.it",
       "date": "2026-12-10",
-      "status": "replied_no",
+      "status": "replied_meeting",
       "category": "automotive_aftermarket",
       "thread_id": "1a25fed84473ffd7",
       "language": "en",
-      "notes": "Budget fully allocated; replied 2026-12-11, door open for next season",
-      "last_reply": "2026-12-11"
+      "notes": "Beatrice agreed to talk; call set Mon 2026-12-21 10:00 ART (Meet xzk-igmy-gew)",
+      "last_reply": "2026-12-14"
     },
     {
       "company": "Setrab",
       "email": "info-oilcoolers@setrab.com",
       "date": "2026-12-10",
-      "status": "sent",
+      "status": "replied_no",
       "category": "automotive_aftermarket",
       "thread_id": "1a25fed9237e7cf8",
-      "language": "en"
+      "language": "en",
+      "notes": "Budget set for next year; suggested regional distributors; replied 2026-12-14",
+      "last_reply": "2026-12-14"
     },
     {
       "company": "IBEA Carburettors",
@@ -18312,10 +18314,12 @@
       "company": "Filament2Print",
       "email": "info@filament2print.com",
       "date": "2026-12-10",
-      "status": "sent",
+      "status": "replied_no",
       "category": "3d_printing",
       "thread_id": "1a25ffa70755860d",
-      "language": "es"
+      "language": "es",
+      "notes": "No sponsorships currently; replied 2026-12-14",
+      "last_reply": "2026-12-14"
     },
     {
       "company": "Tecware",
@@ -18566,10 +18570,12 @@
       "company": "Stian Motorsport",
       "email": "post@stianmotorsport.no",
       "date": "2026-12-12",
-      "status": "sent",
+      "status": "replied_no",
       "category": "karting_parts",
       "thread_id": "1a26a2fce1ec1a70",
-      "language": "en"
+      "language": "en",
+      "notes": "Do not sponsor anybody; replied 2026-12-14",
+      "last_reply": "2026-12-14"
     },
     {
       "company": "WL Service",
@@ -18737,10 +18743,12 @@
       "company": "Monos",
       "email": "hello@monos.com",
       "date": "2026-12-12",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "travel_luggage",
       "thread_id": "1a26a330ca7080d5",
-      "language": "en"
+      "language": "en",
+      "notes": "Asked to apply via Brand Ambassador form",
+      "last_reply": "2026-12-14"
     },
     {
       "company": "Archoil",
@@ -18872,10 +18880,12 @@
       "company": "Nduranz",
       "email": "info@nduranz.com",
       "date": "2026-12-12",
-      "status": "sent",
+      "status": "replied_no",
       "category": "sports_nutrition",
       "thread_id": "1a26a343e8523a2b",
-      "language": "es"
+      "language": "es",
+      "notes": "Cannot take new collaborations; replied 2026-12-14",
+      "last_reply": "2026-12-14"
     },
     {
       "company": "Sweet Protection",
@@ -19178,10 +19188,12 @@
       "company": "Thinborne",
       "email": "info@thinborne.com",
       "date": "2026-12-12",
-      "status": "sent",
+      "status": "replied_neutral",
       "category": "phone_accessories",
       "thread_id": "1a26a3713eff5eb8",
-      "language": "en"
+      "language": "en",
+      "notes": "Offered affiliate program (thinborne.com/pages/collab); asked for product sponsorship 2026-12-14",
+      "last_reply": "2026-12-14"
     },
     {
       "company": "ODrive Robotics",
@@ -19285,5 +19297,5 @@
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-13T12:10:00Z"
+  "last_updated": "2026-12-14T12:10:00Z"
 }
