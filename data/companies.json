@@ -19293,9 +19293,351 @@
       "category": "tech_gadgets",
       "thread_id": "1a26a37d9df0c598",
       "language": "en"
+    },
+    {
+      "company": "Orqa FPV",
+      "email": "info@orqafpv.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "fpv_drones",
+      "thread_id": "1a274795da1faa19",
+      "language": "en"
+    },
+    {
+      "company": "RadioMaster",
+      "email": "marketing@radiomasterrc.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "rc_radio",
+      "thread_id": "1a274796aa51b211",
+      "language": "en"
+    },
+    {
+      "company": "Altium",
+      "email": "pr@altium.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "1a2747977be9dcce",
+      "language": "en"
+    },
+    {
+      "company": "LILYGO",
+      "email": "info@lilygo.cc",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "dev_boards",
+      "thread_id": "1a27479855ebb124",
+      "language": "en"
+    },
+    {
+      "company": "Redcat Racing",
+      "email": "sales@redcatracing.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "rc_cars",
+      "thread_id": "1a27479906f0812a",
+      "language": "en"
+    },
+    {
+      "company": "LIVALL",
+      "email": "sales@livall.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "smart_helmets",
+      "thread_id": "1a274799cc25ab62",
+      "language": "en"
+    },
+    {
+      "company": "HDZero (Divimath)",
+      "email": "info@divimath.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "fpv_video",
+      "thread_id": "1a27479abdc1a81f",
+      "language": "en"
+    },
+    {
+      "company": "FNIRSI",
+      "email": "influencer@fnirsi.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "electronics_tools",
+      "thread_id": "1a27479b6041bfe9",
+      "language": "en"
+    },
+    {
+      "company": "Zens",
+      "email": "info@zens.tech",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "wireless_chargers",
+      "thread_id": "1a27479c35afc1b9",
+      "language": "en"
+    },
+    {
+      "company": "GEPRC",
+      "email": "info@geprc.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "fpv_drones",
+      "thread_id": "1a27479d13238a39",
+      "language": "en"
+    },
+    {
+      "company": "CableCreation",
+      "email": "marketing@cablecreation.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "cables_chargers",
+      "thread_id": "1a2747a2775d07ee",
+      "language": "en"
+    },
+    {
+      "company": "Diatone",
+      "email": "message@diatone.hk",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "fpv_drones",
+      "thread_id": "1a2747a3251c5a3e",
+      "language": "en"
+    },
+    {
+      "company": "Orbitkey",
+      "email": "press@orbitkey.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "tech_accessories",
+      "thread_id": "1a2747a407b3e799",
+      "language": "en"
+    },
+    {
+      "company": "FrSky",
+      "email": "frsky@frsky-rc.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "rc_radio",
+      "thread_id": "1a2747a4d5fb2484",
+      "language": "en"
+    },
+    {
+      "company": "Khadas",
+      "email": "social@khadas.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "dev_boards",
+      "thread_id": "1a2747a58d265fb9",
+      "language": "en"
+    },
+    {
+      "company": "Happymodel",
+      "email": "info@happymodel.cn",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "fpv_drones",
+      "thread_id": "1a2747a6779e43a7",
+      "language": "en"
+    },
+    {
+      "company": "SparkFun Electronics",
+      "email": "sales@sparkfun.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "electronics_maker",
+      "thread_id": "1a2747a728efdfe4",
+      "language": "en"
+    },
+    {
+      "company": "DOCKCASE",
+      "email": "service@dockcase.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "usb_hubs",
+      "thread_id": "1a2747a804e5b358",
+      "language": "en"
+    },
+    {
+      "company": "Volta Charger",
+      "email": "care@voltacharger.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "cables_chargers",
+      "thread_id": "1a2747a8ce399b2d",
+      "language": "en"
+    },
+    {
+      "company": "Unit 1",
+      "email": "support@unit1gear.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "smart_helmets",
+      "thread_id": "1a2747a992be339b",
+      "language": "en"
+    },
+    {
+      "company": "Sipeed",
+      "email": "support@sipeed.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "dev_boards",
+      "thread_id": "1a2747ae736196b4",
+      "language": "en"
+    },
+    {
+      "company": "JLCPCB",
+      "email": "support@jlcpcb.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "pcb_manufacturing",
+      "thread_id": "1a2747af3a88e7e5",
+      "language": "en"
+    },
+    {
+      "company": "Rapid Reboot",
+      "email": "info@rapidreboot.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "sports_recovery",
+      "thread_id": "1a2747affc929085",
+      "language": "en"
+    },
+    {
+      "company": "Achedaway",
+      "email": "info@achedaway.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "sports_recovery",
+      "thread_id": "1a2747b0d4116c3e",
+      "language": "en"
+    },
+    {
+      "company": "ELECFREAKS",
+      "email": "services@elecfreaks.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "electronics_maker",
+      "thread_id": "1a2747b19d595383",
+      "language": "en"
+    },
+    {
+      "company": "COMSOL",
+      "email": "info@comsol.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "simulation_software",
+      "thread_id": "1a2747b27426716f",
+      "language": "en"
+    },
+    {
+      "company": "Olimex",
+      "email": "info@olimex.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "dev_boards",
+      "thread_id": "1a2747b32326f4da",
+      "language": "en"
+    },
+    {
+      "company": "EJEAS",
+      "email": "office@ejeas.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "helmet_intercom",
+      "thread_id": "1a2747b3f9f3a007",
+      "language": "en"
+    },
+    {
+      "company": "TOZO",
+      "email": "marketing@tozostore.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "earbuds",
+      "thread_id": "1a2747b4cbed8929",
+      "language": "en"
+    },
+    {
+      "company": "Bitcraze",
+      "email": "contact@bitcraze.io",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "drones",
+      "thread_id": "1a2747b59ca16ea6",
+      "language": "en"
+    },
+    {
+      "company": "FODSPORTS",
+      "email": "affiliate@fodsports.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "helmet_intercom",
+      "thread_id": "1a2747ba44116b50",
+      "language": "en"
+    },
+    {
+      "company": "SunFounder",
+      "email": "service@sunfounder.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "electronics_maker",
+      "thread_id": "1a2747bb22ce34c5",
+      "language": "en"
+    },
+    {
+      "company": "Keyestudio",
+      "email": "service@keyestudio.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "electronics_maker",
+      "thread_id": "1a2747bbe573e6d0",
+      "language": "en"
+    },
+    {
+      "company": "Flux",
+      "email": "help@flux.ai",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "1a2747bcce8cd1d3",
+      "language": "en"
+    },
+    {
+      "company": "DFRobot",
+      "email": "store@dfrobot.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "electronics_maker",
+      "thread_id": "1a2747bd9a384e26",
+      "language": "en"
+    },
+    {
+      "company": "Pyrodrone",
+      "email": "support@pyrodrone.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "fpv_drones",
+      "thread_id": "1a2747be498b3d5b",
+      "language": "en"
+    },
+    {
+      "company": "Rotor Riot",
+      "email": "support@rotorriot.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "fpv_drones",
+      "thread_id": "1a2747bf2ff8d4c3",
+      "language": "en"
+    },
+    {
+      "company": "Plugable",
+      "email": "support@plugable.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "usb_hubs",
+      "thread_id": "1a2747bff4e66ae5",
+      "language": "en"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-14T12:10:00Z"
+  "last_updated": "2026-12-14T12:30:00Z"
 }
