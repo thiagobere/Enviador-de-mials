@@ -20193,9 +20193,289 @@
       "category": "karting_track",
       "thread_id": "1a274843f36d160b",
       "language": "es"
+    },
+    {
+      "company": "InShot",
+      "email": "contactus@inshot.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "video_editing_app",
+      "thread_id": "1a27ec4ffb8bb008"
+    },
+    {
+      "company": "COLMI",
+      "email": "support@colmi.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "smartwatch",
+      "thread_id": "1a27ec50caf89eb5"
+    },
+    {
+      "company": "Yahboom",
+      "email": "sales@yahboom.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "stem_robotics_kits",
+      "thread_id": "1a27ec5180a7c18e"
+    },
+    {
+      "company": "Think Tank Photo",
+      "email": "customerservice@thinktankphoto.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "camera_bags",
+      "thread_id": "1a27ec527d8eef25"
+    },
+    {
+      "company": "Syncwire",
+      "email": "support@syncwire.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "phone_accessories",
+      "thread_id": "1a27ec532785331e"
+    },
+    {
+      "company": "Charmast",
+      "email": "brandservice@charmast.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "power_bank",
+      "thread_id": "1a27ec55f8a592bf"
+    },
+    {
+      "company": "darkFlash",
+      "email": "service@darkflash.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "pc_components",
+      "thread_id": "1a27ec56badf79d0"
+    },
+    {
+      "company": "InVideo",
+      "email": "support@invideo.io",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "ai_video_tool",
+      "thread_id": "1a27ec578c288bcc"
+    },
+    {
+      "company": "Shimoda Designs",
+      "email": "support@shimodadesigns.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "camera_bags",
+      "thread_id": "1a27ec584f1f697b"
+    },
+    {
+      "company": "Hiwonder",
+      "email": "support@hiwonder.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "stem_robotics_kits",
+      "thread_id": "1a27ec5911d00b4d"
+    },
+    {
+      "company": "Dragon Touch",
+      "email": "cs@dragontouch.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "action_camera",
+      "thread_id": "1a27ec5ba15c6d5f"
+    },
+    {
+      "company": "STARTRC",
+      "email": "info@startrc.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "action_camera_accessories",
+      "thread_id": "1a27ec5c8b24d23d"
+    },
+    {
+      "company": "Lightricks",
+      "email": "press@lightricks.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "video_editing_app",
+      "thread_id": "1a27ec5d50800ed6"
+    },
+    {
+      "company": "TREBLAB",
+      "email": "support@treblab.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "earbuds",
+      "thread_id": "1a27ec5e3dfe974e"
+    },
+    {
+      "company": "KUXIU",
+      "email": "support@kuxiu.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "power_bank",
+      "thread_id": "1a27ec5eead9a906"
+    },
+    {
+      "company": "Brevite",
+      "email": "press@brevite.co",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "camera_bags",
+      "thread_id": "1a27ec619899d20d"
+    },
+    {
+      "company": "CircuitMess",
+      "email": "contact@circuitmess.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "stem_kits",
+      "thread_id": "1a27ec627d3f7b74"
+    },
+    {
+      "company": "ROBOTIS",
+      "email": "america@robotis.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "stem_robotics_kits",
+      "thread_id": "1a27ec632caddf2d"
+    },
+    {
+      "company": "Elenco",
+      "email": "Sales@elenco.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "stem_kits",
+      "thread_id": "1a27ec64066f1c27"
+    },
+    {
+      "company": "ZAGG",
+      "email": "support@zagg.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "phone_cases",
+      "thread_id": "1a27ec64d9f4e05d"
+    },
+    {
+      "company": "KiwiCo",
+      "email": "media@kiwico.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "stem_kits",
+      "thread_id": "1a27ec674c16db5f"
+    },
+    {
+      "company": "LISEN",
+      "email": "affiliate@lisen.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "phone_mounts",
+      "thread_id": "1a27ec6822e99788"
+    },
+    {
+      "company": "Cleer Audio",
+      "email": "info@cleeraudio.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "earbuds",
+      "thread_id": "1a27ec68e8722b54"
+    },
+    {
+      "company": "Fotopro",
+      "email": "fotoprokol@fotopro.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "tripods_gimbals",
+      "thread_id": "1a27ec69c7312950"
+    },
+    {
+      "company": "Zeblaze",
+      "email": "service@zeblaze.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "smartwatch",
+      "thread_id": "1a27ec6a83584570"
+    },
+    {
+      "company": "Synthesia",
+      "email": "press@synthesia.io",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "ai_video_tool",
+      "thread_id": "1a27ec6d101e1031"
+    },
+    {
+      "company": "Wildflower Cases",
+      "email": "sales@wildflowercases.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "phone_cases",
+      "thread_id": "1a27ec6de353b393"
+    },
+    {
+      "company": "Tenba",
+      "email": "sales@tenba.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "camera_bags",
+      "thread_id": "1a27ec6eb406214e"
+    },
+    {
+      "company": "Incipio",
+      "email": "marketing@incipio.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "phone_cases",
+      "thread_id": "1a27ec6f9708d8d3"
+    },
+    {
+      "company": "Joyroom",
+      "email": "marketing@joyroom.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "phone_accessories",
+      "thread_id": "1a27ec704fccfed5"
+    },
+    {
+      "company": "Vizard.ai",
+      "email": "support@vizard.ai",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "ai_video_tool",
+      "thread_id": "1a27ec72ffedacb9"
+    },
+    {
+      "company": "Wave.video",
+      "email": "marketing@wave.video",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "video_editing_app",
+      "thread_id": "1a27ec73b6156a68"
+    },
+    {
+      "company": "MOVMAX",
+      "email": "kol@movmax.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "phone_gimbal",
+      "thread_id": "1a27ec746d4902e3"
+    },
+    {
+      "company": "Sphero",
+      "email": "press@sphero.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "stem_robotics_kits",
+      "thread_id": "1a27ec755deae22c"
+    },
+    {
+      "company": "INIU",
+      "email": "yt.collabs@iniu.tech",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "power_bank",
+      "thread_id": "1a27ec76086284ec"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-16T12:10:00Z"
+  "last_updated": "2026-12-16T13:00:00Z"
 }
