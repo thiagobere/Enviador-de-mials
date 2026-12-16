@@ -20473,6 +20473,318 @@
       "status": "sent",
       "category": "power_bank",
       "thread_id": "1a27ec76086284ec"
+    },
+    {
+      "company": "Supergoop!",
+      "email": "press@supergoop.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "sunscreen_skincare",
+      "thread_id": "1a27ed0605079fd9"
+    },
+    {
+      "company": "Eat Sleep Race",
+      "email": "info@eatsleeprace.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "motorsport_apparel",
+      "thread_id": "1a27ed06fd761b07"
+    },
+    {
+      "company": "Alpaka",
+      "email": "hello@alpakagear.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "backpacks",
+      "thread_id": "1a27ed07a3d01a1c"
+    },
+    {
+      "company": "Melin",
+      "email": "info@melin.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "caps_hats",
+      "thread_id": "1a27ed086384895d"
+    },
+    {
+      "company": "Roll Recovery",
+      "email": "info@rollrecovery.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "recovery_gear",
+      "thread_id": "1a27ed0926b0e1b6"
+    },
+    {
+      "company": "Perfect Snacks",
+      "email": "hello@perfectsnacks.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "protein_snacks",
+      "thread_id": "1a27ed0bc5564d9c"
+    },
+    {
+      "company": "TechNiche International",
+      "email": "ioannis@techniche-intl.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "cooling_vests",
+      "thread_id": "1a27ed0df955d080"
+    },
+    {
+      "company": "Cool Shirt",
+      "email": "jill@coolshirt.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "cooling_vests",
+      "thread_id": "1a27ed0e04e9a3d7"
+    },
+    {
+      "company": "JisuLife",
+      "email": "influencer@jisulife.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "neck_fans_cooling",
+      "thread_id": "1a27ed0e4f011da8"
+    },
+    {
+      "company": "Shwood",
+      "email": "info@shwoodshop.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "sunglasses",
+      "thread_id": "1a27ed0f1d6f6395"
+    },
+    {
+      "company": "SEVENFRIDAY",
+      "email": "contact@sevenfriday.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a27ed11da4feda1"
+    },
+    {
+      "company": "Maen Watches",
+      "email": "hello@maenwatches.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "watches",
+      "thread_id": "1a27ed129e1fcfe2"
+    },
+    {
+      "company": "Jimmy Fairly",
+      "email": "presse@jimmyfairly.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "sunglasses",
+      "thread_id": "1a27ed13631e4ebe"
+    },
+    {
+      "company": "Quay Australia",
+      "email": "pr@quay.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "sunglasses",
+      "thread_id": "1a27ed1431746a54"
+    },
+    {
+      "company": "Carve Eyewear",
+      "email": "customerservice@carve.com.au",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "sunglasses",
+      "thread_id": "1a27ed1512275fe0"
+    },
+    {
+      "company": "Solido",
+      "email": "contact@solido.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "diecast_models",
+      "thread_id": "1a27ed17de2d388a"
+    },
+    {
+      "company": "INNO Models",
+      "email": "customer.service@inno-models.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "diecast_models",
+      "thread_id": "1a27ed18b93125cd"
+    },
+    {
+      "company": "HPI Racing",
+      "email": "info@hpiracing.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "rc_cars",
+      "thread_id": "1a27ed1969e89282"
+    },
+    {
+      "company": "Team Associated",
+      "email": "service@associatedelectrics.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "rc_cars",
+      "thread_id": "1a27ed1a56b44abd"
+    },
+    {
+      "company": "Rove Dash Cam",
+      "email": "help@rovedashcam.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "dashcams",
+      "thread_id": "1a27ed1b0a47bec9"
+    },
+    {
+      "company": "KICKER Audio",
+      "email": "questions@kicker.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "car_audio",
+      "thread_id": "1a27ed1dce8947e0"
+    },
+    {
+      "company": "TEKTON",
+      "email": "support@tekton.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a27ed1e8054425a"
+    },
+    {
+      "company": "Ergodyne",
+      "email": "support@ergodyne.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "cooling_gear",
+      "thread_id": "1a27ed1f535fbc14"
+    },
+    {
+      "company": "Lack of Color",
+      "email": "pr@lackofcolor.com.au",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "caps_hats",
+      "thread_id": "1a27ed202b3ca8d8"
+    },
+    {
+      "company": "Coal Headwear",
+      "email": "shop@coalheadwear.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "caps_hats",
+      "thread_id": "1a27ed20ea67608d"
+    },
+    {
+      "company": "Aer",
+      "email": "hello@aersf.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "backpacks",
+      "thread_id": "1a27ed2382daa9cf"
+    },
+    {
+      "company": "Boundary Supply",
+      "email": "press@boundarysupply.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "backpacks",
+      "thread_id": "1a27ed245b3919d1"
+    },
+    {
+      "company": "Matador",
+      "email": "marketing@matadorequipment.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "backpacks",
+      "thread_id": "1a27ed25308fcfbc"
+    },
+    {
+      "company": "KAVU",
+      "email": "info@kavu.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "lifestyle_apparel",
+      "thread_id": "1a27ed25e1e945fe"
+    },
+    {
+      "company": "Koio",
+      "email": "hello@koio.co",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "sneakers",
+      "thread_id": "1a27ed26a8009ca3"
+    },
+    {
+      "company": "Ultra Violette",
+      "email": "info@ultraviolette.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "sunscreen_skincare",
+      "thread_id": "1a27ed295295a810"
+    },
+    {
+      "company": "Waterdrop",
+      "email": "info@waterdrop.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "hydration_drink",
+      "thread_id": "1a27ed2a185469e8"
+    },
+    {
+      "company": "Chomps",
+      "email": "partnerships@chomps.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "protein_snacks",
+      "thread_id": "1a27ed2afe9d1f55"
+    },
+    {
+      "company": "That's it.",
+      "email": "press@thatsitfruit.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "healthy_snacks",
+      "thread_id": "1a27ed2bb10d486f"
+    },
+    {
+      "company": "TRUBAR",
+      "email": "info@trubar.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "protein_snacks",
+      "thread_id": "1a27ed2c73c973c7"
+    },
+    {
+      "company": "No Cow",
+      "email": "info@nocow.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "protein_snacks",
+      "thread_id": "1a27ed2f152c6df2"
+    },
+    {
+      "company": "Hydragun",
+      "email": "partnerships@hydragun.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "recovery_gear",
+      "thread_id": "1a27ed2fc9b88290"
+    },
+    {
+      "company": "BLACKROLL",
+      "email": "presse@blackroll.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "recovery_gear",
+      "thread_id": "1a27ed30b42514ac"
+    },
+    {
+      "company": "Wanama",
+      "email": "atencionweb@wanama.com",
+      "date": "2026-12-16",
+      "status": "sent",
+      "category": "lifestyle_apparel",
+      "thread_id": "1a27ed316e9cd5ae"
     }
   ],
   "pending_response": [],
