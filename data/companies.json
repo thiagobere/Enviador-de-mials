@@ -21385,7 +21385,7 @@
       "company": "Loop Earplugs",
       "email": "hello@loopearplugs.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "hearing_protection",
       "thread_id": "1a29db41952f9b4b"
     },
@@ -21489,7 +21489,7 @@
       "company": "Turtle Wax",
       "email": "marketing@turtlewax.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "bounce",
       "category": "car_care",
       "thread_id": "1a29db538a2a3c41"
     },
@@ -21641,7 +21641,7 @@
       "company": "Klean Kanteen",
       "email": "marketing@kleankanteen.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "bounce",
       "category": "hydration",
       "thread_id": "1a29db6abe236d79"
     },
