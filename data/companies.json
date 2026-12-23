@@ -5541,7 +5541,7 @@
       "company": "Motocal",
       "email": "info@motocal.com",
       "date": "2026-09-12",
-      "status": "sent",
+      "status": "replied_interested",
       "category": "general",
       "thread_id": "1a095897f87f99ee"
     },
@@ -16926,7 +16926,7 @@
       "company": "Kennol",
       "email": "info@kennol.com",
       "date": "2026-12-10",
-      "status": "sent",
+      "status": "replied_neutral",
       "category": "lubricants",
       "thread_id": "1a25fef716a2239f",
       "language": "en"
@@ -17653,7 +17653,7 @@
       "company": "Franklin Motorsports",
       "email": "info@franklinkart.com",
       "date": "2026-12-18",
-      "status": "sent",
+      "status": "replied_neutral",
       "category": "karting_parts_shop",
       "thread_id": "1a28918a52d9588e"
     },
@@ -17805,7 +17805,7 @@
       "company": "Zipfizz",
       "email": "info@zipfizz.com",
       "date": "2026-12-18",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "energy_drink",
       "thread_id": "1a289214dd3da3c8"
     },
@@ -17821,7 +17821,7 @@
       "company": "7Artisans",
       "email": "info@7artisans.com",
       "date": "2026-12-18",
-      "status": "sent",
+      "status": "replied_no",
       "category": "tech",
       "thread_id": "1a28921652c134e6"
     },
@@ -18552,7 +18552,7 @@
       "company": "simube.com",
       "email": "sale@simube.com",
       "date": "2026-12-12",
-      "status": "sent",
+      "status": "replied_interested",
       "category": "general",
       "thread_id": "1a26a365ff3c8908"
     },
@@ -21225,7 +21225,7 @@
       "company": "Hydrapak",
       "email": "info@hydrapak.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_neutral",
       "category": "hydration",
       "thread_id": "1a29db248c28579c"
     },
@@ -21289,7 +21289,7 @@
       "company": "Therabody",
       "email": "info@therabody.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "recovery",
       "thread_id": "1a29db323a6435e4"
     },
@@ -21313,7 +21313,7 @@
       "company": "Bob and Brad",
       "email": "team@bobandbrad.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_no",
       "category": "recovery",
       "thread_id": "1a29db32d6e60d35"
     },
@@ -21329,7 +21329,7 @@
       "company": "Mueller Sports Medicine",
       "email": "sportcare@muellersportsmed.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_neutral",
       "category": "recovery",
       "thread_id": "1a29db3455f5d239"
     },
@@ -21569,7 +21569,7 @@
       "company": "UnTapped",
       "email": "hello@untapped.cc",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_no",
       "category": "sports_nutrition",
       "thread_id": "1a29db66244ff5be"
     },
@@ -21633,7 +21633,7 @@
       "company": "RTIC Outdoors",
       "email": "help@rticoutdoors.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_neutral",
       "category": "outdoor",
       "thread_id": "1a29db678040aa0f"
     },
@@ -21673,7 +21673,7 @@
       "company": "IronMind",
       "email": "sales@ironmind.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_neutral",
       "category": "fitness",
       "thread_id": "1a29db7b5ec30816"
     },
@@ -21721,7 +21721,7 @@
       "company": "Bodyblade",
       "email": "moreinfo@bodyblade.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_no",
       "category": "fitness",
       "thread_id": "1a29db7c4e412ced"
     },
@@ -21785,7 +21785,7 @@
       "company": "Dixxon Flannel",
       "email": "info@dixxon.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "apparel",
       "thread_id": "1a29db91bdb85038"
     },
@@ -21849,7 +21849,7 @@
       "company": "Orbital Eyewear",
       "email": "contacto@orbitaleyewear.com.ar",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_neutral",
       "category": "argentina_brand",
       "thread_id": "1a29db92e8e91e5a"
     },
@@ -21897,7 +21897,7 @@
       "company": "Nanlite",
       "email": "support@nanliteus.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "creator_gear",
       "thread_id": "1a29db9779a98cc2"
     },
@@ -21969,7 +21969,7 @@
       "company": "Matrix Concepts",
       "email": "info@group6usa.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_neutral",
       "category": "racing_accessories",
       "thread_id": "1a29dba95f7b1779"
     },
@@ -21985,7 +21985,7 @@
       "company": "StickerApp",
       "email": "info@stickerapp.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_no",
       "category": "graphics",
       "thread_id": "1a29dba9b63b284f"
     },
@@ -21993,7 +21993,7 @@
       "company": "Sticker Mule",
       "email": "help@stickermule.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_no",
       "category": "graphics",
       "thread_id": "1a29dba9ce01be98"
     },
@@ -22024,5 +22024,5 @@
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-22T12:30:00Z"
+  "last_updated": "2026-12-23T12:30:00Z"
 }
