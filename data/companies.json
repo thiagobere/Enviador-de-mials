@@ -2199,9 +2199,537 @@
       "status": "sent",
       "category": "general",
       "thread_id": ""
+    },
+    {
+      "company": "AFAM",
+      "email": "service@afam.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "karting_tech",
+      "thread_id": "1a2a7ff62ef8a586"
+    },
+    {
+      "company": "Ardeca Lubricants",
+      "email": "info@ardeca.be",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "1a2a80022c00c794"
+    },
+    {
+      "company": "Ballistol",
+      "email": "info@ballistol.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "1a2a800249ce8275"
+    },
+    {
+      "company": "Carbide 3D",
+      "email": "support@carbide3d.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a800267ab0b42"
+    },
+    {
+      "company": "ESAB Conarco",
+      "email": "ventas@esab.com.ar",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a800297b9aa9c"
+    },
+    {
+      "company": "Crudencio",
+      "email": "consultas@crudencio.com.ar",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "1a2a8002a87abe13"
+    },
+    {
+      "company": "Ernst Manufacturing",
+      "email": "contact@ernstmfg.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a8002f721a2ab"
+    },
+    {
+      "company": "ESJOT",
+      "email": "info@esjot.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "karting_tech",
+      "thread_id": "1a2a800304bfb454"
+    },
+    {
+      "company": "Everlast Welders",
+      "email": "sales@everlastwelders.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a80033f0ee977"
+    },
+    {
+      "company": "Felo",
+      "email": "marketing@felo.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a80035ac36d32"
+    },
+    {
+      "company": "Gaffer Power",
+      "email": "support@gafferpower.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a800368c5aa49"
+    },
+    {
+      "company": "Georgalos",
+      "email": "info@georgalos.com.ar",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "food_argentina",
+      "thread_id": "1a2a80038a12c398"
+    },
+    {
+      "company": "Gorilla Glue",
+      "email": "support@gorillaglue.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a8003a0c48a71"
+    },
+    {
+      "company": "Innotec",
+      "email": "info@innotec.eu",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a8015d7a06b0a"
+    },
+    {
+      "company": "Interflon",
+      "email": "info@interflon.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "1a2a8015e3e765b2"
+    },
+    {
+      "company": "Inventables",
+      "email": "help@inventables.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a8016129ece05"
+    },
+    {
+      "company": "iwis",
+      "email": "info@iwis.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "karting_tech",
+      "thread_id": "1a2a801655c0cbbf"
+    },
+    {
+      "company": "J-B Weld",
+      "email": "jbweld-support@jbweld.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a80167f7c76ac"
+    },
+    {
+      "company": "Kemppi",
+      "email": "info@kemppi.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a801694bee5a7"
+    },
+    {
+      "company": "King Tony Argentina",
+      "email": "info@kingtony.com.ar",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a8016b9dfc5ad"
+    },
+    {
+      "company": "Libus",
+      "email": "comercial@libus.com.ar",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a8016d6003c55"
+    },
+    {
+      "company": "NEIKO",
+      "email": "support@neikotools.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a8016e1a9e40f"
+    },
+    {
+      "company": "NWS",
+      "email": "info@nws-tools.de",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a8017258fe72e"
+    },
+    {
+      "company": "OMTech",
+      "email": "support@omtech.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a8017427ab582"
+    },
+    {
+      "company": "OTC Tools",
+      "email": "tech@otctools.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a80177b83e05d"
+    },
+    {
+      "company": "Pampero",
+      "email": "atencionalcliente@pampero.com.ar",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workwear_argentina",
+      "thread_id": "1a2a8017a1bf7d9d"
+    },
+    {
+      "company": "PB Swiss Tools",
+      "email": "info@pbswisstools.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a8017dba4f736"
+    },
+    {
+      "company": "Petrilac",
+      "email": "info@petrilac.com.ar",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a8017fbbb77f2"
+    },
+    {
+      "company": "Poxipol",
+      "email": "hola@poxipol.com.ar",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a801815cdaf44"
+    },
+    {
+      "company": "PrimeWeld",
+      "email": "info@primeweld.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a80182b23d44f"
+    },
+    {
+      "company": "QuickJack",
+      "email": "ordersupport@quickjack.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a802b77c58145"
+    },
+    {
+      "company": "Rotake",
+      "email": "info@rotake.com.ar",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a802b981186aa"
+    },
+    {
+      "company": "Sherline",
+      "email": "info@sherline.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a802bb17c7372"
+    },
+    {
+      "company": "Sprocket Specialists",
+      "email": "info@sprocketspecialists.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "karting_tech",
+      "thread_id": "1a2a802bc6ffa03e"
+    },
+    {
+      "company": "Supersprox",
+      "email": "sales@supersprox.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "karting_tech",
+      "thread_id": "1a2a802beda4532f"
+    },
+    {
+      "company": "Trideo",
+      "email": "hola@trideo3d.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a2a802c119e7ea3"
+    },
+    {
+      "company": "WD-40 España",
+      "email": "info@wd40.es",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "1a2a802c2cf8c790"
+    },
+    {
+      "company": "WEICON",
+      "email": "info@weicon.de",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a802c43f719ec"
+    },
+    {
+      "company": "Weldpro",
+      "email": "orders@weldpro.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a802c99361e0b"
+    },
+    {
+      "company": "YesWelder",
+      "email": "support@yeswelder.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a802cb59f1da3"
+    },
+    {
+      "company": "AmeraLabs",
+      "email": "sales@ameralabs.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a2a802ccb08ec40"
+    },
+    {
+      "company": "Artec 3D",
+      "email": "contact@artec3d.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "3d_scanning",
+      "thread_id": "1a2a802cf2373763"
+    },
+    {
+      "company": "AirShaper",
+      "email": "info@airshaper.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "1a2a802d02c8683c"
+    },
+    {
+      "company": "B&W International",
+      "email": "info@b-w-international.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "cases",
+      "thread_id": "1a2a802d28aab7a3"
+    },
+    {
+      "company": "BESSEY",
+      "email": "marketing@bessey.de",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a802d43032259"
+    },
+    {
+      "company": "California Air Tools",
+      "email": "info@californiaairtools.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a802d73935357"
+    },
+    {
+      "company": "CruzTOOLS",
+      "email": "sales@cruztools.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a802dad00ea78"
+    },
+    {
+      "company": "CYCPLUS",
+      "email": "steven@cycplus.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a802dd20617cc"
+    },
+    {
+      "company": "DAS FILAMENT",
+      "email": "kontakt@dasfilament.de",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": ""
+    },
+    {
+      "company": "Dive CAE",
+      "email": "info@divecae.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "engineering_software",
+      "thread_id": ""
+    },
+    {
+      "company": "E3D",
+      "email": "support@e3d-online.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": ""
+    },
+    {
+      "company": "Einhell",
+      "email": "info@einhell.de",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": ""
+    },
+    {
+      "company": "Eurocircuits",
+      "email": "euro@eurocircuits.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "electronics",
+      "thread_id": ""
+    },
+    {
+      "company": "Explorer Cases",
+      "email": "sales@explorercases.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "cases",
+      "thread_id": ""
+    },
+    {
+      "company": "Festool",
+      "email": "presse@festool.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": ""
+    },
+    {
+      "company": "Fictiv",
+      "email": "help@fictiv.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "manufacturing",
+      "thread_id": ""
+    },
+    {
+      "company": "FLEX",
+      "email": "info@flex-tools.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": ""
+    },
+    {
+      "company": "Hantek",
+      "email": "support@hantek.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "electronics",
+      "thread_id": ""
+    },
+    {
+      "company": "Heltec Automation",
+      "email": "support@heltec.cn",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "electronics",
+      "thread_id": ""
+    },
+    {
+      "company": "HIKMICRO",
+      "email": "global-marketing@hikmicrotech.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "electronics",
+      "thread_id": ""
+    },
+    {
+      "company": "HPRC",
+      "email": "info@hprc.it",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "cases",
+      "thread_id": ""
+    },
+    {
+      "company": "INGCO",
+      "email": "marketing1@ingco.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": ""
+    },
+    {
+      "company": "Innova",
+      "email": "support@innova.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": ""
+    },
+    {
+      "company": "JONNESWAY",
+      "email": "info@jonnesway.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": ""
+    },
+    {
+      "company": "Klein Tools",
+      "email": "customerservice@kleintools.com",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": ""
+    },
+    {
+      "company": "Ko-ken",
+      "email": "info@koken-tool.co.jp",
+      "date": "2026-12-24",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": ""
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-07-01T20:31:30.256Z"
+  "last_updated": "2026-12-24T12:26:01.000Z"
 }
