@@ -2588,148 +2588,2868 @@
       "company": "DAS FILAMENT",
       "email": "kontakt@dasfilament.de",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "3d_printing",
-      "thread_id": ""
+      "thread_id": "1a2a8042cf706f91"
     },
     {
       "company": "Dive CAE",
       "email": "info@divecae.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "engineering_software",
-      "thread_id": ""
+      "thread_id": "1a2a8042ead397cb"
     },
     {
       "company": "E3D",
       "email": "support@e3d-online.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "3d_printing",
-      "thread_id": ""
+      "thread_id": "1a2a80430d3df08c"
     },
     {
       "company": "Einhell",
       "email": "info@einhell.de",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": ""
+      "thread_id": "1a2a80432028cf63"
     },
     {
       "company": "Eurocircuits",
       "email": "euro@eurocircuits.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "electronics",
-      "thread_id": ""
+      "thread_id": "1a2a80435d7980ef"
     },
     {
       "company": "Explorer Cases",
       "email": "sales@explorercases.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "cases",
-      "thread_id": ""
+      "thread_id": "1a2a8043718891de"
     },
     {
       "company": "Festool",
       "email": "presse@festool.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": ""
+      "thread_id": "1a2a80438d98a4c1"
     },
     {
       "company": "Fictiv",
       "email": "help@fictiv.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "manufacturing",
-      "thread_id": ""
+      "thread_id": "1a2a8043a961a583"
     },
     {
       "company": "FLEX",
       "email": "info@flex-tools.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": ""
+      "thread_id": "1a2a804415b6ad28"
     },
     {
       "company": "Hantek",
       "email": "support@hantek.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "electronics",
-      "thread_id": ""
+      "thread_id": "1a2a80443f67d3ea"
     },
     {
       "company": "Heltec Automation",
       "email": "support@heltec.cn",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "electronics",
-      "thread_id": ""
+      "thread_id": "1a2a80445e6ec816"
     },
     {
       "company": "HIKMICRO",
       "email": "global-marketing@hikmicrotech.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "electronics",
-      "thread_id": ""
+      "thread_id": "1a2a804466c1d1e7"
     },
     {
       "company": "HPRC",
       "email": "info@hprc.it",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "cases",
-      "thread_id": ""
+      "thread_id": "1a2a804495e7b451"
     },
     {
       "company": "INGCO",
       "email": "marketing1@ingco.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": ""
+      "thread_id": "1a2a8044dd359e0d"
     },
     {
       "company": "Innova",
       "email": "support@innova.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": ""
+      "thread_id": "1a2a8044e25a67d2"
     },
     {
       "company": "JONNESWAY",
       "email": "info@jonnesway.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": ""
+      "thread_id": "1a2a8045041b52e6"
     },
     {
       "company": "Klein Tools",
       "email": "customerservice@kleintools.com",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": ""
+      "thread_id": "1a2a8045335323e0"
     },
     {
       "company": "Ko-ken",
       "email": "info@koken-tool.co.jp",
       "date": "2026-12-24",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": ""
+      "thread_id": "1a2a8045429fd25c"
+    },
+    {
+      "company": "Kreg",
+      "email": "partners@kregtool.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a8056ede11c80"
+    },
+    {
+      "company": "KS Tools",
+      "email": "info@kstools.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a8057193a9609"
+    },
+    {
+      "company": "Makerfabs",
+      "email": "info@makerfabs.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "1a2a80572881af91"
+    },
+    {
+      "company": "Matter and Form",
+      "email": "info@matterandform.net",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "3d_scanning",
+      "thread_id": "1a2a80576fdcdf25"
+    },
+    {
+      "company": "Motion Pro",
+      "email": "racesupport@motionpro.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "karting_tech",
+      "thread_id": "1a2a805789bf095e"
+    },
+    {
+      "company": "NANUK",
+      "email": "info@nanuk.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "cases",
+      "thread_id": "1a2a8057dcccf88e"
+    },
+    {
+      "company": "NEBO",
+      "email": "info@acgbrands.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a8057fdc8d8e8"
+    },
+    {
+      "company": "Nielsen",
+      "email": "info@nielsenchemicals.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a8057f6bfd9ee"
+    },
+    {
+      "company": "Nobufil",
+      "email": "office@nobufil.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a2a8058122374c6"
+    },
+    {
+      "company": "Optris",
+      "email": "sales@optris.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "1a2a805854071ef4"
+    },
+    {
+      "company": "OSH Park",
+      "email": "support@oshpark.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "1a2a80587a2012e3"
+    },
+    {
+      "company": "Peopoly",
+      "email": "contact@peopoly.net",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a2a805891fba0eb"
+    },
+    {
+      "company": "Pico Technology",
+      "email": "sales@picotech.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "1a2a8058a63cfc96"
+    },
+    {
+      "company": "Plasticity",
+      "email": "contact@plasticity.xyz",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "1a2a8058ed64174b"
+    },
+    {
+      "company": "Polyga",
+      "email": "contact@polyga.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "3d_scanning",
+      "thread_id": "1a2a8059071b4548"
+    },
+    {
+      "company": "raaco",
+      "email": "mail@raaco.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a8069e877d607"
+    },
+    {
+      "company": "RESIONE",
+      "email": "info@resione.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a2a806a1d1f707b"
+    },
+    {
+      "company": "Scheppach",
+      "email": "info@scheppach.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a806a3d09ef4e"
+    },
+    {
+      "company": "Seahorse Cases",
+      "email": "sales@seahorse.net",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "cases",
+      "thread_id": "1a2a806a590e8074"
+    },
+    {
+      "company": "SendCutSend",
+      "email": "support@sendcutsend.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "manufacturing",
+      "thread_id": "1a2a806a804f14ef"
+    },
+    {
+      "company": "servFaces",
+      "email": "info@servfaces.de",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a806aa71d4f13"
+    },
+    {
+      "company": "TOPTUL",
+      "email": "service@toptul.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a806acbcd8df6"
+    },
+    {
+      "company": "Trianglelab",
+      "email": "sales@trianglelab.net",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "1a2a806af1515487"
+    },
+    {
+      "company": "Unior",
+      "email": "unior@unior.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a806b1777a992"
+    },
+    {
+      "company": "VESSEL Tools",
+      "email": "sales@vesseltools.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a806b27bf14a1"
+    },
+    {
+      "company": "VIAIR",
+      "email": "sales@viaircorp.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2a806b721b2e0a"
+    },
+    {
+      "company": "VIGOR Equipment",
+      "email": "info@vigor-equipment.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a806b90688322"
+    },
+    {
+      "company": "wolfcraft",
+      "email": "info@wolfcraft.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2a806bbf827d93"
+    },
+    {
+      "company": "Waveshare",
+      "email": "sales@waveshare.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "1a2a806bfce7997b"
+    },
+    {
+      "company": "Protolabs",
+      "email": "customerservice@protolabs.com",
+      "date": "2026-12-24",
+      "status": "sent",
+      "category": "manufacturing",
+      "thread_id": "1a2a806c148532d1"
+    },
+    {
+      "company": "Compex",
+      "email": "marketing.spain@compex.com",
+      "date": "2026-12-22",
+      "status": "replied_no",
+      "category": "general",
+      "thread_id": "1a29db329eba5bb2"
+    },
+    {
+      "company": "Nanlite",
+      "email": "support@nanliteus.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db9779a98cc2"
+    },
+    {
+      "company": "Mechanix Wear",
+      "email": "cs@mechanix.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db40e6dfdf40"
+    },
+    {
+      "company": "IronMind",
+      "email": "sales@ironmind.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7b5ec30816"
+    },
+    {
+      "company": "Mid-Day Squares",
+      "email": "goodvibes@middaysquares.com",
+      "date": "2026-12-20",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a293758ed19b8dc"
+    },
+    {
+      "company": "Hydrapak",
+      "email": "info@hydrapak.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db248c28579c"
+    },
+    {
+      "company": "Kennol",
+      "email": "info@kennol.com",
+      "date": "2026-12-10",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a25fef716a2239f"
+    },
+    {
+      "company": "Bodyblade",
+      "email": "moreinfo@bodyblade.com",
+      "date": "2026-12-22",
+      "status": "replied_no",
+      "category": "general",
+      "thread_id": "1a29db7c4e412ced"
+    },
+    {
+      "company": "Franklin Motorsports",
+      "email": "info@franklinkart.com",
+      "date": "2026-12-18",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a28918a52d9588e"
+    },
+    {
+      "company": "Zipfizz",
+      "email": "info@zipfizz.com",
+      "date": "2026-12-18",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a289214dd3da3c8"
+    },
+    {
+      "company": "Bob and Brad",
+      "email": "team@bobandbrad.com",
+      "date": "2026-12-22",
+      "status": "replied_no",
+      "category": "general",
+      "thread_id": "1a29db32d6e60d35"
+    },
+    {
+      "company": "RTIC Outdoors",
+      "email": "help@rticoutdoors.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db678040aa0f"
+    },
+    {
+      "company": "SIMUBE",
+      "email": "sale@simube.com",
+      "date": "2026-12-12",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a26a365ff3c8908"
+    },
+    {
+      "company": "Therabody",
+      "email": "info@therabody.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db323a6435e4"
+    },
+    {
+      "company": "Mueller Sports Medicine",
+      "email": "sportcare@muellersportsmed.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db3455f5d239"
+    },
+    {
+      "company": "Sticker Mule",
+      "email": "help@stickermule.com",
+      "date": "2026-12-22",
+      "status": "replied_no",
+      "category": "general",
+      "thread_id": "1a29dba9ce01be98"
+    },
+    {
+      "company": "StickerApp",
+      "email": "info@stickerapp.com",
+      "date": "2026-12-22",
+      "status": "replied_no",
+      "category": "general",
+      "thread_id": "1a29dba9b63b284f"
+    },
+    {
+      "company": "Scosche",
+      "email": "customerservice@scosche.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dba84356db9c"
+    },
+    {
+      "company": "Orbital Eyewear",
+      "email": "contacto@orbitaleyewear.com.ar",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db92e8e91e5a"
+    },
+    {
+      "company": "Dixxon Flannel",
+      "email": "info@dixxon.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db91bdb85038"
+    },
+    {
+      "company": "Donut",
+      "email": "info@donut.media",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db925d67c54f"
+    },
+    {
+      "company": "BlazePod",
+      "email": "info@blazepod.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7bd1db13b9"
+    },
+    {
+      "company": "CEP Compression",
+      "email": "support@ceprunning.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7d031876d0"
+    },
+    {
+      "company": "Darn Tough",
+      "email": "support@darntough.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7c7614f81b"
+    },
+    {
+      "company": "Swiftwick",
+      "email": "info@swiftwick.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7cd9dde451"
+    },
+    {
+      "company": "TRX Training",
+      "email": "customerservice@trxtraining.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7b25a918fe"
+    },
+    {
+      "company": "Klean Kanteen",
+      "email": "marketing@kleankanteen.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db6abe236d79"
+    },
+    {
+      "company": "Spring Energy",
+      "email": "contact@myspringenergy.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db66d62fae2a"
+    },
+    {
+      "company": "Ka'Chava",
+      "email": "support@kachava.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db665f0e870c"
+    },
+    {
+      "company": "UnTapped",
+      "email": "hello@untapped.cc",
+      "date": "2026-12-22",
+      "status": "replied_no",
+      "category": "general",
+      "thread_id": "1a29db66244ff5be"
+    },
+    {
+      "company": "Turtle Wax",
+      "email": "marketing@turtlewax.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db538a2a3c41"
+    },
+    {
+      "company": "EarPeace",
+      "email": "support@earpeace.com",
+      "date": "2026-12-22",
+      "status": "replied_interested",
+      "category": "general",
+      "thread_id": "1a29db4231b4ec31"
+    },
+    {
+      "company": "Heatwave Visual",
+      "email": "info@heatwavevisual.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db4138ace7f5"
+    },
+    {
+      "company": "CIVIVI Knives",
+      "email": "sales@civivi.com",
+      "date": "2026-12-20",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a293747d276fb37"
+    },
+    {
+      "company": "Highside Clothing Co",
+      "email": "info@highsideclothing.com.au",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19f9e56d0b798bd5"
+    },
+    {
+      "company": "Rogue Eyewear",
+      "email": "info@rogue-eyewear.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19f9e570d4a4bbf1"
+    },
+    {
+      "company": "Kaged Muscle",
+      "email": "support@kaged.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19f9e571670cb14b"
+    },
+    {
+      "company": "Revo Sunglasses",
+      "email": "help@revo.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19f9e5722e672778"
+    },
+    {
+      "company": "Spec9 Eyewear",
+      "email": "support@spec9s.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38e41b054d58"
+    },
+    {
+      "company": "Tomahawk Shades",
+      "email": "family@tomahawkshades.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38e34a399d1d"
+    },
+    {
+      "company": "Velo3D",
+      "email": "investors@velo3d.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38e293019293"
+    },
+    {
+      "company": "Nexa3D",
+      "email": "clare.scott@nexa3d.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38e1d70d938e"
+    },
+    {
+      "company": "Marketing Registrado",
+      "email": "info@mktragency.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38e119be860a"
+    },
+    {
+      "company": "P1 Advanced Racewear",
+      "email": "sales@gloriacars.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38e05c0ffac1"
+    },
+    {
+      "company": "AGV Sports Group",
+      "email": "michael.parrotte@agvsport.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38df69c5bf6a"
+    },
+    {
+      "company": "Airoh",
+      "email": "info@airoh.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38dec72f698d"
+    },
+    {
+      "company": "LeCont Racing Tyres",
+      "email": "commerciale@lecont.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38de10a44314"
+    },
+    {
+      "company": "Formula K",
+      "email": "info@formula-k.co.uk",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38dd9e0bec88"
+    },
+    {
+      "company": "Intrepid Driver Program",
+      "email": "info@intrepiddriverprogram.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38dc8cad674e"
+    },
+    {
+      "company": "Energy Corse",
+      "email": "sales@energy-corse.com.au",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38dc3d537e67"
+    },
+    {
+      "company": "Wildkart",
+      "email": "info@wildkart.it",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38dba4e0739e"
+    },
+    {
+      "company": "Hobie Eyewear",
+      "email": "affiliates@hobieeyewear.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38e59f64a352"
+    },
+    {
+      "company": "Optic Nerve",
+      "email": "info@opticnerve.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa38e63f7f4457"
+    },
+    {
+      "company": "Fly1 Motorsports",
+      "email": "info@fly1motorsports.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa390e502a8a18"
+    },
+    {
+      "company": "Function Factory Performance",
+      "email": "sales@ffperformance.co",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa390f179d7fd5"
+    },
+    {
+      "company": "ISS Automotive",
+      "email": "support@issautomotive.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa390fc28caf53"
+    },
+    {
+      "company": "H. Moser & Cie",
+      "email": "press@h-moser.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa391082a607db"
+    },
+    {
+      "company": "Autodromo",
+      "email": "info@autodromo.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa39115f1b9b65"
+    },
+    {
+      "company": "Christopher Ward",
+      "email": "marketing@christopherward.co.uk",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa39121341d2d2"
+    },
+    {
+      "company": "Apex Sim Racing",
+      "email": "support@apexsimracing.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa3912d29adb2b"
+    },
+    {
+      "company": "VNM Simulation",
+      "email": "sale@vnmsimulation.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa391369f59dda"
+    },
+    {
+      "company": "6 Sigma Sim Racing",
+      "email": "info@6sigmasimracing.ca",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa391443ff7ba8"
+    },
+    {
+      "company": "GTR Simulator",
+      "email": "info@gtrsim.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa391518a03565"
+    },
+    {
+      "company": "Racing Cockpits",
+      "email": "team@racingcockpits.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa3915c5e2290b"
+    },
+    {
+      "company": "Champion Racing Oil",
+      "email": "racer@championbrands.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa3916872fe4ea"
+    },
+    {
+      "company": "Maxima Racing Oils",
+      "email": "ridersupport@maximausa.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa3917334183e3"
+    },
+    {
+      "company": "NearStream",
+      "email": "help@nearstream.us",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa3917f6dda7c6"
+    },
+    {
+      "company": "GPXStream",
+      "email": "support@gpxstream.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa3918a98c02ce"
+    },
+    {
+      "company": "ROCCAT",
+      "email": "info@roccat.org",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa391a4395853f"
+    },
+    {
+      "company": "G-Wolves",
+      "email": "business@g-wolves.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa391b1d4dd3e2"
+    },
+    {
+      "company": "Akko",
+      "email": "support@akkogear.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa391be3c2acbe"
+    },
+    {
+      "company": "Sol Energy",
+      "email": "contact@drinksolenergy.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa391c82eb2b86"
+    },
+    {
+      "company": "UPTIME Energy",
+      "email": "customerservice@uptimeenergy.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa391d52dfd521"
+    },
+    {
+      "company": "Octane Energy",
+      "email": "support@octanedrink.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa391e057cc70a"
+    },
+    {
+      "company": "INFINIT Nutrition",
+      "email": "support@infinitnutrition.us",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa391ec9ba38be"
+    },
+    {
+      "company": "RYSE Supplements",
+      "email": "athletes@rysesupps.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa391fa746c05c"
+    },
+    {
+      "company": "Coanda Esports",
+      "email": "info@coanda-esports.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa392057a83b1e"
+    },
+    {
+      "company": "Init Esports",
+      "email": "info@initesports.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa3921a75af019"
+    },
+    {
+      "company": "Veloce Media Group",
+      "email": "hi@velocemediagroup.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa3921dd4a4943"
+    },
+    {
+      "company": "Prex Argentina",
+      "email": "info@prexcard.com.ar",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa3922b477cfaa"
+    },
+    {
+      "company": "Buenbit",
+      "email": "soporte@buenbit.com",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa39236c867afb"
+    },
+    {
+      "company": "Cocos Capital",
+      "email": "atencion@cocos.capital",
+      "date": "2026-07-27",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19fa39244249af20"
+    },
+    {
+      "company": "Sodikart",
+      "email": "info@sodikart.com",
+      "date": "2026-07-15",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19f4bfd4b1b9fdca"
+    },
+    {
+      "company": "Ford's Fuel Service (Renegade Racing Fuel)",
+      "email": "tgore@valoroil.com",
+      "date": "2026-09-26",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0dda7bfe4128bf"
+    },
+    {
+      "company": "US Glove",
+      "email": "angel@usglove.com",
+      "date": "2026-09-26",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0dda7b2aaf2465"
+    },
+    {
+      "company": "Steel Sweat",
+      "email": "info@steelsweat.com",
+      "date": "2026-09-25",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0d8800582c7a78"
+    },
+    {
+      "company": "Malco Automotive",
+      "email": "info@malcoautomotive.com",
+      "date": "2026-09-25",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0d87fda3647b55"
+    },
+    {
+      "company": "Custom Moto Gear",
+      "email": "sponsorship@moto-gear.us",
+      "date": "2026-09-25",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0d87f83d849236"
+    },
+    {
+      "company": "PRO Compression",
+      "email": "support@procompression.com",
+      "date": "2026-09-24",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0d36054334ef06"
+    },
+    {
+      "company": "Tom's 3D",
+      "email": "sponsors@toms3d.org",
+      "date": "2026-09-24",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0d36048f05a809"
+    },
+    {
+      "company": "Thorne",
+      "email": "ambassador@thorne.com",
+      "date": "2026-09-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0ce36308e59688"
+    },
+    {
+      "company": "Animal Pak",
+      "email": "info@animalpak.com",
+      "date": "2026-09-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0ce361f4b35ff8"
+    },
+    {
+      "company": "Fuel Supplements",
+      "email": "burnaby@fuelsupplements.com",
+      "date": "2026-09-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0ce35fb636e43f"
+    },
+    {
+      "company": "Apexlap",
+      "email": "hola@apexlap.com",
+      "date": "2026-09-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0ce35ef885758b"
+    },
+    {
+      "company": "Red Camel Racing",
+      "email": "sales@redcamelracing.com",
+      "date": "2026-08-16",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a00a85fdba73552"
+    },
+    {
+      "company": "IAME Argentina (Kda Argentina)",
+      "email": "kali@kali.com.ar",
+      "date": "2026-09-21",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0c3e7a4c120dcd"
+    },
+    {
+      "company": "Sólidos",
+      "email": "contacto@solidos.com.ar",
+      "date": "2026-09-21",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0c3e795de1bca8"
+    },
+    {
+      "company": "Tridit",
+      "email": "info@tridit.com.ar",
+      "date": "2026-09-21",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0c3e787c9ac106"
+    },
+    {
+      "company": "PRONEC",
+      "email": "info@pronec.com.ar",
+      "date": "2026-09-21",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0c3e777b19a21d"
+    },
+    {
+      "company": "Starlane",
+      "email": "sales@starlane.com",
+      "date": "2026-09-20",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0bebf55f39883f"
+    },
+    {
+      "company": "VROOAM Lubricants",
+      "email": "info@vrooam-lubricants.com",
+      "date": "2026-09-20",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0bebf4b96a7030"
+    },
+    {
+      "company": "Heartland Racing Co.",
+      "email": "ambassadors@heartlandracingco.com",
+      "date": "2026-09-20",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0bebf3f9562fc1"
+    },
+    {
+      "company": "Case-Mate",
+      "email": "support@case-mate.com",
+      "date": "2026-09-18",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0b4743f97ab2e7"
+    },
+    {
+      "company": "Caseco",
+      "email": "sales@casecoinc.com",
+      "date": "2026-09-18",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0b47434acec849"
+    },
+    {
+      "company": "AimControllers",
+      "email": "partnership@aimcontrollers.com",
+      "date": "2026-09-18",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0b473af31adaf6"
+    },
+    {
+      "company": "Jorg Gray",
+      "email": "jgonline@jorggray.com",
+      "date": "2026-09-18",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0b472faa332e75"
+    },
+    {
+      "company": "Stranger Watches",
+      "email": "info@strangertime.com",
+      "date": "2026-09-18",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0b472ef143fe88"
+    },
+    {
+      "company": "Moradness",
+      "email": "customer@moradness.com",
+      "date": "2026-09-18",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0b4724a819a0e4"
+    },
+    {
+      "company": "IC3D Printers",
+      "email": "support@ic3dprinters.com",
+      "date": "2026-09-18",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0b4723305dfb74"
+    },
+    {
+      "company": "FLOATING GRIP",
+      "email": "contact@floatinggriptrading.com",
+      "date": "2026-09-18",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0b47227bf9fadc"
+    },
+    {
+      "company": "Protoplant",
+      "email": "support@protoplant.com",
+      "date": "2026-09-17",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0af49019dfaf61"
+    },
+    {
+      "company": "Ascher Racing",
+      "email": "info@ascher-racing.com",
+      "date": "2026-09-17",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0af48f43d769e2"
+    },
+    {
+      "company": "Apex Suits",
+      "email": "hello@apexsuits.co.uk",
+      "date": "2026-09-16",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0aa25e18c86dd0"
+    },
+    {
+      "company": "GORGIE",
+      "email": "hello@getgorgie.com",
+      "date": "2026-09-16",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0aa25d571185d3"
+    },
+    {
+      "company": "IPONE",
+      "email": "silvia.defeo@wakefield.com.ar",
+      "date": "2026-09-15",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0a47f237ce61e6"
+    },
+    {
+      "company": "Troy Lee Designs",
+      "email": "bike_sponsorship@troyleedesigns.com",
+      "date": "2026-09-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a09fde23c56e795"
+    },
+    {
+      "company": "Fox Racing",
+      "email": "info@foxracing.com",
+      "date": "2026-09-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a09fde161b34805"
+    },
+    {
+      "company": "REV'IT!",
+      "email": "info@revitsport.com",
+      "date": "2026-09-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a09fde0ec71b55d"
+    },
+    {
+      "company": "Phanteks",
+      "email": "info@phanteks.com",
+      "date": "2026-09-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a09fddfefcd438f"
+    },
+    {
+      "company": "WMP Eyewear",
+      "email": "service@wmpeyewear.com",
+      "date": "2026-09-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a09fddf34d3841a"
+    },
+    {
+      "company": "Öhlins",
+      "email": "us_info@ohlins.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20865ceb1e0369"
+    },
+    {
+      "company": "Cosworth",
+      "email": "media@cosworth.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20865c248bdc9c"
+    },
+    {
+      "company": "STAHLWILLE",
+      "email": "info@stahlwille.de",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20865b76239fa4"
+    },
+    {
+      "company": "GEDORE",
+      "email": "info@gedore.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20865a98af68e1"
+    },
+    {
+      "company": "PETRONAS",
+      "email": "media@petronas.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208659d73ca438"
+    },
+    {
+      "company": "Repsol Lubricantes",
+      "email": "lubricantes@repsol.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2086591e9781cb"
+    },
+    {
+      "company": "ADDINOL",
+      "email": "info@addinol.de",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2086583b1de503"
+    },
+    {
+      "company": "ROWE Oil",
+      "email": "info@rowe-oil.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208657434aaf1c"
+    },
+    {
+      "company": "ReFerox Racing Simulators",
+      "email": "info@referox.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2086526679beb4"
+    },
+    {
+      "company": "Racing Unleashed",
+      "email": "info@racing-unleashed.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208651a5bbe7ba"
+    },
+    {
+      "company": "Butler Built",
+      "email": "sales@butlerbuilt.net",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208650f863757e"
+    },
+    {
+      "company": "Jecko Racing",
+      "email": "info@jeckoracing.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208650121605d7"
+    },
+    {
+      "company": "DINO Kart",
+      "email": "info@dino.dk",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20864f3d076735"
+    },
+    {
+      "company": "Kart Mini",
+      "email": "vendas@kartmini.com.br",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20864e676a0725"
+    },
+    {
+      "company": "Mega Kart",
+      "email": "mega@megakart.com.br",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20864da3673d79"
+    },
+    {
+      "company": "Lenzo Kart",
+      "email": "info@lenzokart.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20864cc56e16a0"
+    },
+    {
+      "company": "Freeline",
+      "email": "info@freeline.it",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20864bea68daa1"
+    },
+    {
+      "company": "Koch-Chemie",
+      "email": "info@koch-chemie.de",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208559edc81412"
+    },
+    {
+      "company": "Fotor",
+      "email": "partners@fotor.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2085592db761e6"
+    },
+    {
+      "company": "vidIQ",
+      "email": "contact@vidiq.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2085586e9d96dc"
+    },
+    {
+      "company": "OpusClip",
+      "email": "partnership@opus.pro",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208557bfb3be67"
+    },
+    {
+      "company": "VEED",
+      "email": "press@veed.io",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208556c2eacead"
+    },
+    {
+      "company": "Movavi",
+      "email": "youtube_collab@movavi.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2085525c405401"
+    },
+    {
+      "company": "Malwarebytes",
+      "email": "press@malwarebytes.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20855192dd26ac"
+    },
+    {
+      "company": "PrivadoVPN",
+      "email": "media@privadovpn.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208550b24e161f"
+    },
+    {
+      "company": "hide.me VPN",
+      "email": "pr@hide.me",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20854fdec1a339"
+    },
+    {
+      "company": "xTool",
+      "email": "marketing@xtool.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20854f18cd228c"
+    },
+    {
+      "company": "COUGAR Gaming",
+      "email": "marketing@cougargaming.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20854e4cf71395"
+    },
+    {
+      "company": "Fantech",
+      "email": "marketing@fantechworld.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20854d76bf34de"
+    },
+    {
+      "company": "DrunkDeer",
+      "email": "hello@drunkdeer.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20854cbf018863"
+    },
+    {
+      "company": "Native Union",
+      "email": "press@nativeunion.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2085483f2034c5"
+    },
+    {
+      "company": "70mai",
+      "email": "globalmarketing@70mai.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2085477aea04a9"
+    },
+    {
+      "company": "FiiO",
+      "email": "pr@fiio.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208546b162317a"
+    },
+    {
+      "company": "Audeze",
+      "email": "info@audeze.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208545ef311757"
+    },
+    {
+      "company": "beyerdynamic",
+      "email": "info@beyerdynamic-usa.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20854507643f0f"
+    },
+    {
+      "company": "Momentum Watch",
+      "email": "watches@momentumwatch.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20854444d87ea0"
+    },
+    {
+      "company": "Ball Watch",
+      "email": "info@ballwatch.ch",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208543736ed546"
+    },
+    {
+      "company": "Laco",
+      "email": "info@laco.de",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208542aabbf929"
+    },
+    {
+      "company": "traser",
+      "email": "info@traser.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20853e3662cc43"
+    },
+    {
+      "company": "CLUSE",
+      "email": "partnerships@cluse.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20853d7525db96"
+    },
+    {
+      "company": "Filippo Loreti",
+      "email": "contact@filippoloretiwatches.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20853cbbbc205e"
+    },
+    {
+      "company": "Nordgreen",
+      "email": "hello@nordgreen.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20853bd10e7358"
+    },
+    {
+      "company": "Citizen Watch",
+      "email": "info@citizenwatch.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20853b10533664"
+    },
+    {
+      "company": "uvex sports",
+      "email": "sports@uvex.de",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20853a3edf98f2"
+    },
+    {
+      "company": "Gloryfy",
+      "email": "marketing@gloryfy.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208539698e8e4f"
+    },
+    {
+      "company": "Knockaround",
+      "email": "info@knockaround.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a20853889d184be"
+    },
+    {
+      "company": "Las Marías (Taragüí)",
+      "email": "rpublicas@lasmarias.com.ar",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2085345501318f"
+    },
+    {
+      "company": "Montagne",
+      "email": "info@montagne.com.ar",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2085338523e966"
+    },
+    {
+      "company": "Vitamin Way",
+      "email": "info@vitamin-way.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208532a155fed8"
+    },
+    {
+      "company": "Meller",
+      "email": "info@mellerbrand.com",
+      "date": "2026-11-23",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a208531c9c29d28"
+    },
+    {
+      "company": "Peeroton",
+      "email": "office@peeroton.com",
+      "date": "2026-12-18",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2891823106a97f"
+    },
+    {
+      "company": "Saturo",
+      "email": "contact@saturo.com",
+      "date": "2026-12-20",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a293755b7ebe839"
+    },
+    {
+      "company": "Athletic Brewing",
+      "email": "info@athleticbrewing.com",
+      "date": "2026-12-20",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29375753e8c7cb"
+    },
+    {
+      "company": "Imalent",
+      "email": "info@imalent.com",
+      "date": "2026-12-20",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29373f30bdd43f"
+    },
+    {
+      "company": "Mishimoto",
+      "email": "sponsorship@mishimoto.com",
+      "date": "2026-06-20",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19ec0e5d6a7703bf"
+    },
+    {
+      "company": "Govee",
+      "email": "affiliate@govee.com",
+      "date": "2026-08-03",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19f9e56e7b73396f"
+    },
+    {
+      "company": "Porsche Motorsport",
+      "email": "motorsport-partner@porsche.de",
+      "date": "2026-07-15",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19f608a0cdc7edb6"
+    },
+    {
+      "company": "Transparent Labs",
+      "email": "support@transparentlabs.com",
+      "date": "2026-07-15",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19f563ddd318b16b"
+    },
+    {
+      "company": "Empowered PC",
+      "email": "support@empoweredpc.com",
+      "date": "2026-07-15",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19f608a253287ad6"
+    },
+    {
+      "company": "Axcel Sports",
+      "email": "info@axcelsports.com",
+      "date": "2026-06-20",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "19edfc76c3e6cd5b"
+    },
+    {
+      "company": "Freem Racewear",
+      "email": "sales@freemusa.com",
+      "date": "2026-08-31",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a057c6522777158"
+    },
+    {
+      "company": "Makenica",
+      "email": "support@makenica.com",
+      "date": "2026-08-30",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a052993a4809c8b"
+    },
+    {
+      "company": "Motor Milk",
+      "email": "info@motor-milk.com",
+      "date": "2026-08-30",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a0529931bca6874"
+    },
+    {
+      "company": "ShocSox",
+      "email": "support@shocsox.com",
+      "date": "2026-08-29",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a04d7554515c12f"
+    },
+    {
+      "company": "EKS Brand",
+      "email": "info@eksbrand.com",
+      "date": "2026-08-29",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a04d754a182563a"
+    },
+    {
+      "company": "BRM Racing",
+      "email": "brm@brmracing.it",
+      "date": "2026-08-29",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a04d753efe4d18e"
+    },
+    {
+      "company": "Seat Concepts",
+      "email": "ridersupport@seatconcepts.com",
+      "date": "2026-08-24",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a033bbabdf570df"
+    },
+    {
+      "company": "INUTEQ",
+      "email": "support@inuteq.com",
+      "date": "2026-08-24",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a033bba06367278"
+    },
+    {
+      "company": "Bullion Eyewear",
+      "email": "info@bullioneyewear.com",
+      "date": "2026-08-24",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a033bb94c7d93d5"
+    },
+    {
+      "company": "Gerardi MotorSport",
+      "email": "info@gerardims.com",
+      "date": "2026-08-24",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a033bb899e0dd4a"
+    },
+    {
+      "company": "Crank Sports",
+      "email": "service@cranksports.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fefd64663da"
+    },
+    {
+      "company": "Xendurance",
+      "email": "info@xendurance.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fedf9884361"
+    },
+    {
+      "company": "Precision Fuel & Hydration",
+      "email": "hello@precisionhydration.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fed205458d3"
+    },
+    {
+      "company": "GU Energy Labs",
+      "email": "prosales@guenergy.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fec819f8c52"
+    },
+    {
+      "company": "Racing Fashion",
+      "email": "info@racing-fashion.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019feb0f01b7dc"
+    },
+    {
+      "company": "Digital-Motorsports",
+      "email": "info@digital-motorsports.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fea4e5d5500"
+    },
+    {
+      "company": "Extreme Simracing",
+      "email": "contact@extremesimracing.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fe9775f1570"
+    },
+    {
+      "company": "SilverStone Technology",
+      "email": "info@silverstonetek.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fe18fefe2b2"
+    },
+    {
+      "company": "Zalman",
+      "email": "support.usa@zalmanusa.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fe0c52858a6"
+    },
+    {
+      "company": "be quiet!",
+      "email": "info@bequiet.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fe03e198fc9"
+    },
+    {
+      "company": "Patriot Viper Gaming",
+      "email": "marketingteam@patriotmemory.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fdf6ea005b7"
+    },
+    {
+      "company": "G.Skill",
+      "email": "ustech@gskillusa.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fdeaeb0c597"
+    },
+    {
+      "company": "DeepCool",
+      "email": "info@deepcool.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fddf180b94a"
+    },
+    {
+      "company": "Mars Gaming",
+      "email": "support@marsgaming.eu",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fdd4aa9ccc6"
+    },
+    {
+      "company": "Genesis Zone",
+      "email": "contact@genesis-zone.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fdc64daf0d6"
+    },
+    {
+      "company": "EPOS",
+      "email": "poby@eposaudio.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fdb95f02ab2"
+    },
+    {
+      "company": "END GAME Pro Gear",
+      "email": "sponsorships@endgameprogear.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fdab15265cf"
+    },
+    {
+      "company": "Sharkoon",
+      "email": "info@sharkoon.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fda16386cb2"
+    },
+    {
+      "company": "Ugreen",
+      "email": "affiliate@ugreen.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fd957e2e756"
+    },
+    {
+      "company": "The Wheel Group",
+      "email": "raceprogram@thewheelgroup.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fd44b98b025"
+    },
+    {
+      "company": "AP Racing",
+      "email": "sales@apracing.co.uk",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fd2616a6559"
+    },
+    {
+      "company": "EBC Brakes",
+      "email": "info@ebcbrakes.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fd1d1712ec0"
+    },
+    {
+      "company": "Galfer USA",
+      "email": "info@galferusa.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fd0e3a4767b"
+    },
+    {
+      "company": "Competition Clutch",
+      "email": "marketing@competitionclutch.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fd0576ef44f"
+    },
+    {
+      "company": "Torch Eyewear",
+      "email": "info@torcheyewear.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fcefa149ee9"
+    },
+    {
+      "company": "Stage Wheels",
+      "email": "racerprogram@stagewheelsna.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fce1f61bb71"
+    },
+    {
+      "company": "Superspeed Wheels",
+      "email": "csr@superspeedwheels.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fcd41adeb3f"
+    },
+    {
+      "company": "Performance Racing Oils",
+      "email": "info@performanceracingoils.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fccbbf1b4f5"
+    },
+    {
+      "company": "GC Racing",
+      "email": "info@gcracing.com.ar",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fc87209b537"
+    },
+    {
+      "company": "Inoriza Racing",
+      "email": "info@inorizaracing.com.ar",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fc7d30fe028"
+    },
+    {
+      "company": "DroPix3D",
+      "email": "contacto@dropix3d.com.ar",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fc702b08629"
+    },
+    {
+      "company": "Gadnic",
+      "email": "contacto@gadnic.com.ar",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fc62a4ed926"
+    },
+    {
+      "company": "Sh!",
+      "email": "info@shhhhhh.com.ar",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fc5dc1dd3e9"
+    },
+    {
+      "company": "The Game House",
+      "email": "info@thegamehouse.com",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fc4a2d21940"
+    },
+    {
+      "company": "West Lubricantes",
+      "email": "info@westlubricantes.com.ar",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fbe2e18f6da"
+    },
+    {
+      "company": "Athix",
+      "email": "info@athix.com.ar",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fbd7f05cdf0"
+    },
+    {
+      "company": "KDY Deportes",
+      "email": "info@kdyarg.com.ar",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fbcc18fb958"
+    },
+    {
+      "company": "Il Ossso",
+      "email": "info@ilossso.com.ar",
+      "date": "2026-08-19",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a019fbbf1768832"
+    },
+    {
+      "company": "JConcepts",
+      "email": "info@jconcepts.net",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dbaa4dcde7e2"
+    },
+    {
+      "company": "Metro Restyling",
+      "email": "support@metrorestyling.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dbaa22ea3beb"
+    },
+    {
+      "company": "TeckWrap",
+      "email": "crm@teckwrap.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dbaa00fbc401"
+    },
+    {
+      "company": "XKGLOW",
+      "email": "xk@xkglow.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dba99f4786ce"
+    },
+    {
+      "company": "Matrix Concepts",
+      "email": "info@group6usa.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dba95f7b1779"
+    },
+    {
+      "company": "Risk Racing",
+      "email": "business@riskracing.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dba93ff3e6eb"
+    },
+    {
+      "company": "Lithium Pros",
+      "email": "info@lithiumpros.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dba8e5a0b1b1"
+    },
+    {
+      "company": "Braille Battery",
+      "email": "info@braillebattery.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dba8d8c73237"
+    },
+    {
+      "company": "Shorai",
+      "email": "shop@shoraipower.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dba8b215b505"
+    },
+    {
+      "company": "BioLite",
+      "email": "support@bioliteenergy.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dba8639f67cb"
+    },
+    {
+      "company": "Portkeys",
+      "email": "info@portkeys.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dba82fbe0d17"
+    },
+    {
+      "company": "Accsoon",
+      "email": "marketing@accsoon.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29dba80f5b9009"
+    },
+    {
+      "company": "Tether Tools",
+      "email": "media@tethertools.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db93d27716eb"
+    },
+    {
+      "company": "Liliana",
+      "email": "soporte@liliana.com.ar",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db93bc586f82"
+    },
+    {
+      "company": "Zafrán",
+      "email": "zafran@zafran.com.ar",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db9340a3b3c1"
+    },
+    {
+      "company": "Crudda",
+      "email": "hola@crudda.com.ar",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db933331db5a"
+    },
+    {
+      "company": "Makalu",
+      "email": "info@makalu.com.ar",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db92c756698a"
+    },
+    {
+      "company": "Ansilta",
+      "email": "ventasweb@ansilta.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db92afff0b95"
+    },
+    {
+      "company": "Hedley Studios",
+      "email": "contact@hedleystudios.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db928020fc98"
+    },
+    {
+      "company": "Heel Tread",
+      "email": "info@heeltread.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db9227d5fb86"
+    },
+    {
+      "company": "Period Correct",
+      "email": "contact@periodcorrect.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db91e68839de"
+    },
+    {
+      "company": "Fasthouse",
+      "email": "contact@thefasthouse.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db91c12bbb86"
+    },
+    {
+      "company": "Buff",
+      "email": "buff@buff.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db9194bf6e75"
+    },
+    {
+      "company": "Tommie Copper",
+      "email": "info@tommiecopper.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db80b7194ae3"
+    },
+    {
+      "company": "2XU",
+      "email": "partnerships@2xu.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7d2877d528"
+    },
+    {
+      "company": "Feetures",
+      "email": "hello@feetures.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7cb3a34a1b"
+    },
+    {
+      "company": "FITLIGHT",
+      "email": "info@fitlighttraining.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7c2d36aec6"
+    },
+    {
+      "company": "Senaptec",
+      "email": "info@senaptec.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7bfb2b1347"
+    },
+    {
+      "company": "Reflexion",
+      "email": "info@reflexion.co",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7bb652d299"
+    },
+    {
+      "company": "Iron Neck",
+      "email": "support@iron-neck.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7b995d0980"
+    },
+    {
+      "company": "Rogue Fitness",
+      "email": "team@roguefitness.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7b1491275e"
+    },
+    {
+      "company": "PROMiXX",
+      "email": "info@promixx.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db7aee27efcf"
+    },
+    {
+      "company": "CLEAN Cause",
+      "email": "hello@cleancause.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db67703b7616"
+    },
+    {
+      "company": "Hint Water",
+      "email": "press@drinkhint.com",
+      "date": "2026-12-22",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a29db673d4036b8"
+    },
+    {
+      "company": "Strawberry Racing",
+      "email": "info@strawberryracing.co.uk",
+      "date": "2026-12-04",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a24104080eac4cb"
+    },
+    {
+      "company": "Circuit d'Alcarràs",
+      "email": "secretaria@circuitalcarras.cat",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274843f36d160b"
+    },
+    {
+      "company": "Okinoi",
+      "email": "ventas@okinoi.com.ar",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2748433946330b"
+    },
+    {
+      "company": "Galp",
+      "email": "galp@galp.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2748416261a6e5"
+    },
+    {
+      "company": "Kartódromo Las Perdices",
+      "email": "info@klperdices.cl",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274840ae7c05e7"
+    },
+    {
+      "company": "Go Karts Chile",
+      "email": "gokarts@gokarts.cl",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27483fd6cd084a"
+    },
+    {
+      "company": "Magic Kart",
+      "email": "contact@magickart.fr",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27483f17ce2232"
+    },
+    {
+      "company": "Birdman",
+      "email": "contacto@birdman.com.mx",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27483e39e82040"
+    },
+    {
+      "company": "Kavak",
+      "email": "press@kavak.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27483d73d31d7c"
+    },
+    {
+      "company": "Terpel",
+      "email": "ces@terpel.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27483c9b18df13"
+    },
+    {
+      "company": "InvertirOnline (IOL)",
+      "email": "consultas@invertironline.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27483791cab6e9"
+    },
+    {
+      "company": "Meridional Seguros",
+      "email": "contacto@meridionalseguros.com.ar",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274836bc5ed55a"
+    },
+    {
+      "company": "Puma Energy",
+      "email": "media.puma@pumaenergy.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274835130987a0"
+    },
+    {
+      "company": "Dexter",
+      "email": "ecommerce@dexter.com.ar",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27483421a0d333"
+    },
+    {
+      "company": "Acteck (Balam Rush)",
+      "email": "soporte@acteck.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274833cc27529e"
+    },
+    {
+      "company": "Game Factor",
+      "email": "hola@gamefactor.mx",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2748328837109f"
+    },
+    {
+      "company": "Steren",
+      "email": "comentarios@steren.com.mx",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274831aea9bf9e"
+    },
+    {
+      "company": "226ERS",
+      "email": "info@226ers.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274830cdd855ae"
+    },
+    {
+      "company": "HSN Store",
+      "email": "info@hsnstore.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27483001494522"
+    },
+    {
+      "company": "Circuit Calafat",
+      "email": "info@circuitcalafat.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27482f2785fb28"
+    },
+    {
+      "company": "Braid Wheels",
+      "email": "braid@braid.es",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274827f14f0533"
+    },
+    {
+      "company": "Nakata",
+      "email": "sac@nakata.com.br",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27482737249e98"
+    },
+    {
+      "company": "Mec Parts",
+      "email": "ventas@mecparts.com.ar",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2748265c6f93dd"
+    },
+    {
+      "company": "Biassoni",
+      "email": "web@biassoni.com.ar",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27482583b72594"
+    },
+    {
+      "company": "Racing Radios",
+      "email": "support@racingradios.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274824bce3bdb5"
+    },
+    {
+      "company": "Custom Cages",
+      "email": "sales@customcages.co.uk",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274823ec97885c"
+    },
+    {
+      "company": "Heigo Autotechnik",
+      "email": "info@heigo.de",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274823161424c0"
+    },
+    {
+      "company": "Bassett Racing Wheels",
+      "email": "sales_contact@bassettwheel.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a2748216de08e3b"
+    },
+    {
+      "company": "Outerwears",
+      "email": "info@outerwears.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274820aaaed073"
+    },
+    {
+      "company": "Hooker Harness",
+      "email": "info@hookerharness.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27481fccf4a3d1"
+    },
+    {
+      "company": "Coleman Racing Products",
+      "email": "sales@colemanracing.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27481b0961749d"
+    },
+    {
+      "company": "Strange Engineering",
+      "email": "customerservice@strangeengineering.net",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27481a46fc39ba"
+    },
+    {
+      "company": "Stroud Safety",
+      "email": "products@stroudsafety.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27481973f0f95b"
+    },
+    {
+      "company": "Stack",
+      "email": "sales@stackltd.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274818bb843ddd"
+    },
+    {
+      "company": "Reverie",
+      "email": "sales@reverie.ltd.uk",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274817c9077d8b"
+    },
+    {
+      "company": "Hi-Spec Motorsport",
+      "email": "customerservices@hispec.co.uk",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27481700eee1be"
+    },
+    {
+      "company": "Revotec",
+      "email": "sales@revotec.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27481639447b85"
+    },
+    {
+      "company": "AST Suspension",
+      "email": "info@ast-suspension.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27481561002503"
+    },
+    {
+      "company": "Feal Suspension",
+      "email": "marketing@fealsuspension.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27481484b89c23"
+    },
+    {
+      "company": "Emtron",
+      "email": "marketing@emtronaustralia.com.au",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a274813d29a5e40"
+    },
+    {
+      "company": "ARP Fasteners",
+      "email": "info@arpfasteners.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27480f10d0e6a2"
+    },
+    {
+      "company": "Speedflow",
+      "email": "sales@speedflow.com.au",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27480e2d190428"
+    },
+    {
+      "company": "RiMO Germany",
+      "email": "info@rimo-germany.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27480d657f359c"
+    },
+    {
+      "company": "CME Kart",
+      "email": "info@cmekart.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27480c9bbb76d2"
+    },
+    {
+      "company": "Panta Racing Fuels",
+      "email": "info@panta.nl",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27480bcd1fb77d"
+    },
+    {
+      "company": "Anglo American Oil Company",
+      "email": "info@aaoil.co.uk",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27480b0e4ff3ac"
+    },
+    {
+      "company": "Bilstein Motorsport",
+      "email": "motorsport@bilstein.de",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27480a35753859"
+    },
+    {
+      "company": "Raybestos Powertrain",
+      "email": "info@raybestospowertrain.com",
+      "date": "2026-12-14",
+      "status": "sent",
+      "category": "general",
+      "thread_id": "1a27480942eb5fe2"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-24T12:26:01.000Z"
+  "last_updated": "2026-12-24T12:29:25.000Z"
 }
