@@ -25241,6 +25241,258 @@
       "category": "3d_printing",
       "thread_id": "",
       "language": "en"
+    },
+    {
+      "company": "VSHAPER",
+      "email": "contact@vshaper.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Omni3D",
+      "email": "sales@omni3d.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "3DGence",
+      "email": "sales@3dgence.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "ZWSOFT",
+      "email": "sales@zwsoft.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "OptimumG",
+      "email": "info@optimumg.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "CarSim",
+      "email": "sales@carsim.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Luxonis",
+      "email": "support@luxonis.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "tech_hardware",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Stereolabs",
+      "email": "support@stereolabs.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "tech_hardware",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Edge Impulse",
+      "email": "hello@edgeimpulse.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "tech_hardware",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Blues",
+      "email": "sales@blues.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "tech_hardware",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "ArduSimple",
+      "email": "info@ardusimple.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Emlid",
+      "email": "info@emlid.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Inertial Sense",
+      "email": "info@inertialsense.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Macchina",
+      "email": "info@macchina.cc",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "AutoPi",
+      "email": "sales@autopi.io",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Kvaser",
+      "email": "info@kvaser.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Emerald",
+      "email": "sales@emeraldm3d.co.uk",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Nuke Performance",
+      "email": "info@nukeperformance.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Stewart Warner",
+      "email": "info@stewartwarner.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "East Penn",
+      "email": "contactus@eastpenn-deka.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Lithiumax",
+      "email": "admin@lithiumax.com.au",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Unibat",
+      "email": "info@unibat.it",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "MOTOREX",
+      "email": "info@motorex.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Blackstone Laboratories",
+      "email": "bstone@blackstone-labs.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Opti-2",
+      "email": "interlube@opti2-4.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Green Filter USA",
+      "email": "csr@greenfilter.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "BelMetric",
+      "email": "sales@belmetric.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Race Monitor",
+      "email": "support@race-monitor.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "",
+      "language": "en"
     }
   ],
   "pending_response": [],
