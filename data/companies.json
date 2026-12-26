@@ -24593,6 +24593,204 @@
       "status": "sent",
       "category": "argentina_brand",
       "thread_id": "1a2ad28bd2a99e07"
+    },
+    {
+      "company": "GAMMA",
+      "email": "info@simpa.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "TACSA",
+      "email": "ventas@tacsa.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "fischer Argentina",
+      "email": "recepcion@fischer.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Locx",
+      "email": "info@locx.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Saucony Argentina",
+      "email": "saucony@brandteam.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "sports_apparel",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "TOPMEGA",
+      "email": "atencionalcliente@topmega.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "cycling",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "SYC Electrónica",
+      "email": "ventas@sycelectronica.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Elemon",
+      "email": "ventas@elemon.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Microelectrónica Componentes",
+      "email": "ventas@microelectronicash.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Rocket Hard",
+      "email": "empresas@rockethard.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Katech",
+      "email": "ventas@katech.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Noxie Store",
+      "email": "ventas@noxiestore.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "gaming_pc",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Kanji",
+      "email": "attcliente@fagsistem.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "tech_argentina",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Flecha",
+      "email": "info@flecha.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "argentina_brand",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Termolar",
+      "email": "tienda@termolar.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "argentina_brand",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Northland",
+      "email": "info@northland.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "argentina_brand",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Yerba Mate Amanda",
+      "email": "consumidor@amanda.com.ar",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "beverage",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Refinor",
+      "email": "atencionclientes@refinor.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "tdrobotica",
+      "email": "contacto@tdrobotica.co",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "MCI Electronics",
+      "email": "ventas@mcielectronics.cl",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Sandorobotics",
+      "email": "ventas@sandorobotics.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "330ohms",
+      "email": "ventas@330ohms.com",
+      "date": "2026-12-26",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "",
+      "language": "es"
     }
   ],
   "pending_response": [],
