@@ -26171,9 +26171,234 @@
       "category": "3d_printing",
       "thread_id": "",
       "language": "en"
+    },
+    {
+      "company": "Obico",
+      "email": "support@obico.io",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "SimplyPrint",
+      "email": "contact@simplyprint.io",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "CreatBot",
+      "email": "sales@creatbot.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "LulzBot",
+      "email": "marketing@lulzbot.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "gCreate",
+      "email": "info@gcreate.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "WASP",
+      "email": "info@3dwasp.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "IronCAD",
+      "email": "support@ironcad.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "SimFlow",
+      "email": "sales@sim-flow.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "ChassisSim",
+      "email": "info@chassissim.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Canopy Simulations",
+      "email": "hello@canopysimulations.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Aerosensor",
+      "email": "hello@aerosensor.tech",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Fibre Glast",
+      "email": "sales@fibreglast.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Rock West Composites",
+      "email": "marketing@rockwestcomposites.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "HP-Textiles",
+      "email": "info@hp-textiles.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Bcomp",
+      "email": "contact@bcomp.ch",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Smooth-On",
+      "email": "general@smooth-on.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Plasti Dip",
+      "email": "contact@plastidip.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "car_care",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Montana Cans",
+      "email": "info@montana-cans.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Montana Colors",
+      "email": "montana@montanacolors.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Createx Colors",
+      "email": "info@createxcolors.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Harder & Steenbeck",
+      "email": "info@harder-airbrush.de",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Alsa Corp",
+      "email": "info@alsacorp.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "ORAFOL",
+      "email": "info@orafol.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "VViViD Vinyl",
+      "email": "marketing@vvividvinyl.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "USCutter",
+      "email": "sales@uscutter.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-27T12:18:07.089269Z"
+  "last_updated": "2026-12-27T12:19:28.809924Z"
 }
