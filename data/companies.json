@@ -25496,9 +25496,234 @@
       "category": "motorsport_tech",
       "thread_id": "1a2b24e1e9e1b00a",
       "language": "en"
+    },
+    {
+      "company": "Pistones Persan",
+      "email": "comercial@persan.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "DBH Retenes",
+      "email": "info@retenesdbh.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Expoyer",
+      "email": "info@expoyer.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Sherwin-Williams Argentina",
+      "email": "automotor@sherwin.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "automotive_aftermarket",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Fastix",
+      "email": "hola@fastix.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Georgia Matafuegos",
+      "email": "info@georgia.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Ombu Indumentaria",
+      "email": "info@ombuindumentaria.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Boris",
+      "email": "ventas@borishnos.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Borcal",
+      "email": "ventas@borcal.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "De Pascale",
+      "email": "servicioalcliente@depascale.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Fravida",
+      "email": "info@fravida.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Bulonfer",
+      "email": "tienda@bulonfer.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Cerealko",
+      "email": "ventas@cerealko.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "sports_nutrition",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Dualtronica",
+      "email": "ventas@dualtronica.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Xt-PC",
+      "email": "info@xt-pc.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "tech_argentina",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Netmak",
+      "email": "info@netmak.com.ar",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "tech_argentina",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "KartClass",
+      "email": "info@kartclass.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "karting",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "TS Racing",
+      "email": "tsracing@tsracing.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Swedetech Racing",
+      "email": "info@swedetechracing.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "karting_engine",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "RLV",
+      "email": "info@rlv.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "karting_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Go Kart Galaxy",
+      "email": "sales@gokartgalaxy.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "kart_shop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "NR Racing",
+      "email": "sales@nrracing.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "karting_engine",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Saferacer",
+      "email": "info@saferacer.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "motorsport_gear",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Serious Racing",
+      "email": "support@serious-racing.com",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "TKART",
+      "email": "commerciale@mag3.media",
+      "date": "2026-12-27",
+      "status": "sent",
+      "category": "motorsport_media",
+      "thread_id": "",
+      "language": "en"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-26T12:24:42.099359Z"
+  "last_updated": "2026-12-27T12:15:08.872293Z"
 }
