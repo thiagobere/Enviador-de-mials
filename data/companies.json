@@ -23255,7 +23255,7 @@
       "company": "Poxipol",
       "email": "hola@poxipol.com.ar",
       "date": "2026-12-24",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "workshop",
       "thread_id": "1a2a801815cdaf44"
     },
@@ -23439,7 +23439,7 @@
       "company": "Einhell",
       "email": "info@einhell.de",
       "date": "2026-12-24",
-      "status": "sent",
+      "status": "replied_no",
       "category": "tools",
       "thread_id": "1a2a80432028cf63"
     },
@@ -23687,7 +23687,7 @@
       "company": "RESIONE",
       "email": "info@resione.com",
       "date": "2026-12-24",
-      "status": "sent",
+      "status": "replied_no",
       "category": "3d_printing",
       "thread_id": "1a2a806a1d1f707b"
     },
@@ -23783,7 +23783,7 @@
       "company": "Waveshare",
       "email": "sales@waveshare.com",
       "date": "2026-12-24",
-      "status": "sent",
+      "status": "replied_no",
       "category": "electronics",
       "thread_id": "1a2a806bfce7997b"
     },
@@ -24024,7 +24024,7 @@
       "company": "UFO Plast",
       "email": "customercare@ufoplast.com",
       "date": "2026-12-25",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "motorsport_gear",
       "thread_id": "1a2ad23a28c4b498"
     },
@@ -25213,7 +25213,7 @@
       "company": "TINMORRY",
       "email": "official@tinmorry.com",
       "date": "2026-12-26",
-      "status": "sent",
+      "status": "replied_no",
       "category": "3d_printing",
       "thread_id": "1a2b24c95a9eb9a0",
       "language": "en"
@@ -25384,7 +25384,7 @@
       "company": "Kvaser",
       "email": "info@kvaser.com",
       "date": "2026-12-26",
-      "status": "sent",
+      "status": "replied_no",
       "category": "motorsport_tech",
       "thread_id": "1a2b24d9570f9b95",
       "language": "en"
@@ -25402,7 +25402,7 @@
       "company": "Nuke Performance",
       "email": "info@nukeperformance.com",
       "date": "2026-12-26",
-      "status": "sent",
+      "status": "replied_interested",
       "category": "motorsport_parts",
       "thread_id": "1a2b24dabe8ff354",
       "language": "en"
@@ -25537,7 +25537,7 @@
       "company": "Fastix",
       "email": "hola@fastix.com.ar",
       "date": "2026-12-27",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "workshop",
       "thread_id": "1a2b76d76a8ee39d",
       "language": "es"
@@ -25699,7 +25699,7 @@
       "company": "Saferacer",
       "email": "info@saferacer.com",
       "date": "2026-12-27",
-      "status": "sent",
+      "status": "replied_no",
       "category": "motorsport_gear",
       "thread_id": "1a2b76e584e42bbc",
       "language": "en"
@@ -25771,7 +25771,7 @@
       "company": "Stage6 Racing",
       "email": "info@stage6-racing.com",
       "date": "2026-12-27",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "motorsport_parts",
       "thread_id": "1a2b76ede8f51046",
       "language": "en"
@@ -25996,7 +25996,7 @@
       "company": "Onform",
       "email": "support@onform.com",
       "date": "2026-12-27",
-      "status": "sent",
+      "status": "replied_neutral",
       "category": "creator_tools",
       "thread_id": "1a2b77020666f469",
       "language": "en"
@@ -26176,7 +26176,7 @@
       "company": "Obico",
       "email": "support@obico.io",
       "date": "2026-12-27",
-      "status": "sent",
+      "status": "replied_no",
       "category": "3d_printing",
       "thread_id": "1a2b77123f7bdc33",
       "language": "en"
@@ -26239,7 +26239,7 @@
       "company": "SimFlow",
       "email": "sales@sim-flow.com",
       "date": "2026-12-27",
-      "status": "sent",
+      "status": "replied_no",
       "category": "engineering_software",
       "thread_id": "1a2b77176f7d38d1",
       "language": "en"
@@ -26293,7 +26293,7 @@
       "company": "HP-Textiles",
       "email": "info@hp-textiles.com",
       "date": "2026-12-27",
-      "status": "sent",
+      "status": "replied_no",
       "category": "workshop",
       "thread_id": "1a2b771bdb35390a",
       "language": "en"
@@ -26396,9 +26396,909 @@
       "category": "workshop",
       "thread_id": "1a2b77241ad7f234",
       "language": "en"
+    },
+    {
+      "company": "Jets R Us",
+      "email": "jetsrus@jetsrus.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc92f7a189e60",
+      "language": "en"
+    },
+    {
+      "company": "Hylomar",
+      "email": "info@hylomar.co.uk",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc92f9e2ff265",
+      "language": "en"
+    },
+    {
+      "company": "ThreeBond Europe",
+      "email": "info@threebond.fr",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc92fb53e1678",
+      "language": "en"
+    },
+    {
+      "company": "Bantam Tools",
+      "email": "hello@bantamtools.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc92fd4d0caa2",
+      "language": "en"
+    },
+    {
+      "company": "Genmitsu",
+      "email": "support@genmitsu.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc92feb09352c",
+      "language": "en"
+    },
+    {
+      "company": "MillRight CNC",
+      "email": "sales@millrightcnc.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc93006cc3fbd",
+      "language": "en"
+    },
+    {
+      "company": "Epilog Laser",
+      "email": "sales@epiloglaser.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc93025bf5ec6",
+      "language": "en"
+    },
+    {
+      "company": "Trotec Laser",
+      "email": "trotec@troteclaser.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc930520c170d",
+      "language": "en"
+    },
+    {
+      "company": "Thunder Laser USA",
+      "email": "sales@thunderlaserusa.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc9308eb7f6b3",
+      "language": "en"
+    },
+    {
+      "company": "FLUX Lasers",
+      "email": "marketing@flux3dp.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc930b4ad3504",
+      "language": "en"
+    },
+    {
+      "company": "Gweike Cloud",
+      "email": "info@gweikecloud.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc930ea760a38",
+      "language": "en"
+    },
+    {
+      "company": "SKB Cases",
+      "email": "marketing@skbcases.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc931017f01bf",
+      "language": "en"
+    },
+    {
+      "company": "Pelican",
+      "email": "latam@pelican.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc93125bbe8ac",
+      "language": "en"
+    },
+    {
+      "company": "GT Line",
+      "email": "info@gtline.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc93142d7eb4c",
+      "language": "en"
+    },
+    {
+      "company": "Shadow Foam",
+      "email": "hello@shadowfoam.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc93189a17afd",
+      "language": "en"
+    },
+    {
+      "company": "E-Z UP",
+      "email": "online@ezup.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "paddock",
+      "thread_id": "1a2bc931a37ae6ac",
+      "language": "en"
+    },
+    {
+      "company": "Pro-Tent",
+      "email": "info@pro-tent.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "paddock",
+      "thread_id": "1a2bc931cf70f2c8",
+      "language": "en"
+    },
+    {
+      "company": "Expandasign",
+      "email": "sales@expandasign.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "paddock",
+      "thread_id": "1a2bc931e1ec0975",
+      "language": "en"
+    },
+    {
+      "company": "Swisstrax",
+      "email": "contact@swisstrax-europe.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc93221ec3813",
+      "language": "en"
+    },
+    {
+      "company": "Ecotile",
+      "email": "hello@ecotileflooring.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc9325b6de275",
+      "language": "en"
+    },
+    {
+      "company": "Duramat",
+      "email": "sales@duramat.co.uk",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc94cbd939f42",
+      "language": "en"
+    },
+    {
+      "company": "Rhino USA",
+      "email": "support@rhinousainc.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "paddock",
+      "thread_id": "1a2bc94cb45e1512",
+      "language": "en"
+    },
+    {
+      "company": "US Cargo Control",
+      "email": "customerservice@uscargocontrol.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "paddock",
+      "thread_id": "1a2bc94cfc6d1081",
+      "language": "en"
+    },
+    {
+      "company": "BOLT Lock",
+      "email": "info@boltlock.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "paddock",
+      "thread_id": "1a2bc94d11e0a70b",
+      "language": "en"
+    },
+    {
+      "company": "ROK Straps",
+      "email": "info@rokstraps.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "paddock",
+      "thread_id": "1a2bc94d2b6819d1",
+      "language": "en"
+    },
+    {
+      "company": "Alpicool",
+      "email": "info@alpicool.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "paddock",
+      "thread_id": "1a2bc94d73253868",
+      "language": "en"
+    },
+    {
+      "company": "Igloo",
+      "email": "sponsorship@igloocorp.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "paddock",
+      "thread_id": "1a2bc94d8e66b8e7",
+      "language": "en"
+    },
+    {
+      "company": "Engel Coolers",
+      "email": "info@engelcoolers.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "paddock",
+      "thread_id": "1a2bc94db92a884e",
+      "language": "en"
+    },
+    {
+      "company": "PCI Race Radios",
+      "email": "sales@pciraceradios.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "1a2bc94dcd19de00",
+      "language": "en"
+    },
+    {
+      "company": "Apex Timing",
+      "email": "contact@apex-timing.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "karting_tech",
+      "thread_id": "1a2bc94de9293220",
+      "language": "en"
+    },
+    {
+      "company": "Freelap",
+      "email": "sales@freelap.ch",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "1a2bc94e199e1373",
+      "language": "en"
+    },
+    {
+      "company": "Guide Sensmart",
+      "email": "enquiry@guideir.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "1a2bc94e260d4ea1",
+      "language": "en"
+    },
+    {
+      "company": "ELORA",
+      "email": "info@elora.de",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc94e64533cfa",
+      "language": "en"
+    },
+    {
+      "company": "Effetto Mariposa",
+      "email": "info@effettomariposa.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc94e88b32bc6",
+      "language": "en"
+    },
+    {
+      "company": "Hakko",
+      "email": "support@hakkousa.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "1a2bc94ed471cc3a",
+      "language": "en"
+    },
+    {
+      "company": "JBC Tools",
+      "email": "europe@jbctools.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "1a2bc94efdb1c8a1",
+      "language": "en"
+    },
+    {
+      "company": "Ersa",
+      "email": "info@ersa.de",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "1a2bc94f11652afa",
+      "language": "en"
+    },
+    {
+      "company": "WAGO",
+      "email": "info.us@wago.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "1a2bc94f2ccd4a0c",
+      "language": "en"
+    },
+    {
+      "company": "DeutschConnector.com",
+      "email": "info@deutschconnector.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "1a2bc94f4ba0dbbf",
+      "language": "en"
+    },
+    {
+      "company": "Rescue Tape",
+      "email": "salesus@bonditgroup.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc94f6e447018",
+      "language": "en"
+    },
+    {
+      "company": "ALLPOWERS",
+      "email": "export@allpowers.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "paddock",
+      "thread_id": "1a2bc94facc13965",
+      "language": "en"
+    },
+    {
+      "company": "Zep",
+      "email": "customer_service@zep.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc94fc4977452",
+      "language": "en"
+    },
+    {
+      "company": "Newfren",
+      "email": "info@newfren.it",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc94ff36b08e6",
+      "language": "en"
+    },
+    {
+      "company": "Oetiker",
+      "email": "info.de@oetiker.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc95011fb0181",
+      "language": "en"
+    },
+    {
+      "company": "Polisport",
+      "email": "polisport@polisport.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc9505dd40115",
+      "language": "en"
+    },
+    {
+      "company": "Renthal",
+      "email": "moto-support@renthal.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc96d833f2409",
+      "language": "en"
+    },
+    {
+      "company": "Stompgrip",
+      "email": "customerservice@stompgrip.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc96db7caafc4",
+      "language": "en"
+    },
+    {
+      "company": "Dynocom",
+      "email": "sales@dynocom.net",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "1a2bc96dc2d8054e",
+      "language": "en"
+    },
+    {
+      "company": "Hardline Products",
+      "email": "sales@hardlineproducts.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc96de41da12d",
+      "language": "en"
+    },
+    {
+      "company": "CC Specialty Tools",
+      "email": "ccspecialtysales@ccspecialtytoolstore.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc96e04864495",
+      "language": "en"
+    },
+    {
+      "company": "Pedro's",
+      "email": "info@pedros.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc96e40006f9f",
+      "language": "en"
+    },
+    {
+      "company": "Funk Motorsport",
+      "email": "info@funkmotorsport.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc96e7c71bb1a",
+      "language": "en"
+    },
+    {
+      "company": "Jet-Hot",
+      "email": "sales@jet-hot.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc96e8eafbf6b",
+      "language": "en"
+    },
+    {
+      "company": "Tech Line Coatings",
+      "email": "info@techlinecoatings.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc96ec3c45102",
+      "language": "en"
+    },
+    {
+      "company": "POR-15",
+      "email": "support@por15.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc96efe8469f2",
+      "language": "en"
+    },
+    {
+      "company": "SprayMax",
+      "email": "info@kwasny.de",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc96f1a51b105",
+      "language": "en"
+    },
+    {
+      "company": "SWAG Off Road",
+      "email": "info@swagoffroad.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc96f5750a8c3",
+      "language": "en"
+    },
+    {
+      "company": "CIGWELD",
+      "email": "enquiries@cigweld.com.au",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc96f777457f7",
+      "language": "en"
+    },
+    {
+      "company": "Slice",
+      "email": "info@sliceproducts.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc96f87702d4a",
+      "language": "en"
+    },
+    {
+      "company": "UPLIFT Desk",
+      "email": "hello@upliftdesk.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "creator_tools",
+      "thread_id": "1a2bc96fb9ed6631",
+      "language": "en"
+    },
+    {
+      "company": "Braking",
+      "email": "contacts@braking.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc96fdd4900f1",
+      "language": "en"
+    },
+    {
+      "company": "Bolt Motorcycle Hardware",
+      "email": "info@boltmx.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc970099d1238",
+      "language": "en"
+    },
+    {
+      "company": "Mikalor",
+      "email": "mikalor@mikalorclamps.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc97025502be3",
+      "language": "es"
+    },
+    {
+      "company": "Venhill",
+      "email": "sales@venhill.co.uk",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc97043b7838b",
+      "language": "en"
+    },
+    {
+      "company": "Cycra",
+      "email": "sales@cycra.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc9708b7c77b3",
+      "language": "en"
+    },
+    {
+      "company": "Koso Europe",
+      "email": "info@kosoeurope.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "1a2bc970ae158874",
+      "language": "en"
+    },
+    {
+      "company": "Foredom",
+      "email": "customerservice@blackstoneind.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc970c2863939",
+      "language": "en"
+    },
+    {
+      "company": "Saris",
+      "email": "sales@saris.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "training",
+      "thread_id": "1a2bc970e4005d35",
+      "language": "en"
+    },
+    {
+      "company": "Feedback Sports",
+      "email": "marketing@feedbacksports.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc9710f07a516",
+      "language": "en"
+    },
+    {
+      "company": "SILCA",
+      "email": "sales@silca.cc",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc97126ef303b",
+      "language": "en"
+    },
+    {
+      "company": "Bear Grips",
+      "email": "support@beargrips.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "sports_apparel",
+      "thread_id": "1a2bc9717ed652a4",
+      "language": "en"
+    },
+    {
+      "company": "PolyDyn",
+      "email": "info@polydyn.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc971b90048d8",
+      "language": "en"
+    },
+    {
+      "company": "Fireball Tool",
+      "email": "contact@fireballtool.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc98fec258503",
+      "language": "en"
+    },
+    {
+      "company": "CertiFlat",
+      "email": "sales@weldtables.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc99019a0f9ec",
+      "language": "en"
+    },
+    {
+      "company": "JD Squared",
+      "email": "sales@jd2.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc9903a04c6dc",
+      "language": "en"
+    },
+    {
+      "company": "GafferTape.com",
+      "email": "info@gaffertape.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc9905fafb694",
+      "language": "en"
+    },
+    {
+      "company": "Advance Tapes",
+      "email": "sales@advancetapes.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc99069fc4efb",
+      "language": "en"
+    },
+    {
+      "company": "SolidFace",
+      "email": "commercial@solidface.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "1a2bc990883cc0c4",
+      "language": "en"
+    },
+    {
+      "company": "Storyblocks",
+      "email": "support@storyblocks.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "creator_tools",
+      "thread_id": "1a2bc990c186195c",
+      "language": "en"
+    },
+    {
+      "company": "Dickies",
+      "email": "customerservice@dickies.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "apparel",
+      "thread_id": "1a2bc990f4ed6fa9",
+      "language": "en"
+    },
+    {
+      "company": "Goldfren",
+      "email": "goldfren@goldfren.cz",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc99101083c4b",
+      "language": "en"
+    },
+    {
+      "company": "Specbolt",
+      "email": "info@specbolt.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc9912cc74561",
+      "language": "en"
+    },
+    {
+      "company": "Bolt Base",
+      "email": "sales@boltbase.co.uk",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc99171d736e3",
+      "language": "en"
+    },
+    {
+      "company": "TYGA Performance",
+      "email": "tyga@tyga-performance.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc991a41cafe0",
+      "language": "en"
+    },
+    {
+      "company": "Blackbird Racing",
+      "email": "info@blackbirdracing.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc991c77b40bc",
+      "language": "en"
+    },
+    {
+      "company": "Eazi-Grip",
+      "email": "info@eazi-grip.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "1a2bc991f9557678",
+      "language": "en"
+    },
+    {
+      "company": "Bapro",
+      "email": "info@bapro.it",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "motorsport_tech",
+      "thread_id": "1a2bc9922eb8ef0b",
+      "language": "en"
+    },
+    {
+      "company": "Wolf Tooth Components",
+      "email": "sales@wolftoothcomponents.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc9925b14dd67",
+      "language": "en"
+    },
+    {
+      "company": "Eastwood",
+      "email": "help@eastwood.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc99275c5f136",
+      "language": "en"
+    },
+    {
+      "company": "Caswell Canada",
+      "email": "sales@caswellcanada.ca",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc992ac8adbc3",
+      "language": "en"
+    },
+    {
+      "company": "Ultratape",
+      "email": "info@ultratape.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "workshop",
+      "thread_id": "1a2bc992c8740baa",
+      "language": "en"
+    },
+    {
+      "company": "NOVEDGE",
+      "email": "info@novedge.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "1a2bc992e9f19e83",
+      "language": "en"
+    },
+    {
+      "company": "FLOW-3D",
+      "email": "info@flow3d.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "1a2bc9931e7277ef",
+      "language": "en"
+    },
+    {
+      "company": "QuickField",
+      "email": "sales@quickfield.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "engineering_software",
+      "thread_id": "1a2bc993222e9001",
+      "language": "en"
+    },
+    {
+      "company": "Sennheiser",
+      "email": "contact@sennheiser.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "creator_tools",
+      "thread_id": "1a2bc9934b7c024a",
+      "language": "en"
+    },
+    {
+      "company": "Submagic",
+      "email": "support@submagic.co",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "creator_tools",
+      "thread_id": "1a2bc9937e0e6d17",
+      "language": "en"
+    },
+    {
+      "company": "STRAUSS",
+      "email": "info@strauss.de",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "apparel",
+      "thread_id": "1a2bc99384e7405f",
+      "language": "en"
+    },
+    {
+      "company": "Welding Direct",
+      "email": "sales@weldingdirect.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc993a4ef9c33",
+      "language": "en"
+    },
+    {
+      "company": "KMtronic",
+      "email": "km@kmtronic.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "electronics",
+      "thread_id": "1a2bc993cf0654d3",
+      "language": "en"
+    },
+    {
+      "company": "6061.com",
+      "email": "aaron@6061.com",
+      "date": "2026-12-28",
+      "status": "sent",
+      "category": "tools",
+      "thread_id": "1a2bc993f66b277b",
+      "language": "en"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-27T12:21:40.818187Z"
+  "last_updated": "2026-12-28T12:22:59.902952Z"
 }
