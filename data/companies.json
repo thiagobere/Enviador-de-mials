@@ -28196,9 +28196,909 @@
       "category": "motorsport_parts",
       "thread_id": "1a2c1c888699962b",
       "language": "en"
+    },
+    {
+      "company": "Texys",
+      "email": "contact@texysgroup.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "racing_data",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "CSS Electronics",
+      "email": "contact@csselectronics.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "racing_data",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Life Racing",
+      "email": "info@liferacing.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_electronics",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "SensorsONE",
+      "email": "enquiries@sensorsone.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "racing_data",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "LabJack",
+      "email": "support@labjack.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "racing_data",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "KartParts.com",
+      "email": "sales@kartparts.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "karting_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Odenthal Racing",
+      "email": "sales@odenthalracing.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "karting_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Acceleration Kart Racing",
+      "email": "sales@accelerationkarting.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "kart_shop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "OMB Warehouse",
+      "email": "help@ombwarehouse.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "kart_shop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "OTL Kart",
+      "email": "info@otlkart.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "karting_chassis",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "TeamSport",
+      "email": "pr@team-sport.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "karting_track",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Karting des Fagnes",
+      "email": "info@kartingdesfagnes.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "karting_track",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Competition Supplies",
+      "email": "info@competitionsupplies.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Tegiwa",
+      "email": "websales@tegiwa.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Driftworks",
+      "email": "info@driftworks.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Gulf Western Oil",
+      "email": "sales@gulfwestern.com.au",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "lubricants",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Bowden's Own",
+      "email": "info@bowdensown.com.au",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "car_care",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Supashock",
+      "email": "info@supashock.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_suspension",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "MCA Suspension",
+      "email": "info@mcasuspension.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_suspension",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Disc Brakes Australia",
+      "email": "orders@dba.com.au",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_brakes",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Toperformance",
+      "email": "toper@toperformance.com.au",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_suspension",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Valtermoto",
+      "email": "info@valtermoto.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "paddock",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Bitubo",
+      "email": "bitubo@bitubo.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_suspension",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Andreani Group",
+      "email": "info@andreanigroup.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_suspension",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Matris Dampers",
+      "email": "info@matrisdampers.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_suspension",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Mupo",
+      "email": "info@mupo.it",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_suspension",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "YSS Suspension",
+      "email": "cs@yss.co.th",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_suspension",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Hyperpro",
+      "email": "info@hyperpro.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_suspension",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Wilbers",
+      "email": "info@wilbers.de",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_suspension",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "K-Tech Suspension",
+      "email": "enquiries@ktechsuspension.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_suspension",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Maxton Engineering",
+      "email": "info@maxtonsuspension.co.uk",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_suspension",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "COEX 3D",
+      "email": "sales@coex3d.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "FELIXprinters",
+      "email": "info@felixprinters.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Filament PM",
+      "email": "info@filament-pm.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Fabreeko",
+      "email": "info@fabreeko.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "FoxAlien",
+      "email": "support@foxalien.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Modix",
+      "email": "sales@modix3d.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "West3D",
+      "email": "info@west3d.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Dagoma",
+      "email": "hello@dagoma3d.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Material4Print",
+      "email": "info@material4print.de",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Mayku",
+      "email": "hello@mayku.me",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "manufacturing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "BulkMan 3D",
+      "email": "sales@bulkman3d.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Polytek",
+      "email": "sales@polytek.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "composites",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "SCANOLOGY",
+      "email": "info@3d-scantech.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "3d_scanning",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "DATRON",
+      "email": "info@datron.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "manufacturing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Formech",
+      "email": "info@formech.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "manufacturing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "The Pi Hut",
+      "email": "contact@thepihut.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "electronics_maker",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Joy-IT",
+      "email": "service@joy-it.net",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "electronics_maker",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "SEQURE",
+      "email": "info@sequremall.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Médano",
+      "email": "ventas_online@medano.com.ar",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "composites",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Vipal",
+      "email": "ventas-ar@vipal.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "automotive_parts",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Rinaldi",
+      "email": "rinaldi@rinaldi.com.br",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "automotive_parts",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Roda Service",
+      "email": "rosario@rodaservice.com.ar",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "automotive_parts",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Gama Sonic",
+      "email": "ventas@gamasonic.com.ar",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "paddock",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Tromen",
+      "email": "marketing@tromen.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "argentina_brand",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Unipox",
+      "email": "hola@unipox.com.ar",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Strix",
+      "email": "hola@strix.com.ar",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "tech_argentina",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Triunfo Seguros",
+      "email": "triunfo@triunfoseguros.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "insurance",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Impnesa",
+      "email": "pedidos@impnesa.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Seals-It",
+      "email": "info@sealsit.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Speedline Corse",
+      "email": "info@speedlinecorse.co.uk",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "racing_wheels",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Nine Lives Racing",
+      "email": "info@9livesracing.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "race_car_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "APR Performance",
+      "email": "sales@aprperformance.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "race_car_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "ChillOut Motorsports",
+      "email": "info@chilloutmotorsports.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "cooling_gear",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "949 Racing",
+      "email": "info@949racing.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "racing_wheels",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Professional Awesome Racing",
+      "email": "sales@professionalawesome.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "race_car_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Solo Performance Specialties",
+      "email": "sales@soloperformance.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "graphics",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Tackform",
+      "email": "sales@tackform.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "phone_mounts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "NOCO",
+      "email": "support@no.co",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "batteries",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Pro-Tools",
+      "email": "info@pro-tools.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Mittler Bros",
+      "email": "sales@mittlerbros.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Optimum Maschinen",
+      "email": "info@stuermer-maschinen.de",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Migatronic",
+      "email": "sales@migatronic.dk",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "JMR Manufacturing",
+      "email": "sales@jmrmfg.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Precision Matthews",
+      "email": "sales@precisionmatthews.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "GYS",
+      "email": "contact@gys.fr",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Furick Cup",
+      "email": "info@furickcup.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Rogue Fabrication",
+      "email": "sales@roguefab.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "R-Tech Welding",
+      "email": "info@r-techwelding.co.uk",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Siegmund",
+      "email": "info@siegmund.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Chester Hobby Store",
+      "email": "sales@chesterhobbystore.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Strong Hand Tools",
+      "email": "sales@stronghandtools.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "CK Worldwide",
+      "email": "help@ckworldwide.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Käfer",
+      "email": "info@kaefer-messuhren.de",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "MilSpecWiring",
+      "email": "sales@milspecwiring.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_electronics",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "JOKARI",
+      "email": "info@jokari.de",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Pressmaster",
+      "email": "info@pressmaster.se",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "LEMO",
+      "email": "info@lemo.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_electronics",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Bowers Group",
+      "email": "sales@bowersgroup.co.uk",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Dasqua",
+      "email": "service@dasquatools.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Sykes-Pickavant",
+      "email": "sales@sykes-pickavant.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Champion Lubricants",
+      "email": "info@championlubes.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "lubricants",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Nasiol",
+      "email": "info@nasiol.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "car_care",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Pankl",
+      "email": "office@pankl.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "engine_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Arrow Precision",
+      "email": "enquiries@arrowprecision.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "engine_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Sampson Racing Radios",
+      "email": "sales@sampsonracing.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "comms",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Terratrip",
+      "email": "info@terratrip.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_electronics",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Brantz",
+      "email": "sales@brantz.co.uk",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_electronics",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "ALGE-TIMING",
+      "email": "office@alge-timing.com",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "timing_systems",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "GMN Bearings",
+      "email": "info@gmn.de",
+      "date": "2026-12-30",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-29T12:33:03.176697+00:00"
+  "last_updated": "2026-12-30T12:20:42Z"
 }
