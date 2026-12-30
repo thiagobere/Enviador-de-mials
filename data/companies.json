@@ -28498,7 +28498,7 @@
       "company": "Filament PM",
       "email": "info@filament-pm.com",
       "date": "2026-12-30",
-      "status": "sent",
+      "status": "replied_no",
       "category": "3d_printing",
       "thread_id": "1a2c6e855dd6b7b8",
       "language": "en"
@@ -28696,7 +28696,7 @@
       "company": "Unipox",
       "email": "hola@unipox.com.ar",
       "date": "2026-12-30",
-      "status": "sent",
+      "status": "bounce",
       "category": "workshop",
       "thread_id": "1a2c6ea0d716b97f",
       "language": "es"
@@ -29100,5 +29100,5 @@
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-30T12:29:49Z"
+  "last_updated": "2026-12-30T12:30:05Z"
 }
