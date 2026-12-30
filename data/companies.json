@@ -22670,7 +22670,7 @@
       "company": "TRX Training",
       "email": "customerservice@trxtraining.com",
       "date": "2026-12-22",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "fitness",
       "thread_id": "1a29db7b25a918fe"
     },
@@ -24016,7 +24016,7 @@
       "company": "Pinlock",
       "email": "info@pinlock.com",
       "date": "2026-12-25",
-      "status": "sent",
+      "status": "replied_no",
       "category": "motorsport_gear",
       "thread_id": "1a2ad23a0b1e643a"
     },
@@ -24313,7 +24313,7 @@
       "company": "Avid CNC",
       "email": "support@avidcnc.com",
       "date": "2026-12-25",
-      "status": "sent",
+      "status": "replied_no",
       "category": "workshop",
       "thread_id": "1a2ad26e90a580b5"
     },
@@ -27445,7 +27445,7 @@
       "company": "Weerg",
       "email": "info@weerg.com",
       "date": "2026-12-29",
-      "status": "sent",
+      "status": "replied_neutral",
       "category": "manufacturing",
       "thread_id": "1a2c1c225de4d840",
       "language": "en"
@@ -27742,7 +27742,7 @@
       "company": "D.I.D Chain",
       "email": "didchain@daidocorp.com",
       "date": "2026-12-29",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "motorsport_parts",
       "thread_id": "1a2c1c484f44388f",
       "language": "en"
@@ -27751,7 +27751,7 @@
       "company": "Kelyx",
       "email": "ventas@kelyx.com.ar",
       "date": "2026-12-29",
-      "status": "sent",
+      "status": "replied_no",
       "category": "tech_argentina",
       "thread_id": "1a2c1c54b727dd57",
       "language": "es"
@@ -27850,7 +27850,7 @@
       "company": "Action Karting",
       "email": "info@actionkarting.fr",
       "date": "2026-12-29",
-      "status": "sent",
+      "status": "replied_no",
       "category": "kart_shop",
       "thread_id": "1a2c1c5dd9e1f2ea",
       "language": "en"
@@ -27994,7 +27994,7 @@
       "company": "NIIMBOT",
       "email": "service@niimbot.com",
       "date": "2026-12-29",
-      "status": "sent",
+      "status": "replied_no",
       "category": "workshop",
       "thread_id": "1a2c1c851f3da094",
       "language": "en"
@@ -28003,7 +28003,7 @@
       "company": "Treq",
       "email": "info@treq-sim.com",
       "date": "2026-12-29",
-      "status": "sent",
+      "status": "replied_no",
       "category": "sim_racing",
       "thread_id": "1a2c1c85387f551e",
       "language": "en"
@@ -28012,7 +28012,7 @@
       "company": "Suixtil",
       "email": "info@suixtil.com",
       "date": "2026-12-29",
-      "status": "sent",
+      "status": "replied_no",
       "category": "racing_lifestyle",
       "thread_id": "1a2c1c855ba401e8",
       "language": "en"
@@ -28057,7 +28057,7 @@
       "company": "Essex Parts",
       "email": "sales@essexparts.com",
       "date": "2026-12-29",
-      "status": "sent",
+      "status": "replied_no",
       "category": "motorsport_parts",
       "thread_id": "1a2c1c862e283c2b",
       "language": "en"
@@ -28930,175 +28930,175 @@
       "company": "Strong Hand Tools",
       "email": "sales@stronghandtools.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "workshop",
-      "thread_id": "",
+      "thread_id": "1a2c6ed21e0e644d",
       "language": "en"
     },
     {
       "company": "CK Worldwide",
       "email": "help@ckworldwide.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "workshop",
-      "thread_id": "",
+      "thread_id": "1a2c6ed226259159",
       "language": "en"
     },
     {
       "company": "Käfer",
       "email": "info@kaefer-messuhren.de",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": "",
+      "thread_id": "1a2c6ed2575ba521",
       "language": "en"
     },
     {
       "company": "MilSpecWiring",
       "email": "sales@milspecwiring.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "motorsport_electronics",
-      "thread_id": "",
+      "thread_id": "1a2c6ed27a4a0ccf",
       "language": "en"
     },
     {
       "company": "JOKARI",
       "email": "info@jokari.de",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": "",
+      "thread_id": "1a2c6ed29a7124b9",
       "language": "en"
     },
     {
       "company": "Pressmaster",
       "email": "info@pressmaster.se",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": "",
+      "thread_id": "1a2c6ed2dc47e3ce",
       "language": "en"
     },
     {
       "company": "LEMO",
       "email": "info@lemo.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "motorsport_electronics",
-      "thread_id": "",
+      "thread_id": "1a2c6ed2e654b501",
       "language": "en"
     },
     {
       "company": "Bowers Group",
       "email": "sales@bowersgroup.co.uk",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": "",
+      "thread_id": "1a2c6ed313321b87",
       "language": "en"
     },
     {
       "company": "Dasqua",
       "email": "service@dasquatools.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": "",
+      "thread_id": "1a2c6ed326b2a4eb",
       "language": "en"
     },
     {
       "company": "Sykes-Pickavant",
       "email": "sales@sykes-pickavant.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "tools",
-      "thread_id": "",
+      "thread_id": "1a2c6ed356758446",
       "language": "en"
     },
     {
       "company": "Champion Lubricants",
       "email": "info@championlubes.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "lubricants",
-      "thread_id": "",
+      "thread_id": "1a2c6ed36a944ab7",
       "language": "en"
     },
     {
       "company": "Nasiol",
       "email": "info@nasiol.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "car_care",
-      "thread_id": "",
+      "thread_id": "1a2c6ed38eeb2fc7",
       "language": "en"
     },
     {
       "company": "Pankl",
       "email": "office@pankl.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "engine_parts",
-      "thread_id": "",
+      "thread_id": "1a2c6ed3c2585d7b",
       "language": "en"
     },
     {
       "company": "Arrow Precision",
       "email": "enquiries@arrowprecision.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "engine_parts",
-      "thread_id": "",
+      "thread_id": "1a2c6ed3f987ddf8",
       "language": "en"
     },
     {
       "company": "Sampson Racing Radios",
       "email": "sales@sampsonracing.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "comms",
-      "thread_id": "",
+      "thread_id": "1a2c6ed41036e805",
       "language": "en"
     },
     {
       "company": "Terratrip",
       "email": "info@terratrip.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "motorsport_electronics",
-      "thread_id": "",
+      "thread_id": "1a2c6ed42d7bf8f3",
       "language": "en"
     },
     {
       "company": "Brantz",
       "email": "sales@brantz.co.uk",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "motorsport_electronics",
-      "thread_id": "",
+      "thread_id": "1a2c6ed45abbe775",
       "language": "en"
     },
     {
       "company": "ALGE-TIMING",
       "email": "office@alge-timing.com",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "timing_systems",
-      "thread_id": "",
+      "thread_id": "1a2c6ed4840675c3",
       "language": "en"
     },
     {
       "company": "GMN Bearings",
       "email": "info@gmn.de",
       "date": "2026-12-30",
-      "status": "draft",
+      "status": "sent",
       "category": "motorsport_parts",
-      "thread_id": "",
+      "thread_id": "1a2c6ed4b1ea4723",
       "language": "en"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-30T12:29:04Z"
+  "last_updated": "2026-12-30T12:29:49Z"
 }
