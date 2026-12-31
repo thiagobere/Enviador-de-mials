@@ -27940,7 +27940,7 @@
       "company": "ROUVY",
       "email": "support@rouvy.com",
       "date": "2026-12-29",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "training",
       "thread_id": "1a2c1c651b47af62",
       "language": "en"
@@ -28210,7 +28210,7 @@
       "company": "CSS Electronics",
       "email": "contact@csselectronics.com",
       "date": "2026-12-30",
-      "status": "sent",
+      "status": "replied_interested",
       "category": "racing_data",
       "thread_id": "1a2c6e5e0e05759e",
       "language": "en"
@@ -28318,7 +28318,7 @@
       "company": "Tegiwa",
       "email": "websales@tegiwa.com",
       "date": "2026-12-30",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "motorsport_parts",
       "thread_id": "1a2c6e66b4f05665",
       "language": "en"
@@ -28444,7 +28444,7 @@
       "company": "Hyperpro",
       "email": "info@hyperpro.com",
       "date": "2026-12-30",
-      "status": "sent",
+      "status": "replied_no",
       "category": "motorsport_suspension",
       "thread_id": "1a2c6e844ed37cfa",
       "language": "en"
@@ -28462,7 +28462,7 @@
       "company": "K-Tech Suspension",
       "email": "enquiries@ktechsuspension.com",
       "date": "2026-12-30",
-      "status": "sent",
+      "status": "replied_no",
       "category": "motorsport_suspension",
       "thread_id": "1a2c6e84ad3a7c46",
       "language": "en"
@@ -28633,7 +28633,7 @@
       "company": "SEQURE",
       "email": "info@sequremall.com",
       "date": "2026-12-30",
-      "status": "sent",
+      "status": "replied_no",
       "category": "tools",
       "thread_id": "1a2c6e9fe3a6b4cb",
       "language": "en"
@@ -28813,7 +28813,7 @@
       "company": "NOCO",
       "email": "support@no.co",
       "date": "2026-12-30",
-      "status": "sent",
+      "status": "replied_redirect",
       "category": "batteries",
       "thread_id": "1a2c6eba0ddfecae",
       "language": "en"
@@ -28903,7 +28903,7 @@
       "company": "R-Tech Welding",
       "email": "info@r-techwelding.co.uk",
       "date": "2026-12-30",
-      "status": "sent",
+      "status": "replied_no",
       "category": "workshop",
       "thread_id": "1a2c6ebbadcc33de",
       "language": "en"
@@ -29096,9 +29096,234 @@
       "category": "motorsport_parts",
       "thread_id": "1a2c6ed4b1ea4723",
       "language": "en"
+    },
+    {
+      "company": "Rally Tech",
+      "email": "info@rallytech.co.uk",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "composites",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Petromark",
+      "email": "info@petromark.eu",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Oleoblitz",
+      "email": "info@oleoblitz.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "lubricants",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "PBR Sprockets",
+      "email": "info@pbr.it",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Hope Technology",
+      "email": "info@hopetech.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Trickstuff",
+      "email": "info@trickstuff.de",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Duet3D",
+      "email": "sales@duet3d.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "QUICKSURFACE",
+      "email": "contact@quicksurface.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "cad_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Vectric",
+      "email": "sales@vectric.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "cad_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Estlcam",
+      "email": "christian@estlcam.de",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "cad_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "DeskProto",
+      "email": "info@deskproto.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "cad_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "CNC4Newbie",
+      "email": "cnc4newbie@gmail.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "machining",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "WABECO",
+      "email": "info@wabeco-remscheid.de",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "machining",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "PAULIMOT",
+      "email": "support@paulimot.de",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "machining",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Fabworks",
+      "email": "support@fabworks.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "machining",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "LaserBoost",
+      "email": "info@laserboost.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "machining",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Blexon",
+      "email": "info@blexon.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "machining",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Leoxz",
+      "email": "support@leoxz.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "sim_racing_hardware",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "StickerMarket",
+      "email": "info@stickermarket.co.uk",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "graphics_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Diginate",
+      "email": "sales@diginate.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "graphics_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Jukebox Print",
+      "email": "sponsorships@jukeboxprint.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "graphics_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Car Stickers Inc.",
+      "email": "sales@carstickers.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "graphics_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Discount Sticker Printing",
+      "email": "sales@discountstickerprinting.co.uk",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "graphics_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Awesome Merchandise",
+      "email": "hello@awesomemerch.com",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "graphics_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Argentec",
+      "email": "info@argentec.com.ar",
+      "date": "2026-12-31",
+      "status": "sent",
+      "category": "tools_workshop",
+      "thread_id": "",
+      "language": "es"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-30T12:30:05Z"
+  "last_updated": "2026-12-31T12:17:49Z"
 }
