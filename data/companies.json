@@ -26527,7 +26527,7 @@
       "company": "Shadow Foam",
       "email": "hello@shadowfoam.com",
       "date": "2026-12-28",
-      "status": "sent",
+      "status": "replied_interested",
       "category": "workshop",
       "thread_id": "1a2bc93189a17afd",
       "language": "en"
@@ -30000,5 +30000,5 @@
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-31T12:26:27Z"
+  "last_updated": "2026-12-31T12:26:57Z"
 }
