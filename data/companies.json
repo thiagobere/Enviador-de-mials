@@ -25960,7 +25960,7 @@
       "company": "FUTEK",
       "email": "futek@futek.com",
       "date": "2026-12-27",
-      "status": "sent",
+      "status": "replied_interested",
       "category": "motorsport_tech",
       "thread_id": "1a2b76ff03ea78f2",
       "language": "en"
@@ -28525,7 +28525,7 @@
       "company": "Modix",
       "email": "sales@modix3d.com",
       "date": "2026-12-30",
-      "status": "sent",
+      "status": "replied_no",
       "category": "3d_printing",
       "thread_id": "1a2c6e85b29c7ff3",
       "language": "en"
@@ -29227,7 +29227,7 @@
       "company": "Fabworks",
       "email": "support@fabworks.com",
       "date": "2026-12-31",
-      "status": "sent",
+      "status": "replied_no",
       "category": "machining",
       "thread_id": "1a2cc09ebbc1b56c",
       "language": "en"
@@ -29965,7 +29965,7 @@
       "company": "Jetprime",
       "email": "info@jetprime.it",
       "date": "2026-12-31",
-      "status": "sent",
+      "status": "replied_neutral",
       "category": "motorsport_parts",
       "thread_id": "1a2cc10802ffb2a8",
       "language": "en"
@@ -29996,9 +29996,909 @@
       "category": "motorsport_parts",
       "thread_id": "1a2cc1088e6ca72f",
       "language": "en"
+    },
+    {
+      "company": "R&G Racing",
+      "email": "info@rg-racing.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "GBRacing",
+      "email": "enquiries@gbracing.eu",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Moto-Master",
+      "email": "info@moto-master.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_brakes",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Termignoni",
+      "email": "info@termignoni.it",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Ironclad",
+      "email": "customerservice@ironclad.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Tohnichi",
+      "email": "inquiry@tohnichi.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Parweld",
+      "email": "info@parweld.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Jasic",
+      "email": "jasicsales@wilkinsonstar.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "nTop",
+      "email": "press@ntop.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "ACCUSHIM",
+      "email": "sales@accushim.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Mitee-Bite",
+      "email": "miteebite@miteebite.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "machining",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Xact Metal",
+      "email": "info@xactmetal.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Harvey Tool",
+      "email": "harveysales@harveyperformance.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "machining",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Lakeshore Carbide",
+      "email": "admin@lakeshorecarbide.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "machining",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "NOGA",
+      "email": "noga@noga.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "VARGUS",
+      "email": "info@vargus.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "machining",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "VÖLKEL",
+      "email": "info@voelkel.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Norseman Drill & Tool",
+      "email": "sales@viking-norseman.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Loos & Co.",
+      "email": "sales@loosco.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Clampco",
+      "email": "sales@clampco.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "RBC Bearings",
+      "email": "info@rbcbearings.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "National Precision Bearing",
+      "email": "sales@nationalprecision.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "HIWIN",
+      "email": "info@hiwin.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "machining",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Hayes",
+      "email": "info@hayesperformance.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_brakes",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Flaming River",
+      "email": "info@flamingriver.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Moroso",
+      "email": "sales@moroso.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Hyper Racing",
+      "email": "sales@hyperracing.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Hinson",
+      "email": "info@hinsonracing.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Beringer",
+      "email": "contact@beringer-brakes.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_brakes",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Boyesen",
+      "email": "customerservice@boyesen.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Digilent",
+      "email": "sales@digilentinc.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "electronics",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Malin",
+      "email": "sales@malinco.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Unit Garage",
+      "email": "sales@unitgarage.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorcycle",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Aliant Battery",
+      "email": "info@go-aliant.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "batteries",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Super Lube",
+      "email": "info@super-lube.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "lubricants",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Oil Eater",
+      "email": "sales@oileater.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "New Pig",
+      "email": "pr@newpig.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Oil-Dri",
+      "email": "industrialautomotive@oildri.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Mimaki",
+      "email": "infolatinamerica@mimaki.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "graphics",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "MUTOH",
+      "email": "sales@mutoh.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "graphics",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "IEMAI 3D",
+      "email": "info@iemai3d.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Zaxe",
+      "email": "info@zaxe.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Polycam",
+      "email": "contact@poly.cam",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "3d_scanning",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Scaniverse",
+      "email": "support@nianticspatial.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "3d_scanning",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Verisurf",
+      "email": "sales@verisurf.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "3d_scanning",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "RapidMade",
+      "email": "info@rapidmade.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "manufacturing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Materialise OnSite",
+      "email": "onsite@materialise.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "manufacturing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Jiga",
+      "email": "sales@jiga.io",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "manufacturing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "CloudNC",
+      "email": "sales@cloudnc.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Carveco",
+      "email": "info@carveco.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "cad_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "MecSoft",
+      "email": "sales@mecsoft.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "cad_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "SolidCAM",
+      "email": "infousa@solidcam.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "cad_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "TurboCAD",
+      "email": "pr@imsidesign.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "cad_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "progeCAD",
+      "email": "info@progesoft.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "cad_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "nanoCAD",
+      "email": "support@nanocad.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "cad_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Graebert",
+      "email": "info@graebert.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "cad_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Maplesoft",
+      "email": "info@maplesoft.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "JMP",
+      "email": "info@jmp.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Design Simulation Technologies",
+      "email": "info@design-simulation.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Gamma Technologies",
+      "email": "support@gtisoft.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Cruden",
+      "email": "info@cruden.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "sim_racing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Ansible Motion",
+      "email": "info@ansiblemotion.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "sim_racing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Dynisma",
+      "email": "marketing@dynisma.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "sim_racing",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Ultralytics",
+      "email": "hello@ultralytics.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "engineering_software",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "STATSports",
+      "email": "info@statsports.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "training",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Firstbeat",
+      "email": "marketing@firstbeat.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "training",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Movesense",
+      "email": "info@movesense.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "training",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Shimmer",
+      "email": "info@shimmersensing.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "training",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Delsys",
+      "email": "contact@delsys.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "training",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Noraxon",
+      "email": "info@noraxon.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "training",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "greenTEG",
+      "email": "marcom@greenteg.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "training",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "hDrop",
+      "email": "info@hdroptech.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "hydration",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "GymAware",
+      "email": "office@kinetic.com.au",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "training",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Swift Performance",
+      "email": "info@swiftperformance.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "training",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "RightEye",
+      "email": "righteye@righteye.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "training",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Concept2",
+      "email": "info@concept2.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "training",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Marc Pro",
+      "email": "contact@marcpro.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "training",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "SBV Tools",
+      "email": "info@sbvtools.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "HAWEKA",
+      "email": "info@haweka.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "PCL",
+      "email": "sales@pclairtechnology.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "STAHLWERK",
+      "email": "info@stahlwerk-schweissgeraete.de",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Exact Tools",
+      "email": "exact@exacttools.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "StoreWALL",
+      "email": "sales@storewall.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "FastCap",
+      "email": "info@fastcap.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "MagDaddy",
+      "email": "sales@magdaddyusa.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Vampire Tools",
+      "email": "support@vampiretools.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "tools",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Vibra-Tite",
+      "email": "vibra-tite-info@hbfuller.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "adhesives",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "PennEngineering (PEM)",
+      "email": "info@pemnet.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Ganter",
+      "email": "info@ganternorm.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "tools_workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "HepcoMotion",
+      "email": "sales@hepcomotion.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "machining",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "E-Z LOK",
+      "email": "sales@ezlok.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "RaceTech Titanium",
+      "email": "sales@racetechtitanium.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Poggipolini",
+      "email": "contact@poggipolini.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "motorsport_parts",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "metals4U",
+      "email": "info@metals4u.uk",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "Hilsonic",
+      "email": "sales@hilsonic.co.uk",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "workshop",
+      "thread_id": "",
+      "language": "en"
+    },
+    {
+      "company": "SIN PAR",
+      "email": "ventas@sinpar.com.ar",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "tools_argentina",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "GST3D",
+      "email": "argentina@gst3d.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "3d_printing",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Fana Química",
+      "email": "ventas@fanaquimica.com",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "argentina_brand",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Crowie",
+      "email": "hola@crowie.com.ar",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "argentina_brand",
+      "thread_id": "",
+      "language": "es"
+    },
+    {
+      "company": "Hubot",
+      "email": "contacto@hubot.cl",
+      "date": "2027-01-01",
+      "status": "draft",
+      "category": "electronics",
+      "thread_id": "",
+      "language": "es"
     }
   ],
   "pending_response": [],
   "blacklist": [],
-  "last_updated": "2026-12-31T12:26:57Z"
+  "last_updated": "2027-01-01T12:20:00Z"
 }
